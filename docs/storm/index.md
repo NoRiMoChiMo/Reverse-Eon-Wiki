@@ -1,7 +1,7 @@
 # The Storm
 
-The Storm is a timeline-bending event that sweeps across the Overworld. While it rages it unmakes everything
-it touches. When it passes, the year changes and what it took is given back.
+The Storm is a forecast disaster in the Overworld. While it lasts it strikes anyone without shelter and takes
+blocks and creatures apart. When it ends, the year changes and the Overworld is put back as it was generated.
 
 ## How a Storm comes
 

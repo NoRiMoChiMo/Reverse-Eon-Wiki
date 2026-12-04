@@ -1,15 +1,15 @@
 # Reverse Eon
 
-<p align="center"><img src="assets/logo.png" alt="Reverse Eon" width="280"></p>
-
-<p align="center"><b><i>A storm is coming — and it remembers everything.</i></b></p>
+<div class="re-hero">
+  <img src="assets/wordmark.png" alt="Reverse Eon">
+</div>
 
 **Reverse Eon** is an adventure mod for **Minecraft 1.20.1 (Forge)**, inspired by the world of *Reverse: 1999*.
 
-Weather **the Storm**, a timeline-bending event that unmakes everything it touches. Call down **the Flood**,
-which washes the world back to 1999. And between the disasters, live on a floating island inside a
-**Timekeeper Suitcase** with eight islanders, grow as an **Arcanist**, raise critters, face bosses, dive a sea
-hidden behind a painting, and visit London as it stood before 1999.
+The mod adds **the Storm**, a forecast disaster that strikes anyone without shelter and resets the Overworld
+when it ends, and **the Flood**, which takes the world back to 1999. Between them you live on an island inside the
+**Timekeeper Suitcase** with eight islanders, level up as an **Arcanist**, raise critters, fight bosses, dive the
+Depth of Myth and visit London before 1999.
 
 This wiki covers **version 1.1.8**.
 

@@ -1,10 +1,85 @@
+/* ── Colours: charcoal, with orange-gold for everything that is picked out ─────────────────────────────── */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap");
+
 :root {
-  --re-gold: #c9a45c;
+  --re-gold: #e8a33d;
+  --re-gold-light: #f4bf6a;
+  --re-gold-dim: rgba(232, 163, 61, .28);
+  --re-ink: #1b191d;
+}
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: var(--re-ink);
+  --md-primary-fg-color--light: #2a272c;
+  --md-primary-fg-color--dark: #121013;
+  --md-primary-bg-color: #f3e7d2;
+  --md-primary-bg-color--light: rgba(243, 231, 210, .7);
+}
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: var(--re-gold-light);
+  --md-accent-fg-color--transparent: rgba(232, 163, 61, .12);
+  --md-accent-bg-color: var(--re-ink);
 }
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: #16141a;
-  --md-typeset-a-color: #d8b56d;
+  --md-default-bg-color: #17151a;
+  --md-typeset-a-color: var(--re-gold);
 }
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #b0661a;
+}
+
+/* ── The game's own look: grain over everything, warm light in two corners ─────────────────────────────── */
+body[data-md-color-scheme="slate"]::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    url("../assets/ui/noise.webp") repeat,
+    url("../assets/ui/glow_rightup.webp") right top / min(60vw, 900px) auto no-repeat,
+    url("../assets/ui/glow_leftdown.webp") left bottom / min(40vw, 560px) auto no-repeat,
+    var(--md-default-bg-color);
+}
+body[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"] .md-container,
+[data-md-color-scheme="slate"] .md-main { background: transparent; }
+.md-header, .md-tabs { background-color: var(--re-ink); }
+.md-tabs { border-bottom: 1px solid var(--re-gold-dim); }
+.md-tabs__link--active, .md-tabs__link:hover { color: var(--re-gold-light); }
+
+/* titles in a period serif, the section heads on a brush stroke as the game sets its own */
+.md-typeset h1, .md-typeset h2, .md-typeset h3 {
+  font-family: "Cormorant Garamond", Georgia, serif; letter-spacing: .01em;
+}
+.md-typeset h1 { font-weight: 700; color: var(--re-gold-light); }
+[data-md-color-scheme="default"] .md-typeset h1 { color: #9a5a17; }
+.md-typeset h2 {
+  font-weight: 600; padding: .15em 1.2em .15em .5em; margin-left: -.5em;
+  background: linear-gradient(to right, rgba(232, 163, 61, .16), rgba(232, 163, 61, 0) 70%);
+  border-left: 3px solid var(--re-gold);
+}
+.md-typeset h3 { font-weight: 600; color: var(--re-gold); }
+[data-md-color-scheme="default"] .md-typeset h3 { color: #b0661a; }
+
+/* the Home page's banner: the shop on the login screen, the wordmark over it */
+.re-hero {
+  position: relative; margin: -.6rem 0 1.6rem; padding: 3.2rem 1rem 2.4rem; text-align: center;
+  background: linear-gradient(to bottom, rgba(23, 21, 26, .15), rgba(23, 21, 26, .85)),
+              url("../assets/ui/hero.webp") center 35% / cover no-repeat;
+  border: 1px solid var(--re-gold-dim); border-radius: 4px; overflow: hidden;
+}
+.re-hero img { width: min(440px, 80%); image-rendering: pixelated; filter: drop-shadow(0 4px 14px rgba(0, 0, 0, .9)); }
+/* the wordmark in the header, kept sharp */
+.md-header__button.md-logo img { height: 1.9rem; width: auto; image-rendering: pixelated; }
+
+/* cards on the game's brushed panel */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li {
+  background: linear-gradient(rgba(23, 21, 26, .55), rgba(23, 21, 26, .55)),
+              url("../assets/ui/panel.webp") center / cover no-repeat;
+  border: 1px solid var(--re-gold-dim);
+}
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--re-gold); }
+
+/* tables: a gold rule under the head */
+.md-typeset table:not([class]) th { border-bottom: 2px solid var(--re-gold-dim); }
+
+.md-footer, .md-footer-meta { background-color: var(--re-ink); }
 
 /* pixel art stays sharp */
 .re-icon, .re-icon-sm, .re-cell img { image-rendering: pixelated; }

@@ -624,9 +624,8 @@ for key, ids in SECTIONS:
     with open(os.path.join(OUT, f"{key}.md"), "w", encoding="utf-8") as fh:
         fh.write("".join(md))
 
-# The logo, and the sound credits as the mod keeps them.
-for src, dst in (("listing/logo/reverse_eon_logo.png", "docs/assets/logo.png"),
-                 ("listing/logo/reverse_eon_wordmark.png", "docs/assets/wordmark.png")):
+# The wordmark (the title alone, no scene behind it), and the sound credits as the mod keeps them.
+for src, dst in (("listing/logo/reverse_eon_wordmark.png", "docs/assets/wordmark.png"),):
     if os.path.exists(os.path.join(MOD, src)):
         shutil.copyfile(os.path.join(MOD, src), os.path.join(ROOT, dst))
 credits = read(os.path.join(MOD, "SOUND_CREDITS.md"))

@@ -8,18 +8,18 @@ copyright: Reverse Eon Team. Reverse Eon is a fan work inspired by Reverse&#58; 
 
 theme:
   name: material
-  logo: assets/logo.png
-  favicon: assets/logo.png
+  logo: assets/wordmark.png
+  favicon: assets/favicon.png
   palette:
     - scheme: slate
-      primary: deep purple
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Light mode
     - scheme: default
-      primary: deep purple
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Dark mode
