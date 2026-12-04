@@ -1,0 +1,132 @@
+site_name: Reverse Eon Wiki
+site_description: The guide to Reverse Eon, a Minecraft 1.20.1 Forge adventure mod.
+site_url: https://norimochimo.github.io/Reverse-Eon-Wiki/
+repo_url: https://github.com/NoRiMoChiMo/Reverse-Eon-Wiki
+repo_name: Reverse-Eon-Wiki
+edit_uri: edit/main/docs/
+copyright: Reverse Eon Team. Reverse Eon is a fan work inspired by Reverse&#58; 1999 and is not affiliated with Bluepoch. Minecraft is a trademark of Mojang.
+
+theme:
+  name: material
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+nav:
+  - Home:
+      - index.md
+      - Getting Started: guide/getting-started.md
+      - How to Play: guide/how-to-play.md
+      - FAQ: guide/faq.md
+      - What's New in 1.1.8: guide/changelog.md
+  - The Storm:
+      - storm/index.md
+      - Storm Syndrome: storm/syndrome.md
+      - Shelter: storm/shelter.md
+      - Forecast, Unrest and Calling It: storm/forecast.md
+      - Storm Monsters: storm/monsters.md
+      - The Flood: storm/flood.md
+  - The Arcanist:
+      - arcanist/index.md
+      - The Arcanist Aura: arcanist/aura.md
+      - Stats and Afflatus: arcanist/stats.md
+      - Vertin's Tunings: arcanist/tunings.md
+  - Spells:
+      - spells/index.md
+      - Sonetto: spells/sonetto.md
+      - Matilda: spells/matilda.md
+      - Charon: spells/charon.md
+      - A Knight: spells/a-knight.md
+      - The Guiding One: spells/guiding-one.md
+      - Ink: spells/ink.md
+      - Fate: spells/fate.md
+      - Ender: spells/ender.md
+  - Items:
+      - All Items: items/index.md
+      - Sets and Outfits: guide/sets.md
+      - Euphoria: guide/euphoria.md
+      - Tome of the Eon: items/tome.md
+      - Suitcase Island: items/suitcase_island.md
+      - Weapons, Armor & Tools: items/gear.md
+      - Euphoria Items: items/euphoria.md
+      - Artifacts: items/artifacts.md
+      - The Foundation: items/foundation.md
+      - Manus Relics: items/manus_relics.md
+      - Critter Items: items/critter_items.md
+      - Materials: items/materials.md
+      - The Depth of Myth: items/depth_of_myth.md
+      - Others: items/others.md
+      - Blocks of the Depth: items/depth_blocks.md
+      - Inked Blocks: items/inked_blocks.md
+      - Reverse Dimension: items/reverse_dimension.md
+  - The Island:
+      - island/index.md
+      - The Computer Suitcase: island/computer.md
+      - The Suitcase Tablet: island/tablet.md
+      - Backups: island/backups.md
+      - Multi Island: island/multi-island.md
+  - Islanders:
+      - islanders/index.md
+      - Bonds: islanders/bonds.md
+      - Quest Board: islanders/quests.md
+      - Sharpodonty: islanders/sharpodonty.md
+  - Critters:
+      - critters/index.md
+      - Critter Gear: critters/gear.md
+  - Bestiary:
+      - bestiary/index.md
+      - Bosses: bestiary/bosses.md
+      - The Manus Vindictae: bestiary/manus.md
+      - The Wild: bestiary/wild.md
+  - Places:
+      - Reverse Era (London): places/london.md
+      - The Depth of Myth: places/depth.md
+      - Structures: places/structures.md
+  - Reference:
+      - The Tome of the Eon: reference/tome.md
+      - Keybinds: reference/keybinds.md
+      - Commands: reference/commands.md
+      - Settings: reference/settings.md
+      - Compatibility: reference/compatibility.md
+      - Sound Credits: reference/sound-credits.md
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn

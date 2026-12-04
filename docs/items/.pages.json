@@ -1,0 +1,58 @@
+[
+ {
+  "file": "items/tome.md",
+  "title": "Tome of the Eon"
+ },
+ {
+  "file": "items/suitcase_island.md",
+  "title": "Suitcase Island"
+ },
+ {
+  "file": "items/gear.md",
+  "title": "Weapons, Armor & Tools"
+ },
+ {
+  "file": "items/euphoria.md",
+  "title": "Euphoria"
+ },
+ {
+  "file": "items/artifacts.md",
+  "title": "Artifacts"
+ },
+ {
+  "file": "items/foundation.md",
+  "title": "The Foundation"
+ },
+ {
+  "file": "items/manus_relics.md",
+  "title": "Manus Relics"
+ },
+ {
+  "file": "items/critter_items.md",
+  "title": "Critter Items"
+ },
+ {
+  "file": "items/materials.md",
+  "title": "Materials"
+ },
+ {
+  "file": "items/depth_of_myth.md",
+  "title": "The Depth of Myth"
+ },
+ {
+  "file": "items/others.md",
+  "title": "Others"
+ },
+ {
+  "file": "items/depth_blocks.md",
+  "title": "Blocks of the Depth of Myth"
+ },
+ {
+  "file": "items/inked_blocks.md",
+  "title": "Inked Blocks"
+ },
+ {
+  "file": "items/reverse_dimension.md",
+  "title": "Reverse Dimension (London)"
+ }
+]

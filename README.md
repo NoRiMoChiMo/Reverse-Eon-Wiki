@@ -1,17 +1,33 @@
 # Reverse Eon Wiki
 
-The wiki for **Reverse Eon**, a Minecraft mod (Forge 1.20.1) set in the world of Reverse: 1999: an island in a suitcase, its
-islanders, the Storm, the Arcanist's auras, London before 1999, and the depths under the sea.
+The player guide to **Reverse Eon**, a Minecraft 1.20.1 Forge adventure mod.
 
-The pages are plain Markdown, named the way a GitHub Wiki names them (`Home.md`, `_Sidebar.md`, one file a page), so
-they read here on GitHub and can be moved into the repository's Wiki as they are.
+**Read it at https://norimochimo.github.io/Reverse-Eon-Wiki/**
 
-## Pages
+## Building it locally
 
-Start at [Home](Home.md). The sections are listed in [_Sidebar](_Sidebar.md).
+```sh
+python -m venv .venv
+.venv/Scripts/pip install mkdocs-material pillow    # on macOS/Linux: .venv/bin/pip
+.venv/Scripts/mkdocs serve                           # then open http://127.0.0.1:8000
+```
 
-## Writing a page
+## Where the pages come from
 
-- One page a subject, its file named as its title with dashes (`Pyre-Aura.md` for "Pyre Aura").
-- Names as the game shows them, in English.
-- Numbers from the mod as it is released; say which version a page was written for.
+- **Written pages** are the Markdown files under `docs/`. Edit them directly.
+- **Item pages** (`docs/items/`) and the icons (`docs/assets/icons/`) are generated from the mod's own files:
+  names, descriptions, recipes and textures. Do not edit them by hand. With the mod's source checked out beside
+  this repo, run:
+
+  ```sh
+  .venv/Scripts/python tools/gen_items.py ../reverse_eon
+  ```
+
+  Items drawn as 3D models in the game get icons rendered with the mod's own model renderers
+  (`tools/render_geo.py` and `tools/render_model.py` in the mod's source); the renders are cached in
+  `tools/.render_cache/`.
+
+## Publishing
+
+Every push to `main` builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`).
+In the repository's settings, *Pages → Source* must be set to **GitHub Actions**.
