@@ -1,6 +1,6 @@
 # The School of the Guiding One
 
-The four skills of [The Guiding One's Creation](../bestiary/bosses.md#the-guiding-ones-creation), as spells: three
+The four skills of [The Guiding One's Creation](../bestiary/guiding_ones_creation.md), as spells: three
 Epic and one Legendary. **Afflatus: Spirit** (Murmurs of Reality and The Glitch: **Intellect**).
 
 - **Scrolls:** only in the Scroll Forge, with **Guiding Gold** as the focus. Guiding Gold comes from her fight.
@@ -9,7 +9,7 @@ Epic and one Legendary. **Afflatus: Spirit** (Murmurs of Reality and The Glitch:
 
 ## The Guiding Staff
 
-[The Guiding Staff](../items/gear.md#guiding_staff): **left click** for her starbursts, **sneak + left click** for her
+[The Guiding Staff](../items/gear/guiding_staff.md): **left click** for her starbursts, **sneak + left click** for her
 beam, **right click** for your book's spell. Held: **+250 mana** and **+25% Guiding power**.
 
 ## The spells

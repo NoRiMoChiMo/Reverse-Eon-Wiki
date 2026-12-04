@@ -44,6 +44,7 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.keys
   - toc:
       permalink: true
 
@@ -80,20 +81,20 @@ nav:
       - All Items: items/index.md
       - Sets and Outfits: guide/sets.md
       - Euphoria: guide/euphoria.md
-      - Tome of the Eon: items/tome.md
-      - Suitcase Island: items/suitcase_island.md
-      - Weapons, Armor & Tools: items/gear.md
-      - Euphoria Items: items/euphoria.md
-      - Artifacts: items/artifacts.md
-      - The Foundation: items/foundation.md
-      - Manus Relics: items/manus_relics.md
-      - Critter Items: items/critter_items.md
-      - Materials: items/materials.md
-      - The Depth of Myth: items/depth_of_myth.md
-      - Others: items/others.md
-      - Blocks of the Depth: items/depth_blocks.md
-      - Inked Blocks: items/inked_blocks.md
-      - Reverse Dimension: items/reverse_dimension.md
+      - Tome of the Eon: items/tome/index.md
+      - Suitcase Island: items/suitcase_island/index.md
+      - Weapons, Armor & Tools: items/gear/index.md
+      - Euphoria Items: items/euphoria/index.md
+      - Artifacts: items/artifacts/index.md
+      - The Foundation: items/foundation/index.md
+      - Manus Relics: items/manus_relics/index.md
+      - Critter Items: items/critter_items/index.md
+      - Materials: items/materials/index.md
+      - The Depth of Myth: items/depth_of_myth/index.md
+      - Others: items/others/index.md
+      - Blocks of the Depth: items/depth_blocks/index.md
+      - Inked Blocks: items/inked_blocks/index.md
+      - Reverse Dimension: items/reverse_dimension/index.md
   - The Island:
       - island/index.md
       - The Computer Suitcase: island/computer.md
@@ -102,15 +103,25 @@ nav:
       - Multi Island: island/multi-island.md
   - Islanders:
       - islanders/index.md
+      - Vertin: islanders/vertin.md
+      - Sonetto: islanders/sonetto.md
+      - Matilda: islanders/matilda.md
+      - Druvis: islanders/druvis.md
+      - Regulus: islanders/regulus.md
+      - Lilya: islanders/lilya.md
+      - Sotheby: islanders/sotheby.md
+      - Ms. NewBabel: islanders/newbabel.md
       - Bonds: islanders/bonds.md
       - Quest Board: islanders/quests.md
       - Sharpodonty: islanders/sharpodonty.md
   - Critters:
       - critters/index.md
+      - Carbunclew: critters/carbunclew.md
       - Critter Gear: critters/gear.md
   - Bestiary:
       - bestiary/index.md
       - Bosses: bestiary/bosses.md
+      - The Guiding One's Creation: bestiary/guiding_ones_creation.md
       - The Manus Vindictae: bestiary/manus.md
       - The Wild: bestiary/wild.md
   - Places:
@@ -126,7 +137,7 @@ nav:
       - Sound Credits: reference/sound-credits.md
 
 validation:
-  omitted_files: warn
+  omitted_files: info
   absolute_links: warn
   unrecognized_links: warn
   anchors: warn

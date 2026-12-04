@@ -89,6 +89,26 @@ for key, ids in SECTIONS:
     for i in ids:
         PAGE_OF.setdefault(i, key)
 
+# ── one page per item; minor variants share their base's page ─────────────────
+# A family with no base block of its own gets a page named for the family.
+FAMILY_PREFIX = {"door_": ("doors", "Doors"), "tinted_glass_": ("tinted_glass", "Tinted Glass"),
+                 "curtain_glass_": ("curtain_glass", "Curtain Glass"), "asphalt_": ("asphalt", None)}
+FAMILY_TITLE = {}
+FAMILY = {}
+for key, ids in SECTIONS:
+    for i in ids:
+        fam = i
+        for suf in ("_stairs", "_slab", "_wall", "_pane"):
+            if i.endswith(suf):
+                base = i[:-len(suf)]
+                fam = next((b for b in (base, base + "s") if b in PAGE_OF and PAGE_OF[b] == key), i)
+        for pre, (fid, ftitle) in FAMILY_PREFIX.items():
+            if i.startswith(pre):
+                fam = fid
+                if ftitle:
+                    FAMILY_TITLE[fid] = ftitle
+        FAMILY.setdefault(i, fam)
+
 
 def title(key):
     return EXTRA_TITLES.get(key) or LANG.get(f"itemGroup.reverseeon.section.{key}", key.replace("_", " ").title())
@@ -512,6 +532,24 @@ def tag_member(tag):
 MOD_NAMES = {"irons_spellbooks": "Iron's Spellbooks", "create": "Create", "tiab": "Time in a Bottle"}
 
 
+# Item pages are served at items/<section>/<page>/, three folders down from the site's root.
+R = "../../../"
+
+
+def icon_src(file):
+    return f"{R}assets/icons/{file}"
+
+
+def item_href(iid, here=None):
+    """Where an item's entry is: its own page, or its family's page at its anchor."""
+    page = FAMILY.get(iid)
+    if not page:
+        return None
+    if page == here:
+        return f"#{iid}"
+    return f"{R}items/{PAGE_OF[iid]}/{page}/" + (f"#{iid}" if page != iid else "")
+
+
 def ingredient_html(ing, here):
     if isinstance(ing, list):
         ing = ing[0]
@@ -520,34 +558,30 @@ def ingredient_html(ing, here):
         shown = TAG_SHOWN_AS.get(ing["tag"]) or tag_member(ing["tag"])
         if shown and ensure_icon(shown):
             return (f'<span class="re-cell" title="{html.escape(label)}">'
-                    f'<img src="../../assets/icons/{icon_file(shown)}" alt="{html.escape(label)}"></span>')
+                    f'<img src="{icon_src(icon_file(shown))}" alt="{html.escape(label)}"></span>')
         return f'<span class="re-cell re-text" title="{html.escape(label)}">{html.escape(label)}</span>'
     ref = ing.get("item", "?")
     if not ref.startswith("reverseeon:"):
         ns = ref.split(":")[0]
         label = pretty(ref) + ("" if ns == "minecraft" else f" ({MOD_NAMES.get(ns, ns)})")
-        inner = (f'<img src="../../assets/icons/{icon_file(ref)}" alt="{html.escape(label)}">' if ensure_icon(ref)
+        inner = (f'<img src="{icon_src(icon_file(ref))}" alt="{html.escape(label)}">' if ensure_icon(ref)
                  else html.escape(pretty(ref)))
         cls = "re-cell re-vanilla" + ("" if "<img" in inner else " re-text")
         if ns == "minecraft":
             return (f'<a class="{cls}" href="https://minecraft.wiki/w/{pretty(ref).replace(" ", "_")}" '
                     f'title="{html.escape(label)}">{inner}</a>')
         return f'<span class="{cls}" title="{html.escape(label)}">{inner}</span>'
-    if ref.startswith("reverseeon:"):
-        iid = ref.split(":")[1]
-        nm = html.escape(name(iid))
-        page = PAGE_OF.get(iid)
-        href = (f"#{iid}" if page == here else f"../{page}/#{iid}") if page else None
-        inner = f'<img src="{"../" if here else ""}../assets/icons/{iid}.png" alt="{nm}">' if ensure_icon(iid) \
-            else f'<span>{nm}</span>'
-        cls = "re-cell" if ensure_icon(iid) else "re-cell re-text"
-        return f'<a class="{cls}" href="{href}" title="{nm}">{inner}</a>' if href \
-            else f'<span class="{cls}" title="{nm}">{inner}</span>'
+    iid = ref.split(":")[1]
+    nm = html.escape(name(iid))
+    href = item_href(iid, here)
+    inner = f'<img src="{icon_src(iid + ".png")}" alt="{nm}">' if ensure_icon(iid) else f'<span>{nm}</span>'
+    cls = "re-cell" if ensure_icon(iid) else "re-cell re-text"
+    return f'<a class="{cls}" href="{href}" title="{nm}">{inner}</a>' if href         else f'<span class="{cls}" title="{nm}">{inner}</span>'
 
 
 def result_html(iid, here, count):
     nm = html.escape(name(iid))
-    img = f'<img src="../../assets/icons/{iid}.png" alt="{nm}">' if ensure_icon(iid) else f"<span>{nm}</span>"
+    img = f'<img src="{icon_src(iid + ".png")}" alt="{nm}">' if ensure_icon(iid) else f"<span>{nm}</span>"
     c = f'<span class="re-count">{count}</span>' if count > 1 else ""
     return f'<span class="re-cell re-result" title="{nm}">{img}{c}</span>'
 
@@ -586,11 +620,152 @@ def recipe_box(r, here, iid):
 
 
 # ── pages ───────────────────────────────────────────────────────────────────
-os.makedirs(OUT, exist_ok=True)
-for f in glob.glob(os.path.join(OUT, "*.md")):
-    os.remove(f)
-
 HEADER = "<!-- Generated by tools/gen_items.py from the mod's files. Edit the mod, then run it again. -->\n\n"
+GUIDES = os.path.join(ROOT, "guides", "items")
+
+# ⚠️ Only pages this script wrote: a hand-written page can live beside them.
+os.makedirs(OUT, exist_ok=True)
+for f in glob.glob(os.path.join(OUT, "**", "*.md"), recursive=True):
+    if read(f).startswith(HEADER.strip()):
+        os.remove(f)
+for d in sorted(glob.glob(os.path.join(OUT, "*", "")), reverse=True):
+    if not os.listdir(d):
+        os.rmdir(d)
+
+# Where an item comes from besides a recipe: who drops it, which chests hold it, what it comes out of.
+LOOT_PLACES = {
+    "chests/london_house": "London houses", "chests/london_office": "London offices", "chests/london_pub": "London pubs",
+    "chests/london_shop": "London shops", "chests/london_warehouse": "London warehouses",
+    "chests/manus_outpost": "Manus Outposts", "chests/suspicious_abandoned_house": "Abandoned Houses",
+    "chests/suspicious_abandoned_house_spare": "Abandoned Houses",
+    "depth_of_myth/chest_shallow": "the Depth of Myth's shallow chests",
+    "depth_of_myth/chest_mid": "the Depth of Myth's middle chests", "depth_of_myth/chest_deep": "the Depth of Myth's deep chests",
+    "furniture/desk": "London desks", "furniture/drawers": "London chests of drawers", "furniture/filing": "London filing cabinets",
+    "furniture/fridge": "London fridges", "furniture/kitchen": "London kitchen counters", "furniture/sink": "London sinks",
+    "furniture/till": "London cash registers", "furniture/wardrobe": "London wardrobes",
+}
+LOOT_FROM = {"gameplay/frostbound_parcel": "frostbound_parcel", "gameplay/unclaimed_parcel": "unclaimed_parcel",
+             "gameplay/parcel_common": "unclaimed_parcel", "gameplay/parcel_jackpot": "unclaimed_parcel"}
+DROPS, FOUND, COMES_FROM = {}, {}, {}
+for f in glob.glob(os.path.join(RES, "data/reverseeon/loot_tables/**/*.json"), recursive=True):
+    rel = os.path.relpath(f, os.path.join(RES, "data/reverseeon/loot_tables")).replace(os.sep, "/")[:-5]
+    found = set(re.findall(r'"reverseeon:([a-z0-9_]+)"', read(f)))
+    for iid in found:
+        if rel.startswith("entities/"):
+            ent = rel.split("/")[1]
+            DROPS.setdefault(iid, []).append(LANG.get(f"entity.reverseeon.{ent}", ent.replace("_", " ").title()))
+        elif rel in LOOT_PLACES:
+            FOUND.setdefault(iid, []).append(LOOT_PLACES[rel])
+        elif rel in LOOT_FROM and LOOT_FROM[rel] != iid:
+            COMES_FROM.setdefault(iid, []).append(LOOT_FROM[rel])
+
+# What each item goes into.
+USED_IN = {}
+for out_id, rs in RECIPES.items():
+    for r in rs:
+        for ref in set(re.findall(r'"reverseeon:([a-z0-9_]+)"', json.dumps({k: v for k, v in r.items() if k != "result"}))):
+            if ref != out_id:
+                USED_IN.setdefault(ref, [])
+                if out_id not in USED_IN[ref]:
+                    USED_IN[ref].append(out_id)
+
+
+def guide(page_id):
+    """A hand-written guide for a page: extra infobox rows between --- lines, then Markdown for the page."""
+    p = os.path.join(GUIDES, page_id + ".md")
+    if not os.path.exists(p):
+        return {"rows": []}, ""
+    text = read(p)
+    meta = {"rows": []}
+    if text.startswith("---"):
+        head, text = text[3:].split("\n---", 1)
+        for line in head.strip().splitlines():
+            if line.startswith("## "):
+                meta["rows"].append((None, line[3:].strip()))
+            elif ":" in line:
+                k, v = line.split(":", 1)
+                k, v = k.strip(), v.strip()
+                if k in ("picture", "caption", "type"):
+                    meta[k] = v
+                else:
+                    meta["rows"].append((k, v))
+    return meta, text.strip("\n") + "\n"
+
+
+def names_list(xs):
+    xs = list(dict.fromkeys(xs))
+    return ", ".join(xs[:-1]) + (" and " if len(xs) > 1 else "") + xs[-1]
+
+
+def describe(iid):
+    """The Tome's words, the tooltip's lines."""
+    out = []
+    main, notes = tome_text(TOME.get(iid, []))
+    if main:
+        out.append("\n" + "  \n".join(html.escape(x, quote=False) for x in main) + "\n")
+    if notes:
+        out.append("\n" + "  \n".join(f"*{html.escape(x, quote=False)}*" for x in notes) + "\n")
+    tips = tooltips(iid)
+    if tips:
+        out.append("\n" + "\n".join(f"- {html.escape(x, quote=False)}" for x in tips) + "\n")
+    return "".join(out)
+
+
+def obtaining(iid, here):
+    """How to get it: recipes, drops, chests, parcels."""
+    out = []
+    rs = [x for x in (recipe_html(r, here, iid) for r in RECIPES.get(iid, [])) if x]
+    if rs:
+        out.append("\n".join(rs) + "\n")
+    if iid in DROPS:
+        out.append(f"\n- **Dropped by** {names_list(DROPS[iid])}.\n")
+    if iid in FOUND:
+        out.append(f"\n- **Found in** chests in {names_list(FOUND[iid])}.\n")
+    if iid in COMES_FROM:
+        links = [f'<a href="{item_href(x, here)}">{html.escape(name(x))}</a>' for x in dict.fromkeys(COMES_FROM[iid])]
+        out.append(f"\n- **Comes out of** {names_list(links)}.\n")
+    return "".join(out).replace("\n\n- ", "\n- ")
+
+
+def used_in(iid, here):
+    outs = [o for o in USED_IN.get(iid, []) if o in FAMILY]
+    if not outs:
+        return ""
+    cells = "".join(f'<a class="re-cell" href="{item_href(o, here)}" title="{html.escape(name(o))}">'
+                    f'<img src="{icon_src(o + ".png")}" alt="{html.escape(name(o))}"></a>' if ensure_icon(o) else
+                    f'<a class="re-cell re-text" href="{item_href(o, here)}">{html.escape(name(o))}</a>' for o in outs)
+    return f'<div class="re-grid re-loose">{cells}</div>\n'
+
+
+def infobox(title_, pic, caption, rows):
+    h = [f'<div class="re-infobox" markdown>\n<p class="re-ib-title">{html.escape(title_)}</p>\n']
+    if pic:
+        h.append(f'<img class="re-ib-pic{" re-ib-icon" if "/icons/" in pic else ""}" src="{pic}" alt="">\n')
+    if caption:
+        h.append(f'<div class="re-ib-cap">{caption}</div>\n')
+    h.append("\n<table>\n")
+    for k, v in rows:
+        if k is None:
+            h.append(f'<tr class="re-ib-head"><th colspan="2">{v}</th></tr>\n')
+        elif k == "":
+            h.append(f'<tr><td colspan="2">{v}</td></tr>\n')
+        else:
+            h.append(f"<tr><th>{k}</th><td>{v}</td></tr>\n")
+    h.append("</table>\n</div>\n")
+    return "".join(h)
+
+
+def get_it(iid):
+    ways = []
+    if iid in RECIPES:
+        ways.append("Crafted")
+    if iid in DROPS:
+        ways.append("Dropped")
+    if iid in FOUND or iid in COMES_FROM:
+        ways.append("Found")
+    return ", ".join(ways)
+
+
 index_rows = []
 pages = []
 for key, ids in SECTIONS:
@@ -602,27 +777,67 @@ for key, ids in SECTIONS:
         continue
     pages.append(key)
     t = title(key)
-    md = [HEADER, f"# {t}\n"]
+    os.makedirs(os.path.join(OUT, key), exist_ok=True)
+    fams = {}
     for iid in ids:
-        nm = name(iid)
-        icon = f'<img class="re-icon" src="../../assets/icons/{iid}.png" alt="">' if ensure_icon(iid) else ""
-        md.append(f'\n## {nm} {{ #{iid} }}\n')
-        main, notes = tome_text(TOME.get(iid, []))
-        tips = tooltips(iid)
-        md.append(f'<div class="re-item" markdown>{icon}<div markdown>\n')
-        if main:
-            md.append("\n" + "  \n".join(html.escape(x, quote=False) for x in main) + "\n")
-        if notes:
-            md.append("\n" + "  \n".join(f"*{html.escape(x, quote=False)}*" for x in notes) + "\n")
-        if tips:
-            md.append("\n" + "\n".join(f"- {html.escape(x, quote=False)}" for x in tips) + "\n")
-        md.append(f"\n<small>ID: `reverseeon:{iid}`</small>\n\n</div></div>\n")
-        rs = [x for x in (recipe_html(r, key, iid) for r in RECIPES.get(iid, [])) if x]
-        if rs:
-            md.append("\n**Recipe**\n\n" + "\n".join(rs) + "\n")
-        index_rows.append((nm, iid, key))
-    with open(os.path.join(OUT, f"{key}.md"), "w", encoding="utf-8") as fh:
-        fh.write("".join(md))
+        fams.setdefault(FAMILY[iid], []).append(iid)
+    cards = []
+    for fam, members in fams.items():
+        first = fam if fam in members else members[0]
+        fam_name = FAMILY_TITLE.get(fam) or name(first)
+        meta, body = guide(fam)
+        pic = meta.get("picture") and f"{R}assets/{meta['picture']}"
+        if not pic and ensure_icon(first):
+            pic = icon_src(first + ".png")
+        kind = "Block" if f"block.reverseeon.{first}" in LANG else "Item"
+        rows = [(None, meta.get("type", kind)), ("Section", f'<a href="../">{html.escape(t)}</a>')]
+        if len(members) == 1:
+            if get_it(first):
+                rows.append(("Get it", get_it(first)))
+        else:
+            rows.append(("Variants", str(len(members))))
+        # a guide's row replaces the generated row of the same name
+        mine = {k for k, _ in meta["rows"] if k}
+        rows = [r for r in rows if r[0] is None or r[0] not in mine] + meta["rows"]
+        rows += [(None, "ID"), ("", "<br>".join(f"<code>reverseeon:{m}</code>" for m in members))]
+        md = [HEADER, f"# {fam_name}\n\n", infobox(fam_name, pic, meta.get("caption", ""), rows)]
+        if len(members) == 1:
+            md.append(describe(first))
+            if body:
+                md.append("\n" + body)
+            got = obtaining(first, fam)
+            if got:
+                md.append("\n## How to get it\n\n" + got)
+            ui = used_in(first, fam)
+            if ui:
+                md.append("\n## Used to make\n\n" + ui)
+        else:
+            md.append(f"\n{len(members)} blocks share this page.\n")
+            if body:
+                md.append("\n" + body)
+            for m in members:
+                icon = f'<img class="re-icon" src="{icon_src(m + ".png")}" alt="">' if ensure_icon(m) else ""
+                md.append(f'\n## {name(m)} {{ #{m} }}\n<div class="re-item" markdown>{icon}<div markdown>\n')
+                md.append(describe(m) or "\n")
+                md.append("\n</div></div>\n")
+                got = obtaining(m, fam)
+                if got:
+                    md.append("\n" + got)
+                ui = used_in(m, fam)
+                if ui:
+                    md.append("\n**Used to make**\n\n" + ui)
+        md.append('\n<div class="re-clear"></div>\n')
+        with open(os.path.join(OUT, key, f"{fam}.md"), "w", encoding="utf-8") as fh:
+            fh.write("".join(md))
+        for m in members:
+            index_rows.append((name(m), m, key))
+        img = f'<img src="../../assets/icons/{first}.png" alt="">' if ensure_icon(first) else ""
+        more = f'<small>{len(members)} variants</small>' if len(members) > 1 else ""
+        cards.append(f'<a class="re-card" href="{fam}/">{img}<span>{html.escape(fam_name)}</span>{more}</a>')
+    intro = read(os.path.join(GUIDES, "_" + key + ".md")) if os.path.exists(os.path.join(GUIDES, "_" + key + ".md")) else ""
+    with open(os.path.join(OUT, key, "index.md"), "w", encoding="utf-8") as fh:
+        fh.write(HEADER + f"# {t}\n\n" + (intro + "\n" if intro else "")
+                 + f'<div class="re-cards">\n{"".join(cards)}\n</div>\n')
 
 # The wordmark (the title alone, no scene behind it), and the sound credits as the mod keeps them.
 for src, dst in (("listing/logo/reverse_eon_wordmark.png", "docs/assets/wordmark.png"),):
@@ -657,13 +872,11 @@ index = [HEADER, "# All Items\n\nEvery item and block in Reverse Eon, A to Z. Us
          "an item by any word in its description.\n\n| | Item | Section |\n|---|---|---|\n"]
 for nm, iid, key in sorted(index_rows, key=lambda x: x[0].lower()):
     icon = f'<img class="re-icon-sm" src="../assets/icons/{iid}.png" alt="">' if iid in HAS_ICON else ""
-    index.append(f"| {icon} | [{nm}]({key}.md#{iid}) | {title(key)} |\n")
+    anchor = "" if FAMILY[iid] == iid else f"#{iid}"
+    index.append(f"| {icon} | [{nm}]({key}/{FAMILY[iid]}.md{anchor}) | [{title(key)}]({key}/index.md) |\n")
 with open(os.path.join(OUT, "index.md"), "w", encoding="utf-8") as fh:
     fh.write("".join(index))
 
-with open(os.path.join(OUT, ".pages.json"), "w", encoding="utf-8") as fh:
-    json.dump([{"file": f"items/{k}.md", "title": title(k)} for k in pages], fh, indent=1)
-
-print(f"{len(index_rows)} items on {len(pages)} pages, {len(HAS_ICON)} icons, "
+print(f"{len(index_rows)} items on {sum(1 for _ in glob.glob(os.path.join(OUT, '*', '*.md')))} pages in {len(pages)} sections, {len(HAS_ICON)} icons, "
       f"{sum(1 for _, i, _ in index_rows if i in TOME)} with Tome text, "
       f"{sum(1 for _, i, _ in index_rows if i in RECIPES)} with recipes")

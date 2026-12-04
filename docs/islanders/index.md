@@ -18,7 +18,7 @@ wave, cry, cheer, and talk to each other.
 
 ### Vertin
 
-<img class="re-icon-sm" src="../assets/icons/vertin_spawn_egg.png" alt=""> **The Timekeeper.** Calm, rational,
+<img class="re-icon-sm" src="../assets/icons/vertin_spawn_egg.png" alt=""> **[Full page](vertin.md).** **The Timekeeper.** Calm, rational,
 short and steady. *"We don't have much time. Everyone, follow me."*
 
 - Teaches [tunings](../arcanist/tunings.md), and opens **Bonds** and her **Ledger**.
@@ -27,7 +27,7 @@ short and steady. *"We don't have much time. Everyone, follow me."*
 
 ### Sonetto
 
-<img class="re-icon-sm" src="../assets/icons/sonetto_spawn_egg.png" alt=""> A soldier of the Foundation, and
+<img class="re-icon-sm" src="../assets/icons/sonetto_spawn_egg.png" alt=""> **[Full page](sonetto.md).** A soldier of the Foundation, and
 Vertin's oldest friend. Polite, orderly, dutiful. *"I'll do my best."*
 
 - Keeper of the Arcanist record: your level, EXP and [stats](../arcanist/stats.md). Hand her an **Arcanist Shard**
@@ -37,7 +37,7 @@ Vertin's oldest friend. Polite, orderly, dutiful. *"I'll do my best."*
 
 ### Matilda
 
-<img class="re-icon-sm" src="../assets/icons/matilda_spawn_egg.png" alt=""> Matilda Bouanich: proud,
+<img class="re-icon-sm" src="../assets/icons/matilda_spawn_egg.png" alt=""> **[Full page](matilda.md).** Matilda Bouanich: proud,
 competitive, kind underneath, forever trying to beat Sonetto. *"This time I definitely won't lose."*
 
 - Keeper of the aura codex. See [The Arcanist Aura](../arcanist/aura.md#matildas-codex).
@@ -45,7 +45,7 @@ competitive, kind underneath, forever trying to beat Sonetto. *"This time I defi
 
 ### Druvis
 
-<img class="re-icon-sm" src="../assets/icons/druvis_spawn_egg.png" alt=""> Druvis III: calm, elegant, a little
+<img class="re-icon-sm" src="../assets/icons/druvis_spawn_egg.png" alt=""> **[Full page](druvis.md).** Druvis III: calm, elegant, a little
 mysterious; she left the Manus for the garden. *"The flowers wait, just as we do."*
 
 - Rolls and ranks [Euphoria](../guide/euphoria.md) from Overgrown Keys.
@@ -55,16 +55,16 @@ mysterious; she left the Manus for the garden. *"The flowers wait, just as we do
 
 ### Regulus
 
-<img class="re-icon-sm" src="../assets/icons/regulus_spawn_egg.png" alt=""> Pirate radio: fast, loud, free.
+<img class="re-icon-sm" src="../assets/icons/regulus_spawn_egg.png" alt=""> **[Full page](regulus.md).** Pirate radio: fast, loud, free.
 *"Turn it up, we've got this!"*
 
 - Keeps the ledger and drives the bargain. Runs the **Disc Shop**, and is the Buddy keeper.
-- At a bond of 400 he takes a material or two off what a Euphoria costs to rank.
+- At a bond of 400 Regulus takes a material or two off what a Euphoria costs to rank.
 - **Loves:** music discs, note blocks, jukeboxes, glowstone dust.
 
 ### Lilya
 
-<img class="re-icon-sm" src="../assets/icons/lilya_spawn_egg.png" alt=""> A pilot who cannot stand being
+<img class="re-icon-sm" src="../assets/icons/lilya_spawn_egg.png" alt=""> **[Full page](lilya.md).** A pilot who cannot stand being
 grounded. *"Wings ready? Let's go!"*
 
 - Her **upgrade bay** sells upgrades for the **Broom Jet**: speed, handling, fuel, cargo, durability. Each is paid in
@@ -74,7 +74,7 @@ grounded. *"Wings ready? Let's go!"*
 
 ### Sotheby
 
-<img class="re-icon-sm" src="../assets/icons/sotheby_spawn_egg.png" alt=""> A cheerful young alchemist with more
+<img class="re-icon-sm" src="../assets/icons/sotheby_spawn_egg.png" alt=""> **[Full page](sotheby.md).** A cheerful young alchemist with more
 curiosity than common sense. *"I have a potion for this!"*
 
 - Her **counter** buys brewing goods daily, at prices that move with the year and a daily limit.
@@ -83,7 +83,7 @@ curiosity than common sense. *"I have a potion for this!"*
 
 ### Ms. NewBabel
 
-<img class="re-icon-sm" src="../assets/icons/newbabel_spawn_egg.png" alt=""> The team's wall: steady, proud,
+<img class="re-icon-sm" src="../assets/icons/newbabel_spawn_egg.png" alt=""> **[Full page](newbabel.md).** The team's wall: steady, proud,
 few words. *"Get behind me."*
 
 - Keeps the **Critter Lodge**, where every pet has a room of its own. See [Critters](../critters/index.md).
@@ -94,7 +94,7 @@ Gifts are datapack tags (`reverseeon:gifts/loved/<name>`), so a modpack can chan
 
 ## The Calling Bell
 
-The [Calling Bell](../items/suitcase_island.md#calling_bell) works on the island only. Right-click it to see the
+The [Calling Bell](../items/suitcase_island/calling_bell.md) works on the island only. Right-click it to see the
 eight islanders as two rows of portraits.
 **Pull a rope** (or press **1–8**, or the arrows and **Enter**) to ring for one: their frame lights, their plaque
 says *coming*, then **HERE** when they reach the bell. One who is not on the island hangs behind a curtain. If the
@@ -103,6 +103,6 @@ panel says why.
 
 ## The Broom Jet
 
-The [Su-01вe Broom Jet](../items/gear.md#broom_jet) is a broom with a jet where the bristles were. Right-click it
-down, then right-click to ride. Refuel it by right-clicking it with any furnace fuel (a lump of coal is 200; the tank
-holds 1000). Press **G** to switch between **hover** and **flight**. Lilya upgrades it.
+The [Su-01вe Broom Jet](../items/gear/broom_jet.md) is a broom with a jet where the bristles were. Right-click it
+down, then right-click to ride. Refuel it by right-clicking it with any furnace fuel (a lump of coal is 80; the tank
+holds 3200). Press **G** to switch between **hover** and **flight**. Lilya upgrades it.

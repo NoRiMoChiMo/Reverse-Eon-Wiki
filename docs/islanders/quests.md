@@ -1,6 +1,6 @@
 # The Quest Board
 
-The [Quest Board](../items/suitcase_island.md#quest_board) is a 3×2 noticeboard for the wall, crafted from planks
+The [Quest Board](../items/suitcase_island/quest_board.md) is a 3×2 noticeboard for the wall, crafted from planks
 and paper.
 
 - **Five to ten postings**, rebuilt **every year** (every time a Storm changes the year): raid a structure, gather

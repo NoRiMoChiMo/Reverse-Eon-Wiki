@@ -17,10 +17,10 @@ modpack can add its own. Their Afflatus is **Intellect**. They hunt every island
 
 ## Their relics
 
-- **[Larva's Mask](../items/manus_relics.md#larva_mask)** — worn, the Manus do not hunt you until you strike them.
-- **[Larva's Gauntlet](../items/manus_relics.md#larva_gauntlet)**, **[The Dragon Head](../items/manus_relics.md#the_dragon_head)**
-- **[Manus Lantern](../items/manus_relics.md#manus_lantern)** — set it down as a lantern; held up, everything living nearby glows.
-- **[Staff of Animus](../items/gear.md#animus_staff)** — casts Ink Orbs and Ink Wells. See [Ink](../spells/ink.md).
+- **[Larva's Mask](../items/manus_relics/larva_mask.md)** — worn, the Manus do not hunt you until you strike them.
+- **[Larva's Gauntlet](../items/manus_relics/larva_gauntlet.md)**, **[The Dragon Head](../items/manus_relics/the_dragon_head.md)**
+- **[Manus Lantern](../items/manus_relics/manus_lantern.md)** — set it down as a lantern; held up, everything living nearby glows.
+- **[Staff of Animus](../items/gear/animus_staff.md)** — casts Ink Orbs and Ink Wells. See [Ink](../spells/ink.md).
 
 Each Manus move is also an [Ink scroll](../spells/ink.md).
 

@@ -5,13 +5,13 @@
 At dusk the world rolls for a Storm. If one comes, it is **forecast a day ahead**:
 
 - Everyone hears that a Storm is forecast.
-- The [Storm Almanac](../items/gear.md#storm_almanac) counts down the minutes, marked *Forecast*. If you carry
+- The [Storm Almanac](../items/gear/storm_almanac.md) counts down the minutes, marked *Forecast*. If you carry
   one, it tells you the time when the forecast begins, and again at ten minutes and at five.
 - The last two minutes are the warning: upward rain and the Nixie countdown.
 
 Operators can forecast one with `/weather storm forecast`, or `/weather storm forecast <seconds>` to make it land sooner.
 
-The [Wishing Orb](../items/gear.md#wishing_orb)'s calm can also calm a Storm that is only forecast.
+The [Wishing Orb](../items/gear/wishing_orb.md)'s calm can also calm a Storm that is only forecast.
 
 ## Unrest
 
@@ -28,7 +28,7 @@ Vertin also raises the Storm's chance while she stands on the island.
 
 ## Calling a Storm
 
-Use a [Critical Point](../items/gear.md#critical_point) on the **Spinning Wheel**. A window asks you to confirm
+Use a [Critical Point](../items/gear/critical_point.md) on the **Spinning Wheel**. A window asks you to confirm
 first and says plainly that the shard is spent and the Storm reaches everyone. *Not yet* keeps the shard.
 
 A Storm called this way comes at once, with no warning and no deadline.

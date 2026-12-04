@@ -3,7 +3,7 @@
 ## Foundation Standard Uniform
 
 The Arcanist armour: the St. Pavlov Foundation's white uniform. **Eyepiece, Coat, Trousers and Shoes.**
-See the [items](../items/gear.md#arcanist_helmet).
+See the [items](../items/gear/arcanist_helmet.md).
 
 - **Every piece** cuts the Storm's own damage by **20%**.
 - **2 pieces — Foundation Pass:** 15% more affinity with the islanders from everything that earns it, and 5% more
@@ -14,14 +14,14 @@ See the [items](../items/gear.md#arcanist_helmet).
 ## Vertin's set
 
 Vertin's own clothes: her tall hat, her long coat with teal trim, dark trousers and purple boots.
-See the [items](../items/gear.md#vertin_hat). It has a set bonus of its own; operators can check what it is doing
+See the [items](../items/gear/vertin_hat.md). It has a set bonus of its own; operators can check what it is doing
 for a player with `/reverseeon outfit`.
 
 ## Sonetto's set
 
 Three pieces from her clothes, with no helmet: **Dress**, **Stockings**, **Shoes**. Each gives the same protection
 as Vertin's set. Crafted from Arcanist Cloth, white wool, a gold nugget and an Arcanist Shard; repaired with
-Arcanist Cloth. See the [items](../items/gear.md#sonetto_dress).
+Arcanist Cloth. See the [items](../items/gear/sonetto_dress.md).
 
 **All three worn:** max mana **+100**, mana regeneration **+15%**, Sonetto's spell power **+15%** (with Iron's Spellbooks).
 
@@ -59,14 +59,14 @@ and writes them at its own rank, or your book's if higher.
 
 | Pen | Attack | Spell Power | Sonetto Spell Power | Mana Regen | Besides | Rank | Uses |
 |---|---|---|---|---|---|---|---|
-| [Glasfeder](../items/gear.md#glasfeder) | +4 | +30% | +20% | +25% | | I | 800 |
-| [Ceremony Stick](../items/gear.md#ceremony_stick) | +4.5 | +35% | +25% | +25% | Cooldown −5%, ATK +1 | II | 1000 |
-| [Exquisite Oblique Pen Set](../items/gear.md#oblique_pen_set) | +5 | +40% | +30% | +30% | Cooldown −5%, ATK +1, Crit Rate +5% | III | 1200 |
-| [In Praise of Poetry](../items/gear.md#in_praise_of_poetry) | +5.5 | +45% | +35% | +35% | Cooldown −5%, ATK +2, Crit Rate +8%, Crit DMG +10% | IV | 1500 |
+| [Glasfeder](../items/gear/glasfeder.md) | +4 | +30% | +20% | +25% | | I | 800 |
+| [Ceremony Stick](../items/gear/ceremony_stick.md) | +4.5 | +35% | +25% | +25% | Cooldown −5%, ATK +1 | II | 1000 |
+| [Exquisite Oblique Pen Set](../items/gear/oblique_pen_set.md) | +5 | +40% | +30% | +30% | Cooldown −5%, ATK +1, Crit Rate +5% | III | 1200 |
+| [In Praise of Poetry](../items/gear/in_praise_of_poetry.md) | +5.5 | +45% | +35% | +35% | Cooldown −5%, ATK +2, Crit Rate +8%, Crit DMG +10% | IV | 1500 |
 
 ## The Arcane Printer
 
-Lorentz Butterfly's [Arcane Printer](../items/gear.md#arcane_printer), worn in the Curios **back** slot.
+Lorentz Butterfly's [Arcane Printer](../items/gear/arcane_printer.md), worn in the Curios **back** slot.
 
 - **Worn:** +2 Armor, **+150 Max Mana**, **+15% Mana Regen**.
 - **Press H** to open its tables. Tabs above the panel switch between a **Crafting Table**, Iron's **Arcane Anvil**

@@ -54,7 +54,7 @@ brings After AD 778 back sooner.
 
 ## Durandal
 
-[Durandal](../items/gear.md#durandal) is A Knight's sword:
+[Durandal](../items/gear/durandal.md) is A Knight's sword:
 
 - a normal sword in your hand, **unbreakable**;
 - **3 spell slots**: imbue scrolls of **any school** at an Arcane Anvil;

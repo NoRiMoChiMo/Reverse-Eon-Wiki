@@ -28,7 +28,7 @@ police in London costs a tenth.
 
 ## The Gilded Annuity
 
-A [cage that keeps money instead of a bird](../items/suitcase_island.md#gilded_annuity). Unlock it at its own panel,
+A [cage that keeps money instead of a bird](../items/suitcase_island/gilded_annuity.md). Unlock it at its own panel,
 then leave it be: it settles a sum every few days whether or not you are anywhere near it. Collect before it fills.
 It keeps its upgrades when picked up. The Tome's How To pages explain how to make one pay.
 

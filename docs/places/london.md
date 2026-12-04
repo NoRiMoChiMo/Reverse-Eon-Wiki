@@ -11,7 +11,7 @@ A dimension that is one era of a city at a time. Its first is **London as it sto
 While it is off there is no way in: the Era Gate cannot be made or opened, the Reverse Dimension creative tab is hidden,
 and anyone inside is carried out.
 
-**The way in:** the [Era Gate](../items/reverse_dimension.md), made from stone bricks, Storm Fragments and a clock. Use
+**The way in:** the [Era Gate](../items/reverse_dimension/index.md), made from stone bricks, Storm Fragments and a clock. Use
 it to go to London. London's own gate, in **Trafalgar Square**, takes you back.
 
 ## The city
@@ -80,4 +80,4 @@ car **where somebody sees it**, and you are **wanted**: one star to five, shown 
 The **Reverse Dimension** creative tab has the Era Gate and 108 blocks: London stock brick, Portland stone, Welsh slate,
 stucco, wallpapers, tiles, asphalt, sash windows, the telephone box, the pillar box, street furniture, every piece of
 furniture, the casino's games, eleven doors, and the Citizen and Police Officer spawn eggs. See
-[Reverse Dimension](../items/reverse_dimension.md).
+[Reverse Dimension](../items/reverse_dimension/index.md).

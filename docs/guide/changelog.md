@@ -5,7 +5,7 @@ The biggest additions in 1.1.8. Each links to its page.
 ## New
 
 - **[The Flood](../storm/flood.md)** — a new weather set to its own music, which swallows the world and
-  resets it to 1999. Called with a [Blank Core](../items/manus_relics.md#blank_core) and a mended Spinning Wheel.
+  resets it to 1999. Called with a [Blank Core](../items/manus_relics/blank_core.md) and a mended Spinning Wheel.
 - **[Reverse Era: London before 1999](../places/london.md)** — a new dimension: traffic you can drive, people,
   the Metropolitan Police, a casino and 108 new blocks.
 - **[The Depth of Myth, remade](../places/depth.md)** — its own sea, twelve zones and 1700 metres deep, with

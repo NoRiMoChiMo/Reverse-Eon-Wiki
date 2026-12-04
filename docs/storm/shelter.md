@@ -4,9 +4,9 @@
 
 | Shelter | How it works |
 |---|---|
-| [Equilibrium Umbrella](../items/gear.md#equilibrium_umbrella) | **Held in your hand.** Keeps your Storm Syndrome clock full while you hold it. |
-| [Hofmann Knot](../items/gear.md#hofmann_knot) | **Right-click to use** (not held). It floats round you and shelters you until the Storm (or the Flood) has passed, then goes slack and lets go. |
-| [Protection Dove](../items/foundation.md#protection_dove) | Ground a Dove watches over is sheltered, and the Storm does not take it. |
+| [Equilibrium Umbrella](../items/gear/equilibrium_umbrella.md) | **Held in your hand.** Keeps your Storm Syndrome clock full while you hold it. |
+| [Hofmann Knot](../items/gear/hofmann_knot.md) | **Right-click to use** (not held). It floats round you and shelters you until the Storm (or the Flood) has passed, then goes slack and lets go. |
+| [Protection Dove](../items/foundation/protection_dove.md) | Ground a Dove watches over is sheltered, and the Storm does not take it. |
 | Leaving the Overworld | The Storm only rages in the Overworld (and in Reverse Era's London). The [island](../island/index.md) is the nearest way out. |
 
 ## The Equilibrium Umbrella

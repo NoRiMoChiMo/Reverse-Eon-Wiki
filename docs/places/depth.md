@@ -4,7 +4,7 @@ A sea of its own behind a painting: twelve zones deep, from the surface down to 
 
 ## Getting in
 
-Hang a [Myth Mural](../items/depth_of_myth.md#myth_mural) (it needs a clear 24×10 wall), or find one already hung in
+Hang a [Myth Mural](../items/depth_of_myth/myth_mural.md) (it needs a clear 24×10 wall), or find one already hung in
 the [Mural Hall](structures.md). **Stand before it, close enough that it is all you see, and look into it for five
 seconds.** Look away before then and it lets you go.
 
@@ -14,8 +14,8 @@ Every diver comes out onto **the island** at the surface: a white tower on a cli
 
 | | |
 |---|---|
-| [Mural Fragment](../items/depth_of_myth.md#mural_fragment) | **Hold for three seconds** to sink through the rock to the next floor down. Costs 2 fragments near the top, rising to 6. **Takes you no deeper than 500 m.** |
-| [Rising Raindrop](../items/depth_of_myth.md#rising_raindrop) | **Hold for three seconds** to rise to your mural. There is no door out: bring one in. |
+| [Mural Fragment](../items/depth_of_myth/mural_fragment.md) | **Hold for three seconds** to sink through the rock to the next floor down. Costs 2 fragments near the top, rising to 6. **Takes you no deeper than 500 m.** |
+| [Rising Raindrop](../items/depth_of_myth/rising_raindrop.md) | **Hold for three seconds** to rise to your mural. There is no door out: bring one in. |
 | On foot | Walk off an edge and you sink to the floor below. Below 500 m, this is the only way down. |
 | Swimming | **Tap jump twice** to swim; twice again to sink and walk the floor. |
 
@@ -60,7 +60,7 @@ They are Myth manifested: tougher the deeper.
 - **Coin pouches** on every floor, more the deeper: right-click or break one for a few Sharpodonty, now and then a
   **Deep Pearl**.
 - Chests in the [ruins](structures.md#in-the-depth-of-myth).
-- Over forty blocks of its own: see [Blocks of the Depth](../items/depth_blocks.md).
+- Over forty blocks of its own: see [Blocks of the Depth](../items/depth_blocks/index.md).
 
 ## Dethys
 

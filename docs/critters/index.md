@@ -4,17 +4,17 @@ Small reversed-world creatures to find, bond with, name, level up and fight besi
 
 ## Keeping a critter
 
-1. **Find one.** Each kind lives in its own biomes (below). The [Critter Radar](../items/critter_items.md#critter_radar)
+1. **Find one.** Each kind lives in its own biomes (below). The [Critter Radar](../items/critter_items/critter_radar.md)
    sweeps the Overworld for every critter in play.
-2. **Bond it** with [Critters Dust](../items/critter_items.md#critters_dusts) or a
-   [Critter Can](../items/critter_items.md#critter_can). A wild critter takes a Can far more readily than dust.
+2. **Bond it** with [Critters Dust](../items/critter_items/critters_dusts.md) or a
+   [Critter Can](../items/critter_items/critter_can.md). A wild critter takes a Can far more readily than dust.
 3. **Feed it to level it up.** It has four rolled stats that grow with it, judged against its own species.
-4. **Command it** with the [Critter Whistle](../items/critter_items.md#critter_whistle): sit, stand, follow, roam,
+4. **Command it** with the [Critter Whistle](../items/critter_items/critter_whistle.md): sit, stand, follow, roam,
    guard, attack. Shift-click a target to mark it before the attack order.
 5. **Board it** at Ms. NewBabel's **Critter Lodge** when you are not using it.
 
-A [Critter Vitamin](../items/critter_items.md#critter_vitamin) re-rolls all four stats (the new roll can be worse).
-The [Critter Crate](../items/critter_items.md#critter_crate) hands you a random critter.
+A [Critter Vitamin](../items/critter_items/critter_vitamin.md) re-rolls all four stats (the new roll can be worse).
+The [Critter Crate](../items/critter_items/critter_crate.md) hands you a random critter.
 
 The Tome's Bestiary keeps your records for each kind: how many you have bonded, your best roll, and your highest level.
 
@@ -22,7 +22,7 @@ The Tome's Bestiary keeps your records for each kind: how many you have bonded, 
 
 | | Critter | Special move | Lives in |
 |---|---|---|---|
-| <img class="re-icon-sm" src="../assets/icons/carbunclew_spawn_egg.png" alt=""> | **Carbunclew** | Harmless, curious, fond of following people. The first and commonest. | plains, meadows, forests, taiga, savanna |
+| <img class="re-icon-sm" src="../assets/icons/carbunclew_spawn_egg.png" alt=""> | **[Carbunclew](carbunclew.md)** | Harmless, curious, fond of following people. The first and commonest. | plains, meadows, forests, taiga, savanna |
 | <img class="re-icon-sm" src="../assets/icons/mushroom_lion_spawn_egg.png" alt=""> | **Mushroom-Lion** | *Spore Roar:* knocks foes back and weakens them, and gives you and your other critters Regeneration. | mushroom fields, dark forests, forests |
 | <img class="re-icon-sm" src="../assets/icons/steampunk_owl_spawn_egg.png" alt=""> | **Steampunk Owl** | *Clockwork Bolt:* a spark at enemies up to 12 blocks away that makes them glow. Glides; never takes fall damage. | taiga, snowy and old-growth taiga, windswept forests |
 | <img class="re-icon-sm" src="../assets/icons/alien_snail_spawn_egg.png" alt=""> | **Alien-Snail** | *Shell Guard:* badly hurt, it hides for five seconds, taking only 30% damage and healing. Its bite slows. | swamps, mangroves, jungles |
@@ -34,7 +34,7 @@ Critters also spawn in the matching biomes of Biomes O' Plenty and BYG.
 
 ## Evolution
 
-A **Mushroom-Lion** that reaches **level 8**, given a [Mycelium Heart](../items/critter_items.md#mycelium_heart)
+A **Mushroom-Lion** that reaches **level 8**, given a [Mycelium Heart](../items/critter_items/mycelium_heart.md)
 (glow berries, a red and a brown mushroom, Critters Dust and an amethyst shard), becomes a **Mycelium King**. It is the
 same pet, with the same name, level, experience, collar tag and roll, re-judged for its new species: bigger, much
 sturdier, with a crown of glowing mushrooms.

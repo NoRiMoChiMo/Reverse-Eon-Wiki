@@ -1,6 +1,6 @@
 # The Tome of the Eon
 
-The [Tome of the Eon](../items/tome.md#tome_of_the_eon) is the in-game guide: the whole mod in one book, **open from the
+The [Tome of the Eon](../items/tome/tome_of_the_eon.md) is the in-game guide: the whole mod in one book, **open from the
 start**.
 
 ## Chapters

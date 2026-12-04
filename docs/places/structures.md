@@ -19,7 +19,7 @@ is none.
 |---|---|
 | **Abandoned House** | A small abandoned house (and a snowy one), with suspicious blocks to brush. |
 | **Manus Outpost** | Black and deep-blue towers in plains, deserts, savannas, taigas and mountains, held by a Manus garrison. See [The Manus](../bestiary/manus.md#when-they-come). Also `/locate structure reverseeon:manus_outpost`. |
-| **The Guiding One's Camp** | A ruined camp round a stage, where [the Guiding One's Creation](../bestiary/bosses.md#the-guiding-ones-creation) rises. |
+| **The Guiding One's Camp** | A ruined camp round a stage, where [the Guiding One's Creation](../bestiary/guiding_ones_creation.md) rises. |
 | **The Mural Hall** | An ancient temple buried deep under the deepslate, with a Myth Mural already hung: a way into the [Depth of Myth](depth.md). A library, a treasury with suspicious gravel, a crypt, a sea shrine and an antechamber. The chart's X is far above it. |
 | **Dove Tower** | Built by you, to hold a [Protection Dove](../storm/shelter.md#the-dove-tower). |
 

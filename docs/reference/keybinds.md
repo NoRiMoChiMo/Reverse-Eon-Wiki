@@ -7,6 +7,7 @@ All of these can be changed in *Options → Controls → Key Binds → Reverse E
 | **R** (hold) | Open the [Arcanist Aura](../arcanist/aura.md) |
 | **C** | Open the [Suitcase Tablet](../island/tablet.md) |
 | **G** | Broom Jet: switch between hover and flight |
+| **Left Alt** | Broom Jet: descend in hover, rudder left in flight |
 | **H** | Open the [Arcane Printer](../guide/sets.md#the-arcane-printer) (while worn) |
 | **Z** | Unfinished Tune: The Reciter ([Vertin's Tunings](../arcanist/tunings.md#unfinished-tune)) |
 | **X** | Unfinished Tune: Sacrificial Convert |

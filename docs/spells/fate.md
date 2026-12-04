@@ -3,7 +3,7 @@
 The Spinning Wheel's own magic: what is owed, and returned. Gold where Ink is black. **No Afflatus** — Fate stands
 outside them.
 
-- **Scroll:** in the Scroll Forge with a [Soul Hourglass](../items/gear.md#soul_hourglass) as the focus.
+- **Scroll:** in the Scroll Forge with a [Soul Hourglass](../items/gear/soul_hourglass.md) as the focus.
 
 ## Thread of Return
 
@@ -26,7 +26,7 @@ Rules:
 
 ## The Wheel of Life
 
-The [Wheel of Life](../items/gear.md#soul_hourglass), used on the Spinning Wheel on the island, opens the same rite
+The [Wheel of Life](../items/gear/soul_hourglass.md), used on the Spinning Wheel on the island, opens the same rite
 with a gentler pull (a wider, slower band). It brings back **players and islanders**. It is spent only when a soul
 comes back.
 

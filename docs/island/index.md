@@ -1,6 +1,6 @@
 # The Island
 
-The [Timekeeper Suitcase](../items/suitcase_island.md#dimension_portal) holds a private island dimension: a floating
+The [Timekeeper Suitcase](../items/suitcase_island/dimension_portal.md) holds a private island dimension: a floating
 island with houses, waterfalls and animals, where the [islanders](../islanders/index.md) live. You run it from the
 [Computer Suitcase](computer.md) and the [Suitcase Tablet](tablet.md).
 

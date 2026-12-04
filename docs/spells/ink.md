@@ -5,7 +5,7 @@ The Manus's own magic: Animus's ink and the Lantern Bearers' light, as spells a 
 
 - **Scrolls:** in the Scroll Forge with **Black Substance** as the focus. Black Substance cannot be crafted.
 - **Power:** Ink spell power and Ink resistance are attributes of their own. The
-  [Staff of Animus](../items/gear.md#animus_staff) adds **+25% Ink power**.
+  [Staff of Animus](../items/gear/animus_staff.md) adds **+25% Ink power**.
 - **Colour:** Ink spells take your aura's colour (Lantern Light, Lantern Flare and Dragon's Breath keep their own).
 - Ink scrolls are black, with glowing blue writing and drops of ink running down the paper.
 

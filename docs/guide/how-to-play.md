@@ -33,7 +33,7 @@ quests and become your friends.
 
 **1. Set down the Suitcase.**
 The first player to join a world is given the <img class="re-inline" src="../../assets/icons/dimension_portal.png" alt="">
-**[Timekeeper Suitcase](../items/suitcase_island.md#dimension_portal)**. There is only one in each world, so
+**[Timekeeper Suitcase](../items/suitcase_island/dimension_portal.md)**. There is only one in each world, so
 whoever holds it is the door for everyone. Right-click a block to set it down somewhere in the Overworld you will
 come back to.
 
@@ -70,8 +70,8 @@ When the countdown reaches zero, anyone in the Overworld without shelter is stru
 **Going out to fight.** The Storm is also where the loot is. When you are ready to brave it:
 
 - Its [monsters](../storm/monsters.md) drop <img class="re-inline" src="../../assets/icons/critters_dusts.png" alt="">
-  **[Critters Dusts](../items/critter_items.md#critters_dusts)** and
-  <img class="re-inline" src="../../assets/icons/storm_fragment.png" alt=""> **[Storm Fragments](../items/materials.md#storm_fragment)**,
+  **[Critters Dusts](../items/critter_items/critters_dusts.md)** and
+  <img class="re-inline" src="../../assets/icons/storm_fragment.png" alt=""> **[Storm Fragments](../items/materials/storm_fragment.md)**,
   and pay **[Sharpodonty](../islanders/sharpodonty.md)**, the island's coin.
 - Every hit the Storm lands on you earns **Arcanist EXP**.
 - Step back into the Suitcase when Storm Syndrome's clock gets too high.
@@ -85,12 +85,12 @@ With Critters Dusts from the Storm, the mod's crafting opens up. Almost everythi
 
 | Make | From | What it is for |
 |---|---|---|
-| <img class="re-inline" src="../../assets/icons/arcanist_powder.png" alt=""> [Arcanist Powder](../items/materials.md#arcanist_powder) ×8 | 4 Critters Dusts, 5 Gunpowder | Nearly every recipe in the mod |
-| <img class="re-inline" src="../../assets/icons/hofmann_knot.png" alt=""> [Hofmann's Knot](../items/gear.md#hofmann_knot) | 6 String (or Lead, or any rope), 1 Arcanist Powder | **One-use shelter.** Right-click it during a Storm: a ring shields you until the Storm passes. |
-| <img class="re-inline" src="../../assets/icons/arcanist_ingot.png" alt=""> [Arcanist Ingot](../items/materials.md#arcanist_ingot) | Arcanist Powder and Iron Ingots, or smelt Arcanist Ore (deep, like diamond) | Gear and blocks |
-| <img class="re-inline" src="../../assets/icons/arcanist_cloth.png" alt=""> [Arcanist Cloth](../items/materials.md#arcanist_cloth) ×8 | 8 Arcanist Powder, 1 Wool | The Umbrella and the uniform |
-| <img class="re-inline" src="../../assets/icons/equilibrium_umbrella.png" alt=""> [Equilibrium Umbrella](../items/gear.md#equilibrium_umbrella) | Arcanist Cloth, Hofmann's Knots, Arcanist Ingots, an Arcanist Shard | **Lasting shelter.** Hold it in either hand and the Storm cannot touch you. Lasts about five Storms; mend it with Phantom Membrane. |
-| <img class="re-inline" src="../../assets/icons/storm_almanac.png" alt=""> [Storm Almanac](../items/gear.md#storm_almanac) | Arcanist Powder, a Clock, a Storm Fragment | A pocket watch that shows the odds of a Storm tonight, and counts down to a forecast one. |
+| <img class="re-inline" src="../../assets/icons/arcanist_powder.png" alt=""> [Arcanist Powder](../items/materials/arcanist_powder.md) ×8 | 4 Critters Dusts, 5 Gunpowder | Nearly every recipe in the mod |
+| <img class="re-inline" src="../../assets/icons/hofmann_knot.png" alt=""> [Hofmann's Knot](../items/gear/hofmann_knot.md) | 6 String (or Lead, or any rope), 1 Arcanist Powder | **One-use shelter.** Right-click it during a Storm: a ring shields you until the Storm passes. |
+| <img class="re-inline" src="../../assets/icons/arcanist_ingot.png" alt=""> [Arcanist Ingot](../items/materials/arcanist_ingot.md) | Arcanist Powder and Iron Ingots, or smelt Arcanist Ore (deep, like diamond) | Gear and blocks |
+| <img class="re-inline" src="../../assets/icons/arcanist_cloth.png" alt=""> [Arcanist Cloth](../items/materials/arcanist_cloth.md) ×8 | 8 Arcanist Powder, 1 Wool | The Umbrella and the uniform |
+| <img class="re-inline" src="../../assets/icons/equilibrium_umbrella.png" alt=""> [Equilibrium Umbrella](../items/gear/equilibrium_umbrella.md) | Arcanist Cloth, Hofmann's Knots, Arcanist Ingots, an Arcanist Shard | **Lasting shelter.** Hold it in either hand and the Storm cannot touch you. Lasts about five Storms; mend it with Phantom Membrane. |
+| <img class="re-inline" src="../../assets/icons/storm_almanac.png" alt=""> [Storm Almanac](../items/gear/storm_almanac.md) | Arcanist Powder, a Clock, a Storm Fragment | A pocket watch that shows the odds of a Storm tonight, and counts down to a forecast one. |
 
 !!! tip "Make Hofmann's Knots first"
     String is easy to find, so a few Knots are the cheapest way to stay out in a Storm and keep fighting.
@@ -105,7 +105,7 @@ and each has a few things they love. Bonds grow in steps and open new lines, fav
 
 **Bring the others home.** Not every islander is there from the start. Make
 <img class="re-inline" src="../../assets/icons/soul_hourglass.png" alt="">
-**[The Wheel of Life](../items/gear.md#soul_hourglass)**, use it on the island's **Spinning Wheel**, choose
+**[The Wheel of Life](../items/gear/soul_hourglass.md)**, use it on the island's **Spinning Wheel**, choose
 who is missing, and pull them back up the thread.
 
 **Earn coin.** Sharpodonty is a balance, not an item, and you lose a share of it when you die. It comes from:
@@ -114,7 +114,7 @@ who is missing, and pull them back up the thread.
 - the [Quest Board](../islanders/quests.md): hang one on a wall for postings that change every year,
 - Sotheby, who buys three goods a day,
 - coin pouches in the [Depth of Myth](../places/depth.md),
-- a [Gilded Annuity](../items/suitcase_island.md#gilded_annuity), which earns while you are away.
+- a [Gilded Annuity](../items/suitcase_island/gilded_annuity.md), which earns while you are away.
 
 **Spend it.** Lilya sells maps to the mod's structures and upgrades the Broom Jet; Ms. NewBabel runs the Critter
 Shop; Regulus sells music discs. Vertin's shop takes **Storm Fragments**, which the Ledger's quests pay out.
@@ -130,7 +130,7 @@ Sonetto's, and raises your damage and your mana. An **Arcanist Shard** handed to
 [The Arcanist](../arcanist/index.md).
 
 **Get your Arcanist ID.** Craft the <img class="re-inline" src="../../assets/icons/arcanist_id.png" alt="">
-**[Arcanist ID](../items/artifacts.md#arcanist_id)** (Black Substance, Arcanist Powder, an Arcanist Shard) and
+**[Arcanist ID](../items/artifacts/arcanist_id.md)** (Black Substance, Arcanist Powder, an Arcanist Shard) and
 wear it in a Curios slot.
 
 **Open your Aura.** At **level 50**, hold your Arcanist ID and talk to Sonetto: she reads your colour. Then
@@ -141,7 +141,7 @@ ten Flow points in a fight and holding R may open a **Flow Stage** instead.
 [schools of spells](../spells/index.md).
 
 **Keep a build in the Overworld.** Craft a <img class="re-inline" src="../../assets/icons/dove_tower.png" alt="">
-**[Dove Tower](../items/foundation.md#dove_tower)**. It raises a tower with a Protection Dove on top, and
+**[Dove Tower](../items/foundation/dove_tower.md)**. It raises a tower with a Protection Dove on top, and
 everything inside its golden barrier survives the Storm. Build it high: a Dove on a mountain covers far more
 than one in a valley. The Manus will raid it during Storms, so defend it.
 

@@ -16,11 +16,11 @@ The mod runs without the optional mods and skips what needs them.
 
 ## Your first hour
 
-1. **Open the Tome.** You start with the [Tome of the Eon](../items/tome.md#tome_of_the_eon). It opens at
+1. **Open the Tome.** You start with the [Tome of the Eon](../items/tome/tome_of_the_eon.md). It opens at
    **What next**, which tells you what is waiting for you, and its **How To** pages (in the *You* chapter) walk
    you through each part of the mod.
 2. **Set down the Suitcase.** The first player into a world is given the
-   [Timekeeper Suitcase](../items/suitcase_island.md#dimension_portal), the way to the island. Right-click a block
+   [Timekeeper Suitcase](../items/suitcase_island/dimension_portal.md), the way to the island. Right-click a block
    to set it down, right-click it to open it, and again to step in. See [The Island](../island/index.md).
 3. **Talk to Vertin.** She is on the island from the start. Her **Ledger** holds the quests that lead you through
    the mod.

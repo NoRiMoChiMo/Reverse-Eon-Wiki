@@ -1,6 +1,6 @@
 # The Suitcase Tablet
 
-The [Suitcase Tablet](../items/suitcase_island.md#suitcase_tablet) is the island's network in your hand: every
+The [Suitcase Tablet](../items/suitcase_island/suitcase_tablet.md) is the island's network in your hand: every
 linked box as one list, crafting stations, and the islanders' tabs. Press **C** to open it.
 
 ## Linking

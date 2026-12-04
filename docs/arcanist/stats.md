@@ -65,9 +65,9 @@ material round an Iron's Blank Rune**.
 
 | Rune | Material | Made from |
 |---|---|---|
-| Beast Rune | [Beast Fang](../items/materials.md#beast_fang) | bone, leather, rabbit hide |
-| Plant Rune | [Verdant Sprout](../items/materials.md#verdant_sprout) | seeds, moss, bone meal, a sapling |
-| Star Rune | [Star Fragment](../items/materials.md#star_fragment) | glowstone, an amethyst shard, a firework star |
-| Mineral Rune | [Mineral Geode](../items/materials.md#mineral_geode) | raw iron, copper and gold, quartz |
-| Spirit Rune | [Spirit Wisp](../items/materials.md#spirit_wisp) | soul sand, a phantom membrane, a glow ink sac |
-| Intellect Rune | [Insight Quill](../items/materials.md#insight_quill) | a feather, an ink sac, a book, lapis |
+| Beast Rune | [Beast Fang](../items/materials/beast_fang.md) | bone, leather, rabbit hide |
+| Plant Rune | [Verdant Sprout](../items/materials/verdant_sprout.md) | seeds, moss, bone meal, a sapling |
+| Star Rune | [Star Fragment](../items/materials/star_fragment.md) | glowstone, an amethyst shard, a firework star |
+| Mineral Rune | [Mineral Geode](../items/materials/mineral_geode.md) | raw iron, copper and gold, quartz |
+| Spirit Rune | [Spirit Wisp](../items/materials/spirit_wisp.md) | soul sand, a phantom membrane, a glow ink sac |
+| Intellect Rune | [Insight Quill](../items/materials/insight_quill.md) | a feather, an ink sac, a book, lapis |

@@ -25,8 +25,8 @@ Hold **R** to open the [Arcanist Aura](aura.md): a short buff you can use often,
 ## Arcanist gear
 
 - **[Foundation Standard Uniform](../guide/sets.md#foundation-standard-uniform)** — the Arcanist armour set.
-- **[Forget Glasses](../items/artifacts.md#forget_glasses)** — show what others would rather hide.
-- **[Arcanist ID](../items/artifacts.md#arcanist_id)** — worn in a Curios slot.
+- **[Forget Glasses](../items/artifacts/forget_glasses.md)** — show what others would rather hide.
+- **[Arcanist ID](../items/artifacts/arcanist_id.md)** — worn in a Curios slot.
 
 ## Vertin's tunings
 

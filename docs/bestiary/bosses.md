@@ -2,39 +2,8 @@
 
 ## The Guiding One's Creation
 
-A colossus of glossy black and gold, **sixty blocks tall**. She never moves. Watch her halo.
-
-### Finding her
-
-Her **camps** are ruined camps of teal canopies, crates and dead black trees round a stage, in plains, meadows,
-savanna, forests and taiga. A small black **puddle** in front of the stage marks where she rises. Lilya sells a chart
-to the nearest camp.
-
-### Summoning her
-
-Drop **19 Black Substance** into the puddle. Her pool spreads for 10 seconds, then she rises. Black Substance cannot be
-crafted: it comes from special events and the Storm.
-
-### Her skills
-
-| Skill | |
-|---|---|
-| **Sublime Phantasm** | Starbursts round you, again and again |
-| **Murmurs of Reality** | Her halo hunts you and fires from the sky |
-| **The Glitch** | Lines of broken light strike the ground |
-| **Descent After Vanishing** | Her ultimate: waves of light, then her ink pours from the sky and floods the camp |
-
-### Her phases
-
-| Phase | |
-|---|---|
-| 1 | Starbursts and her halo |
-| 2 | More Fonts, and the Glitch. Music: *Shadowed Pulse* |
-| 3 | More Fonts, and she casts faster. Music: *Apocalyptic Ascent* |
-
-**The Fonts** are pillars of her ink that rise and heal her. **Break them.**
-
-She drops **Guiding Gold**, the focus for the [Guiding One's spells](../spells/guiding-one.md).
+**[Full page](guiding_ones_creation.md).** A colossus of glossy black and gold, sixty blocks tall, summoned with
+19 Black Substance at one of her camps. She never moves; break her Fonts. She drops **Guiding Gold**.
 
 ## Forget Me Not
 

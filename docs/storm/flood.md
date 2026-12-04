@@ -14,14 +14,14 @@ The Flood is a weather beside the Storm and above it, set to its own music. It l
 
 ### 1. Mend a Spinning Wheel
 
-A [Spinning Wheel](../items/suitcase_island.md#spinning_wheel) set down anywhere but the island **stands broken**
-and does nothing. In the **Overworld**, use **3 [Black Substance Blocks](../items/materials.md#black_substance_block)**
+A [Spinning Wheel](../items/suitcase_island/spinning_wheel.md) set down anywhere but the island **stands broken**
+and does nothing. In the **Overworld**, use **3 [Black Substance Blocks](../items/materials/black_substance_block.md)**
 on a broken wheel to mend it in black and gold. Taken down, a mended wheel gives the blocks back. You can have as
 many wheels as you like off the island.
 
 ### 2. Make a Blank Core
 
-Craft a [Blank Core](../items/manus_relics.md#blank_core): a Heart of the Sea in the middle, six Black Substance
+Craft a [Blank Core](../items/manus_relics/blank_core.md): a Heart of the Sea in the middle, six Black Substance
 Blocks round it, and two Wheels of Life above and below.
 
 ### 3. Wake it

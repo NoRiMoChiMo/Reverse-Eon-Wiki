@@ -6,7 +6,7 @@ blocks and creatures apart. When it ends, the year changes and the Overworld is 
 ## How a Storm comes
 
 1. **The forecast.** At dusk the world rolls for a Storm. If one comes, everyone is told it is **forecast**,
-   and the [Storm Almanac](../items/gear.md#storm_almanac) counts down the minutes. See
+   and the [Storm Almanac](../items/gear/storm_almanac.md) counts down the minutes. See
    [Forecast, Unrest and Calling It](forecast.md).
 2. **Premonitions.** In the second half of the forecast you may sense the era the Storm is bound for: hooves on
    cobbles, a far siren, a modem screaming. They are harmless.
