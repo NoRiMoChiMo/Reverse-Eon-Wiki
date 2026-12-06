@@ -88,3 +88,50 @@ Raise your bond by talking and by gifts. **Loves:** music discs, note blocks, ju
 ## Island bonus
 
 While Regulus lives on your island: **+30%** swim speed, and you hold your breath a little longer. Click the face in the **Island Bonuses** bar to switch it off or on.
+
+## As a 3D model
+
+With **Islanders as 3D models** on (in the **People & Coin** settings; on by default), Regulus is drawn as an
+anime-style figure of her own, after her art in Reverse: 1999: the puffy white cap, the chunky black sunglasses,
+the red bomber, the navy dress and her big backpack. Switch it off to see her as the player-shaped figure in her skin.
+*(The pictures here are renders of the mod's model files, not screenshots from the game.)*
+
+<img class="re-turnaround" src="../../assets/shots/regulus/model/turnaround.webp" alt="Regulus's 3D model from five sides: three-quarter, front, three-quarter, side and back">
+
+### How she moves
+
+<div class="re-gallery">
+<figure><img src="../../assets/shots/regulus/model/idle.webp" alt="Regulus standing" loading="lazy"><figcaption><b>Standing.</b> A song is always playing in her head: her knees give on the beat, her hips sway, her toe taps. Now and then the song takes her, and she lowers her glasses for a look at you over them.</figcaption></figure>
+<figure class="re-wide"><img src="../../assets/shots/regulus/model/walk.webp" alt="Regulus walking, from the side and three-quarter" loading="lazy"><figcaption><b>Walking.</b> A swagger and a spring in her step, her left hand keeping hold of her bag's strap. Each step pushes her skirt out, and it swings back after.</figcaption></figure>
+<figure class="re-wide"><img src="../../assets/shots/regulus/model/jog.webp" alt="Regulus jogging, from the side and three-quarter" loading="lazy"><figcaption><b>Jogging.</b> Her jacket's open fronts, her backpack, its loose strap and its charms all swing after her.</figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/cheer.webp" alt="Regulus cheering" loading="lazy"><figcaption><b>Cheering</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/wave.webp" alt="Regulus waving" loading="lazy"><figcaption><b>Waving</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/stretch.webp" alt="Regulus stretching" loading="lazy"><figcaption><b>Stretching</b></figcaption></figure>
+</div>
+
+### Her faces
+
+Her sunglasses move with her face. When she smiles, thinks, is sad or cries, they are pushed up onto her cap, so you
+see her eyes. When she is shocked they slip down her nose, and when she is hurt they are knocked askew. When she is
+smug she lowers them for a look over them. For a plain word or a glare they stay on.
+
+<div class="re-gallery re-faces">
+<figure><img src="../../assets/shots/regulus/model/face_happy.webp" alt="Happy" loading="lazy"><figcaption><b>Happy</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_delight.webp" alt="Delighted" loading="lazy"><figcaption><b>Delighted</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_smug.webp" alt="Smug" loading="lazy"><figcaption><b>Smug</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_think.webp" alt="Thinking" loading="lazy"><figcaption><b>Thinking</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_awe.webp" alt="Amazed" loading="lazy"><figcaption><b>Amazed</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_shock.webp" alt="Shocked" loading="lazy"><figcaption><b>Shocked</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_sad.webp" alt="Sad" loading="lazy"><figcaption><b>Sad</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_cry.webp" alt="Crying" loading="lazy"><figcaption><b>Crying</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_angry.webp" alt="Angry" loading="lazy"><figcaption><b>Angry</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_shy.webp" alt="Shy" loading="lazy"><figcaption><b>Shy</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_nervous.webp" alt="Nervous" loading="lazy"><figcaption><b>Nervous</b></figcaption></figure>
+<figure><img src="../../assets/shots/regulus/model/face_hurt.webp" alt="Hurt" loading="lazy"><figcaption><b>Hurt</b></figcaption></figure>
+</div>
+
+### Her backpack
+
+<div class="re-gallery re-one">
+<figure><img src="../../assets/shots/regulus/model/bag.webp" alt="Regulus's backpack" loading="lazy"><figcaption>A big navy backpack slung on her left shoulder, piped in red. A white sheet, a record half out of its sleeve, a cream sheet and a folder stick out of its mouth. Its handle curls over like a question mark, its other strap hangs loose down its face, and a pair of music notes and a silver star dangle from its zip. What she holds in her left hand is its strap, her peace-sign badge pinned on it.</figcaption></figure>
+</div>
