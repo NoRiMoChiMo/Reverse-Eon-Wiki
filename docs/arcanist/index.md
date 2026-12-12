@@ -20,7 +20,7 @@ Talk to Sonetto to open the Arcanist screen:
 
 ## The aura
 
-Hold **R** to open the [Arcanist Aura](aura.md): a short buff you can use often, and the rarer **Flow Stage**.
+Tap **R** fast to call up your [aura](aura.md): a short buff you can use often, and the rarer **Flow Stage**. From level 50, one of five auras.
 
 ## Arcanist gear
 

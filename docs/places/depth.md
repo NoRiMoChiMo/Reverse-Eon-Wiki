@@ -38,6 +38,7 @@ Your depth shows at the top of the screen (below 1000 m it does not always read 
 | **Ink Deep** | 600–1000 m | Water dark as ink. |
 | **Drowned Archive** | 600–1000 m | Pale marble halls without a roof, scroll weed unrolling. |
 | **The Maw** | 600–1000 m | Red-black, a floor of flesh and teeth, vents that breathe. |
+| *Bedrock* | 988–1016 m | A floor of bedrock between the Maw and the Silence, with a few narrow wells through it. |
 | **The Silence** | to 1700 m | Nearly 700 m of black water with no floor, and columns of stone. *Something down here is listening.* |
 | **???** | 1700 m | The last floor. The darkest place there is. *You were not invited.* |
 
@@ -47,8 +48,8 @@ Depth's own music.
 ## What lives there
 
 - **Between 200 m and 800 m:** the drowned.
-- **Above and below:** only the Depth's own: [AC-02](../bestiary/wild.md#ac-02) in the upper water and
-  [Gorgons](../bestiary/wild.md#the-gorgon) in the abyssal and hadal dark.
+- **Above and below:** only the Depth's own: [AC-02](../bestiary/ac_02.md) in the upper water and
+  [Gorgons](../bestiary/gorgon.md) in the abyssal and hadal dark.
 - Schools of fish in the light, squid in the twilight, glow squid in the dark.
 
 They are Myth manifested: tougher the deeper.

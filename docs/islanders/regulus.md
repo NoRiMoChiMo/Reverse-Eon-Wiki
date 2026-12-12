@@ -29,16 +29,16 @@
 | Do this | Keys |
 |---|---|
 | Talk | ++right-button++ Regulus |
-| Have them follow you | ++shift+right-button++ Regulus |
+| Have her follow you | ++shift+right-button++ Regulus |
 
 ![Talking to Regulus, numbered](../assets/shots/regulus/talk.webp)
 
 <ol class="re-callouts" markdown>
 <li><b>Who you are talking to.</b></li>
 <li><b>What Regulus says.</b> Each answer you pick gets a new line.</li>
-<li><b>What do you offer?</b> opens the window (below).</li>
+<li><b>What do you offer?</b> opens her window (below).</li>
 <li><b>Let's talk a while.</b> A chat raises your bond a little. It works once in a while; between times it is faded.</li>
-<li><b>I've brought you something.</b> Hands over a flower, a <a href="../../items/suitcase_island/wrapped_keepsake/">Wrapped Keepsake</a> or a gift Regulus loves, from your inventory. Faded when you carry nothing Regulus would take, or a gift was given too recently.</li>
+<li><b>I've brought you something.</b> Hands over a flower, a <a href="../../items/gear/wrapped_keepsake/">Wrapped Keepsake</a> or a gift Regulus loves, from your inventory. Faded when you carry nothing Regulus would take, or a gift was given too recently.</li>
 <li><b>Goodbye</b> closes the talk.</li>
 <li><b>Your bond</b> with Regulus.</li>
 </ol>
@@ -87,7 +87,7 @@ Raise your bond by talking and by gifts. **Loves:** music discs, note blocks, ju
 
 ## Island bonus
 
-While Regulus lives on your island: **+30%** swim speed, and you hold your breath a little longer. Click the face in the **Island Bonuses** bar to switch it off or on.
+While Regulus lives on your island: **+30%** swim speed, and you hold your breath a little longer. Click her face in the **Island Bonuses** bar to switch it off or on.
 
 ## As a 3D model
 

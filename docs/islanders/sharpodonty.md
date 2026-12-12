@@ -16,7 +16,7 @@ Sotheby's bond **Appraiser's Eye** makes every Sharpodonty you earn worth 20% mo
 
 ## Spending it
 
-- Lilya's Broom Jet upgrades and charts
+- Lilya's Su-01вe upgrades, charts and stores
 - Regulus's Disc Shop
 - Ms. NewBabel's critter goods and Wares
 - The casino in London
@@ -29,7 +29,7 @@ police in London costs a tenth.
 ## The Gilded Annuity
 
 A [cage that keeps money instead of a bird](../items/suitcase_island/gilded_annuity.md). Unlock it at its own panel,
-then leave it be: it settles a sum every few days whether or not you are anywhere near it. Collect before it fills.
+then leave it be: it pays coin into its vault every few seconds, whether or not you are anywhere near it. Collect before it fills.
 It keeps its upgrades when picked up. The Tome's How To pages explain how to make one pay.
 
 Operators can check every Annuity nearby, and what it owes whom, with `/reverseeon annuity [radius]`.

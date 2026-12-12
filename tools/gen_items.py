@@ -71,6 +71,8 @@ placed = {i for _, ids in SECTIONS for i in ids}
 for key, rel in (("depth_blocks", "depth/DepthBlocks.java"), ("inked_blocks", "ink/InkedBlocks.java"),
                  ("reverse_dimension", "era/EraBlocks.java")):
     src = read(os.path.join(JAVA, rel))
+    if key == "depth_blocks":  # the Mural Hall's own blocks stand with the Depths' (1.1.8)
+        src += read(os.path.join(JAVA, "depth/HallBlocks.java"))
     ids = []
     for s in re.findall(r'"([a-z0-9_]+)"', src):
         for cand in (s, "inked_" + s):

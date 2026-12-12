@@ -73,6 +73,7 @@ nav:
       - Matilda: spells/matilda.md
       - Charon: spells/charon.md
       - A Knight: spells/a-knight.md
+      - Druvis: spells/druvis.md
       - The Guiding One: spells/guiding-one.md
       - Ink: spells/ink.md
       - Fate: spells/fate.md
@@ -87,11 +88,10 @@ nav:
       - Euphoria Items: items/euphoria/index.md
       - Artifacts: items/artifacts/index.md
       - The Foundation: items/foundation/index.md
-      - Manus Relics: items/manus_relics/index.md
-      - Critter Items: items/critter_items/index.md
+      - Manus Vindictae: items/manus_vindictae/index.md
+      - Critters: items/critters/index.md
       - Materials: items/materials/index.md
       - The Depth of Myth: items/depth_of_myth/index.md
-      - Others: items/others/index.md
       - Blocks of the Depth: items/depth_blocks/index.md
       - Inked Blocks: items/inked_blocks/index.md
       - Reverse Dimension: items/reverse_dimension/index.md
@@ -117,13 +117,40 @@ nav:
   - Critters:
       - critters/index.md
       - Carbunclew: critters/carbunclew.md
+      - Mushroom-Lion: critters/mushroom_lion.md
+      - Mycelium King: critters/mycelium_king.md
+      - Steampunk Owl: critters/steampunk_owl.md
+      - Alien-Snail: critters/alien_snail.md
+      - Green Slime-Cat: critters/slime_cat.md
+      - Deer-Horn Skull-Plant: critters/skull_plant.md
+      - Critter Kingbunclew: critters/critter_kingbunclew.md
       - Critter Gear: critters/gear.md
+      - The Work Station: critters/work-station.md
   - Bestiary:
       - bestiary/index.md
       - Bosses: bestiary/bosses.md
       - The Guiding One's Creation: bestiary/guiding_ones_creation.md
-      - The Manus Vindictae: bestiary/manus.md
-      - The Wild: bestiary/wild.md
+      - Forget Me Not: bestiary/forget_me_not.md
+      - The Manus Vindictae:
+          - bestiary/manus.md
+          - Masked Follower (Amazon): bestiary/masked_follower_amazon.md
+          - Masked Thrall: bestiary/masked_follower_thrall.md
+          - Larva: bestiary/larva.md
+          - Lantern Bearer: bestiary/lantern_bearer.md
+          - Animus: bestiary/animus.md
+          - Veiled Acolyte: bestiary/veiled_acolyte.md
+      - The Wild:
+          - bestiary/wild.md
+          - AC-02: bestiary/ac_02.md
+          - The Gorgon: bestiary/gorgon.md
+          - Mánagarm: bestiary/managarm.md
+          - Munchalo: bestiary/munchalo.md
+          - The Mountain Ghost: bestiary/mountain_ghost.md
+      - Storm Monsters:
+          - Skeleton: bestiary/storm_skeleton.md
+          - Zombie: bestiary/storm_zombie.md
+          - Spider: bestiary/storm_spider.md
+          - Creeper: bestiary/storm_creeper.md
   - Places:
       - Reverse Era (London): places/london.md
       - The Depth of Myth: places/depth.md

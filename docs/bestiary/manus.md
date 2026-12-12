@@ -7,19 +7,19 @@ modpack can add its own. Their Afflatus is **Intellect**. They hunt every island
 
 | | Creature | |
 |---|---|---|
-| <img class="re-icon-sm" src="../../assets/icons/masked_follower_amazon_spawn_egg.png" alt=""> | **Masked Follower (Amazon)** | Wears a face that is not her own. Breathes violet fire through the **Dragon Head**: step out of the cone. |
-| <img class="re-icon-sm" src="../../assets/icons/masked_follower_thrall_spawn_egg.png" alt=""> | **Masked Thrall** | What is left of someone the mask kept. The Follower's lesser company. |
-| <img class="re-icon-sm" src="../../assets/icons/forget_me_not_spawn_egg.png" alt=""> | **Forget Me Not** | A mini boss. See [Bosses](bosses.md#forget-me-not). |
-| <img class="re-icon-sm" src="../../assets/icons/larva_spawn_egg.png" alt=""> | **Larva** | Elite, close range only, 90 health. A **Flurry** (the last blow poisons), a **Lunge** along a straight line (step off the line), a **Grave Slam** (leave the red ring), and a hook that reels you in. **Always drops Larva's Mask.** |
-| <img class="re-icon-sm" src="../../assets/icons/lantern_bearer_spawn_egg.png" alt=""> | **Lantern Bearer** | Walks with Larva. Its mark makes you glow, and the Manus hit the marked 15% harder. When its lantern swells, **look away**: it blinds. One in ten drops its **Manus Lantern**. |
-| <img class="re-icon-sm" src="../../assets/icons/animus_spawn_egg.png" alt=""> | **Animus** | Elite, keeps its distance, 120 health. Ink orbs, a well that erupts under you, a tide of geysers, a sweep; raises Veiled Acolytes. **Always drops the Staff of Animus.** |
-| <img class="re-icon-sm" src="../../assets/icons/veiled_acolyte_spawn_egg.png" alt=""> | **Veiled Acolyte** | Animus's following. Ink darts, a splash that slows, and it mends its kin. **Strike it to break the threads.** |
+| <img class="re-icon-sm" src="../../assets/icons/masked_follower_amazon_spawn_egg.png" alt=""> | **[Masked Follower (Amazon)](masked_follower_amazon.md)** | Wears a face that is not her own. Breathes violet fire through the **Dragon Head**: step out of the cone. |
+| <img class="re-icon-sm" src="../../assets/icons/masked_follower_thrall_spawn_egg.png" alt=""> | **[Masked Thrall](masked_follower_thrall.md)** | What is left of someone the mask kept. The Follower's lesser company. |
+| <img class="re-icon-sm" src="../../assets/icons/forget_me_not_spawn_egg.png" alt=""> | **[Forget Me Not](forget_me_not.md)** | A mini boss who fights in three acts. |
+| <img class="re-icon-sm" src="../../assets/icons/larva_spawn_egg.png" alt=""> | **[Larva](larva.md)** | Elite, close range only, 90 health. A **Flurry** (the last blow poisons), a **Lunge** along a straight line (step off the line), a **Grave Slam** (leave the red ring), and a hook that reels you in. **Always drops Larva's Mask.** |
+| <img class="re-icon-sm" src="../../assets/icons/lantern_bearer_spawn_egg.png" alt=""> | **[Lantern Bearer](lantern_bearer.md)** | Walks with Larva. Its mark makes you glow, and the Manus hit the marked 15% harder. When its lantern swells, **look away**: it blinds. One in ten drops its **Manus Lantern**. |
+| <img class="re-icon-sm" src="../../assets/icons/animus_spawn_egg.png" alt=""> | **[Animus](animus.md)** | Elite, keeps its distance, 120 health. Ink orbs, a well that erupts under you, a tide of geysers, a sweep; raises Veiled Acolytes. **Always drops the Staff of Animus.** |
+| <img class="re-icon-sm" src="../../assets/icons/veiled_acolyte_spawn_egg.png" alt=""> | **[Veiled Acolyte](veiled_acolyte.md)** | Animus's following. Ink darts, a splash that slows, and it mends its kin. **Strike it to break the threads.** |
 
 ## Their relics
 
-- **[Larva's Mask](../items/manus_relics/larva_mask.md)** — worn, the Manus do not hunt you until you strike them.
-- **[Larva's Gauntlet](../items/manus_relics/larva_gauntlet.md)**, **[The Dragon Head](../items/manus_relics/the_dragon_head.md)**
-- **[Manus Lantern](../items/manus_relics/manus_lantern.md)** — set it down as a lantern; held up, everything living nearby glows.
+- **[Larva's Mask](../items/manus_vindictae/larva_mask.md)** — worn, the Manus do not hunt you until you strike them.
+- **[Larva's Gauntlet](../items/manus_vindictae/larva_gauntlet.md)**, **[The Dragon Head](../items/manus_vindictae/the_dragon_head.md)**
+- **[Manus Lantern](../items/manus_vindictae/manus_lantern.md)** — set it down as a lantern; held up, everything living nearby glows.
 - **[Staff of Animus](../items/gear/animus_staff.md)** — casts Ink Orbs and Ink Wells. See [Ink](../spells/ink.md).
 
 Each Manus move is also an [Ink scroll](../spells/ink.md).

@@ -15,6 +15,12 @@
 </table>
 </div>
 
+Lorentz Butterfly's printer, worn on the back.  
+In the Curios back slot: +2 armour, and with Iron's +150 max mana and +15% mana regen.  
+Press H to open its tables: a crafting table, an Arcane Anvil and an Inscription Table.
+
+*Made round an anvil and a table of Iron's.*
+
 - Tens of thousands of arcane skills, running at once. An ornate "M" on the casing.
 - Worn on the back: press … to open its tables
 

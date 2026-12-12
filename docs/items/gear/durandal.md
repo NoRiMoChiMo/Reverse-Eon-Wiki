@@ -15,6 +15,12 @@
 </table>
 </div>
 
+A Knight's sword: for the faith, for the realm.  
+9 damage, unbreakable. Mercy: +10% damage for each 20% HP the enemy is missing; every 4th full blow pays +1 Moxie. Held, with Iron's:  
+a spellbook, 3 spell slots filled at an Arcane Anvil, +200 mana, +25% Knight spell power.
+
+*Gold blocks round a netherite sword, an echo shard.*
+
 - Inscribed down the blade: for the faith, for the realm.
 - … spell slots: imbue any school's scrolls at an Arcane Anvil
 - Mercy: +10% DMG for each 20% HP the enemy is missing

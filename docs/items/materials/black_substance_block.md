@@ -26,6 +26,6 @@ Nine Black Substance, set solid.
 
 ## Used to make
 
-<div class="re-grid re-loose"><a class="re-cell" href="../../../items/materials/black_substance/" title="Black Substance"><img src="../../../assets/icons/black_substance.png" alt="Black Substance"></a><a class="re-cell" href="../../../items/manus_relics/blank_core/" title="Blank Core"><img src="../../../assets/icons/blank_core.png" alt="Blank Core"></a></div>
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/materials/black_substance/" title="Black Substance"><img src="../../../assets/icons/black_substance.png" alt="Black Substance"></a><a class="re-cell" href="../../../items/manus_vindictae/blank_core/" title="Blank Core"><img src="../../../assets/icons/blank_core.png" alt="Blank Core"></a></div>
 
 <div class="re-clear"></div>

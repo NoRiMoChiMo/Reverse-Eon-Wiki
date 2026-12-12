@@ -34,6 +34,6 @@ Solo hardcore: right-click Vertin with one to entrust it. The next time you fall
 
 ## Used to make
 
-<div class="re-grid re-loose"><a class="re-cell" href="../../../items/manus_relics/blank_core/" title="Blank Core"><img src="../../../assets/icons/blank_core.png" alt="Blank Core"></a><a class="re-cell" href="../../../items/suitcase_island/dimension_portal/" title="Timekeeper Suitcase"><img src="../../../assets/icons/dimension_portal.png" alt="Timekeeper Suitcase"></a><a class="re-cell" href="../../../items/suitcase_island/spinning_wheel/" title="Spinning Wheel"><img src="../../../assets/icons/spinning_wheel.png" alt="Spinning Wheel"></a></div>
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/manus_vindictae/blank_core/" title="Blank Core"><img src="../../../assets/icons/blank_core.png" alt="Blank Core"></a><a class="re-cell" href="../../../items/suitcase_island/dimension_portal/" title="Timekeeper Suitcase"><img src="../../../assets/icons/dimension_portal.png" alt="Timekeeper Suitcase"></a><a class="re-cell" href="../../../items/suitcase_island/spinning_wheel/" title="Spinning Wheel"><img src="../../../assets/icons/spinning_wheel.png" alt="Spinning Wheel"></a></div>
 
 <div class="re-clear"></div>

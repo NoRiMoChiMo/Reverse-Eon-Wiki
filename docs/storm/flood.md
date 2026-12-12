@@ -21,7 +21,7 @@ many wheels as you like off the island.
 
 ### 2. Make a Blank Core
 
-Craft a [Blank Core](../items/manus_relics/blank_core.md): a Heart of the Sea in the middle, six Black Substance
+Craft a [Blank Core](../items/manus_vindictae/blank_core.md): a Heart of the Sea in the middle, six Black Substance
 Blocks round it, and two Wheels of Life above and below.
 
 ### 3. Wake it

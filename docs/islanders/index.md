@@ -67,7 +67,7 @@ mysterious; she left the Manus for the garden. *"The flowers wait, just as we do
 <img class="re-icon-sm" src="../assets/icons/lilya_spawn_egg.png" alt=""> **[Full page](lilya.md).** A pilot who cannot stand being
 grounded. *"Wings ready? Let's go!"*
 
-- Her **upgrade bay** sells upgrades for the **Broom Jet**: speed, handling, fuel, cargo, durability. Each is paid in
+- Her **upgrade bay** sells upgrades for the **Su-01вe**: speed, handling, fuel, cargo, durability. Each is paid in
   Sharpodonty and **Rough Silver Ingots**.
 - Her **Charts** tab sells maps to structures. See [Structures](../places/structures.md).
 - **Loves:** feathers, phantom membranes, firework rockets, sugar.
@@ -101,8 +101,9 @@ says *coming*, then **HERE** when they reach the bell. One who is not on the isl
 call cannot go through (still ringing, calling is off, or they are out of earshot), the bell is held still and the
 panel says why.
 
-## The Broom Jet
+## The Su-01вe
 
-The [Su-01вe Broom Jet](../items/gear/broom_jet.md) is a broom with a jet where the bristles were. Right-click it
-down, then right-click to ride. Refuel it by right-clicking it with any furnace fuel (a lump of coal is 80; the tank
-holds 3200). Press **G** to switch between **hover** and **flight**. Lilya upgrades it.
+The [Su-01вe](../items/gear/broom_jet.md) is a broom with a jet where the bristles were. Right-click it down, then
+right-click to ride, and press **Space** to start the engine. The mouse flies her, **W**/**S** work the throttle.
+Refuel her with any furnace fuel or Jet Fuel (a lump of coal is 80; the tank holds 3200). Lilya upgrades her and sells
+fuel and missiles.

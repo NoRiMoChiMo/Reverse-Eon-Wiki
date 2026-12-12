@@ -70,7 +70,7 @@ When the countdown reaches zero, anyone in the Overworld without shelter is stru
 **Going out to fight.** The Storm is also where the loot is. When you are ready to brave it:
 
 - Its [monsters](../storm/monsters.md) drop <img class="re-inline" src="../../assets/icons/critters_dusts.png" alt="">
-  **[Critters Dusts](../items/critter_items/critters_dusts.md)** and
+  **[Critters Dusts](../items/critters/critters_dusts.md)** and
   <img class="re-inline" src="../../assets/icons/storm_fragment.png" alt=""> **[Storm Fragments](../items/materials/storm_fragment.md)**,
   and pay **[Sharpodonty](../islanders/sharpodonty.md)**, the island's coin.
 - Every hit the Storm lands on you earns **Arcanist EXP**.
@@ -116,7 +116,7 @@ who is missing, and pull them back up the thread.
 - coin pouches in the [Depth of Myth](../places/depth.md),
 - a [Gilded Annuity](../items/suitcase_island/gilded_annuity.md), which earns while you are away.
 
-**Spend it.** Lilya sells maps to the mod's structures and upgrades the Broom Jet; Ms. NewBabel runs the Critter
+**Spend it.** Lilya sells maps to the mod's structures and upgrades the Su-01вe and sells its fuel and missiles; Ms. NewBabel runs the Critter
 Shop; Regulus sells music discs. Vertin's shop takes **Storm Fragments**, which the Ledger's quests pay out.
 
 **Explore.** Buy a map from Lilya and follow the red X. Structures hold **Unclaimed Parcels**, the only source of
@@ -134,8 +134,8 @@ Sonetto's, and raises your damage and your mana. An **Arcanist Shard** handed to
 wear it in a Curios slot.
 
 **Open your Aura.** At **level 50**, hold your Arcanist ID and talk to Sonetto: she reads your colour. Then
-**hold R** for four seconds to open the [Arcanist Aura](../arcanist/aura.md), a short burst of buffs. Fill all
-ten Flow points in a fight and holding R may open a **Flow Stage** instead.
+**tap R** fast (ten quick taps) to call up your [aura](../arcanist/aura.md), a short burst of buffs. Fill all
+ten Flow points in a fight and calling it up may open a **Flow Stage** instead.
 
 **Learn spells.** With Iron's Spells 'n Spellbooks installed, the mod adds eight
 [schools of spells](../spells/index.md).
@@ -171,9 +171,9 @@ page.
 | Key | Does |
 |---|---|
 | **Right-click** the Tome | Open it |
-| **Hold R** | Open the Arcanist Aura |
+| **Tap R** fast | Call up your aura |
 | **C** | Open the Suitcase Tablet |
-| **G** | Switch the Broom Jet between Hover and Flight |
+| **Space** | Start the Su-01вe's engine |
 | **H** | Open the Arcane Printer's tables |
 | **Z / X** | Vertin's tunings |
 

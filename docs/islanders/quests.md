@@ -9,6 +9,10 @@ and paper.
 - **It glows white** while it holds postings you have not read.
 - **Hunt** postings show the target's spawn egg.
 
+![The Quest Board's window](../assets/shots/quest_board/board.webp){ .re-wide }
+
+Every part of the window is numbered and explained on the [Quest Board](../items/suitcase_island/quest_board.md#reading-the-board) page.
+
 ## A public wall
 
 By default, everyone on a server reads the same board (a setting gives everyone their own instead).
@@ -34,8 +38,8 @@ Vertin's **Ledger** is the mod's main quest line: from meeting her to filling th
 |---|---|---|---|---|
 | <img class="re-icon-sm" src="../../assets/icons/vertin_spawn_egg.png" alt=""> | **You found the Timekeeper** | You already did this one. | — | 1 |
 | <img class="re-icon-sm" src="../../assets/icons/tome_of_the_eon.png" alt=""> | **Read the record** | It was in your pack. | You found the Timekeeper | 1 |
-| <img class="re-icon-sm" src="../../assets/icons/sonetto_spawn_egg.png" alt=""> | **Vertin is not alone** | She's on the island too. | You found the Timekeeper | 2 |
-| <img class="re-icon-sm" src="../../assets/icons/aura_of_arcanum.png" alt=""> | **A colour of your own** | Show Sonetto your ID. | Vertin is not alone | 3 |
+| <img class="re-icon-sm" src="../../assets/icons/sonetto_spawn_egg.png" alt=""> | **Vertin is not alone** | She's on the island too. An Arcanist ID, held, points the way to her. | You found the Timekeeper | 2 |
+| <img class="re-icon-sm" src="../../assets/icons/aura_of_arcanum.png" alt=""> | **A colour of your own** | Show Sonetto your ID. Held on the island, it points the way to her. | Vertin is not alone | 3 |
 | <img class="re-icon-sm" src="../../assets/icons/matilda_spawn_egg.png" alt=""> | **The lilac scholar** | Matilda keeps the Codex. | Vertin is not alone | 3 |
 | <img class="re-icon-sm" src="../../assets/icons/druvis_spawn_egg.png" alt=""> | **The gardener** | Druvis tends the plot. | Vertin is not alone | 3 |
 | <img class="re-icon-sm" src="../../assets/icons/carbunclew_spawn_egg.png" alt=""> | **Something small** | A critter roams the isle. | Vertin is not alone | 4 |

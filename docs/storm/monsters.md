@@ -17,10 +17,10 @@ Storm Spider.
 
 | | Monster | What to know |
 |---|---|---|
-| <img class="re-icon-sm" src="../../assets/icons/storm_skeleton_spawn_egg.png" alt=""> | **Storm Syndrome Skeleton** | A see-through ribcage and a cracked skull. |
-| <img class="re-icon-sm" src="../../assets/icons/storm_zombie_spawn_egg.png" alt=""> | **Storm Syndrome Zombie** | A torn shirt, wet rot, and a missing corner of its head. |
-| <img class="re-icon-sm" src="../../assets/icons/storm_spider_spawn_egg.png" alt=""> | **Storm Syndrome Spider** | Three times a spider's health and bite. Its bite lifts you two blocks into the air and drops you: mind the fall, and the ledge. |
-| <img class="re-icon-sm" src="../../assets/icons/storm_creeper_spawn_egg.png" alt=""> | **Storm Syndrome Creeper** | Three times a creeper's health. Its blast breaks **no blocks**, but throws everything it reaches up into the sky. |
+| <img class="re-icon-sm" src="../../assets/icons/storm_skeleton_spawn_egg.png" alt=""> | **[Storm Syndrome Skeleton](../bestiary/storm_skeleton.md)** | A see-through ribcage and a cracked skull. |
+| <img class="re-icon-sm" src="../../assets/icons/storm_zombie_spawn_egg.png" alt=""> | **[Storm Syndrome Zombie](../bestiary/storm_zombie.md)** | A torn shirt, wet rot, and a missing corner of its head. |
+| <img class="re-icon-sm" src="../../assets/icons/storm_spider_spawn_egg.png" alt=""> | **[Storm Syndrome Spider](../bestiary/storm_spider.md)** | Three times a spider's health and bite. Its bite lifts you two blocks into the air and drops you: mind the fall, and the ledge. |
+| <img class="re-icon-sm" src="../../assets/icons/storm_creeper_spawn_egg.png" alt=""> | **[Storm Syndrome Creeper](../bestiary/storm_creeper.md)** | Three times a creeper's health. Its blast breaks **no blocks**, but throws everything it reaches up into the sky. |
 
 ## Drops
 

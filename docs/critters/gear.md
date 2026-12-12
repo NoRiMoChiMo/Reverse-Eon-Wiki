@@ -3,21 +3,21 @@
 ## Collar tags and trinkets
 
 A critter has one artifact slot. It takes any of ten pieces. They are crafted, or pulled from a
-[Tag Capsule](../items/critter_items/tag_capsule.md) (each tag 15%, the Bell, Collar, Snout and Scarf 7.5%, the
+[Tag Capsule](../items/critters/tag_capsule.md) (each tag 15%, the Bell, Collar, Snout and Scarf 7.5%, the
 Clockwork Heart and Lucky Clover 5%; Ms. NewBabel also sells capsules).
 
 | Piece | What it does |
 |---|---|
-| [Crimson Tag](../items/critter_items/crimson_tag.md) | A collar tag |
-| [Serrated Tag](../items/critter_items/serrated_tag.md) | A collar tag |
-| [Iron Tag](../items/critter_items/iron_tag.md) | A collar tag |
-| [Tonic Tag](../items/critter_items/tonic_tag.md) | A collar tag |
-| [Ember Bell](../items/critter_items/ember_bell.md) | Its bites set enemies on fire; fire cannot hurt it; it rings on every hit |
-| [Thorn Collar](../items/critter_items/thorn_collar.md) | Whatever hurts it takes 30% of that damage back |
-| [Clockwork Heart](../items/critter_items/clockwork_heart.md) | When it would die, it is wound back to 30% health instead. Then five minutes to wind up again |
-| [Truffle Snout](../items/critter_items/truffle_snout.md) | Every few minutes it digs something up: seeds, nuggets, sometimes an emerald, rarely a diamond |
-| [Bubble Scarf](../items/critter_items/bubble_scarf.md) | It breathes and swims fast under water, and so do you while close to it |
-| [Lucky Clover](../items/critter_items/lucky_clover.md) | What it kills often drops something twice; its kills level it twice as fast |
+| [Crimson Tag](../items/critters/crimson_tag.md) | A collar tag |
+| [Serrated Tag](../items/critters/serrated_tag.md) | A collar tag |
+| [Iron Tag](../items/critters/iron_tag.md) | A collar tag |
+| [Tonic Tag](../items/critters/tonic_tag.md) | A collar tag |
+| [Ember Bell](../items/critters/ember_bell.md) | Its bites set enemies on fire; fire cannot hurt it; it rings on every hit |
+| [Thorn Collar](../items/critters/thorn_collar.md) | Whatever hurts it takes 30% of that damage back |
+| [Clockwork Heart](../items/critters/clockwork_heart.md) | When it would die, it is wound back to 30% health instead. Then five minutes to wind up again |
+| [Truffle Snout](../items/critters/truffle_snout.md) | Every few minutes it digs something up: seeds, nuggets, sometimes an emerald, rarely a diamond |
+| [Bubble Scarf](../items/critters/bubble_scarf.md) | It breathes and swims fast under water, and so do you while close to it |
+| [Lucky Clover](../items/critters/lucky_clover.md) | What it kills often drops something twice; its kills level it twice as fast |
 
 Each tag's page lists its own stats.
 

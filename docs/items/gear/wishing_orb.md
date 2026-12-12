@@ -10,6 +10,8 @@
 <tr class="re-ib-head"><th colspan="2">Item</th></tr>
 <tr><th>Section</th><td><a href="../">Weapons, Armor &amp; Tools</a></td></tr>
 <tr><th>Get it</th><td>Crafted</td></tr>
+<tr><th>Wishes</th><td>4, one taken a time</td></tr>
+<tr><th>Wait after</th><td>4 minutes</td></tr>
 <tr class="re-ib-head"><th colspan="2">ID</th></tr>
 <tr><td colspan="2"><code>reverseeon:wishing_orb</code></td></tr>
 </table>
@@ -26,6 +28,24 @@ Call the aura back - turn the Storm aside - ask for another year - be thought we
 - Right-click to open the four wishes. One may be taken.
 - The orb shatters on whichever you choose.
 - Then no wish for … minutes.
+
+## Making a wish
+
+![The Wishing Orb, numbered](../../assets/shots/wishing_orb/wishes.webp){ .re-wide }
+
+<ol class="re-callouts" markdown>
+<li>One wish, then the orb breaks.</li>
+<li>A wish you cannot have right now is greyed out, with the reason under it.</li>
+<li>A wish you can have. Click it.</li>
+<li>When the next wish is allowed. The wait starts either way.</li>
+</ol>
+
+| Wish | What it does | Greyed out when |
+|---|---|---|
+| Let the aura come again | Your [Arcanist Aura](../../arcanist/aura.md) is ready again, whatever its cooldown said | You have no aura yet, or it is already ready |
+| Let the storm pass me by | The [Storm](../../storm/index.md) ends, and the year does **not** turn | No Storm is running |
+| Show me another year | The year turns, without waiting for a Storm to bring it | A Storm is running, or years are turned off in this world |
+| Let them think well of me | Everyone on the island thinks a little better of you | Never |
 
 ## How to get it
 

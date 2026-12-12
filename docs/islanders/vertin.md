@@ -38,7 +38,7 @@
 <li><b>What Vertin says.</b> Each answer you pick gets a new line.</li>
 <li><b>Show me your wares</b> opens her window (below).</li>
 <li><b>Let's talk a while.</b> A chat raises your bond a little. It works once in a while; between times it is faded.</li>
-<li><b>I've brought you something.</b> Hands over a flower, a <a href="../../items/suitcase_island/wrapped_keepsake/">Wrapped Keepsake</a> or a gift Vertin loves, from your inventory. Faded when you carry nothing Vertin would take, or a gift was given too recently.</li>
+<li><b>I've brought you something.</b> Hands over a flower, a <a href="../../items/gear/wrapped_keepsake/">Wrapped Keepsake</a> or a gift Vertin loves, from your inventory. Faded when you carry nothing Vertin would take, or a gift was given too recently.</li>
 <li><b>Goodbye</b> closes the talk.</li>
 <li><b>Your bond</b> with Vertin.</li>
 </ol>
@@ -73,3 +73,40 @@ Raise your bond by talking and by gifts. **Loves:** clocks, compasses, amethyst.
 ## Island bonus
 
 While Vertin lives on your island: **+10%** health regeneration (it stacks), and the Arcanist Aura rests **5 seconds** less. Click her face in the **Island Bonuses** bar to switch it off or on.
+
+## As a 3D model
+
+With **Islanders as 3D models** on (in the **People & Coin** settings; on by default), Vertin is drawn as an
+anime-style figure of her own, after her art in Reverse: 1999: her top hat with its big bow, her grey-green hair in many locks with a bun behind, her navy coat trimmed in teal, the cravat with its blue brooch, damask cuffs and heeled boots. Switch it off to see her as the
+player-shaped figure in her skin.
+*(The pictures here are renders of the mod's model files, not screenshots from the game.)*
+
+<img class="re-turnaround" src="../../assets/shots/vertin/model/turnaround.webp" alt="Vertin's 3D model from five sides: three-quarter, front, three-quarter, side and back">
+
+### How she moves
+
+<div class="re-gallery">
+<figure><img src="../../assets/shots/vertin/model/idle.webp" alt="Vertin standing" loading="lazy"><figcaption><b>Standing.</b> Her weight drifts from one leg to the other, a breath every few seconds. Now and then she glances to her right, sets her hat's brim, or tilts her head with her brows lifting.</figcaption></figure>
+<figure class="re-wide"><img src="../../assets/shots/vertin/model/walk.webp" alt="Vertin walking, from the side and three-quarter" loading="lazy"><figcaption><b>Walking.</b> Her hips drive it; her coat's tails and her hair swing after her.</figcaption></figure>
+<figure class="re-wide"><img src="../../assets/shots/vertin/model/jog.webp" alt="Vertin jogging, from the side and three-quarter" loading="lazy"><figcaption><b>Jogging.</b> Her coat's fronts and tails swing out after her.</figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/cheer.webp" alt="Vertin cheering" loading="lazy"><figcaption><b>Cheering</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/wave.webp" alt="Vertin waving" loading="lazy"><figcaption><b>Waving</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/stretch.webp" alt="Vertin stretching" loading="lazy"><figcaption><b>Stretching</b></figcaption></figure>
+</div>
+
+### Her faces
+
+<div class="re-gallery re-faces">
+<figure><img src="../../assets/shots/vertin/model/face_happy.webp" alt="Happy" loading="lazy"><figcaption><b>Happy</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_delight.webp" alt="Delighted" loading="lazy"><figcaption><b>Delighted</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_smug.webp" alt="Smug" loading="lazy"><figcaption><b>Smug</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_think.webp" alt="Thinking" loading="lazy"><figcaption><b>Thinking</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_awe.webp" alt="Amazed" loading="lazy"><figcaption><b>Amazed</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_shock.webp" alt="Shocked" loading="lazy"><figcaption><b>Shocked</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_sad.webp" alt="Sad" loading="lazy"><figcaption><b>Sad</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_cry.webp" alt="Crying" loading="lazy"><figcaption><b>Crying</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_angry.webp" alt="Angry" loading="lazy"><figcaption><b>Angry</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_shy.webp" alt="Shy" loading="lazy"><figcaption><b>Shy</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_nervous.webp" alt="Nervous" loading="lazy"><figcaption><b>Nervous</b></figcaption></figure>
+<figure><img src="../../assets/shots/vertin/model/face_hurt.webp" alt="Hurt" loading="lazy"><figcaption><b>Hurt</b></figcaption></figure>
+</div>

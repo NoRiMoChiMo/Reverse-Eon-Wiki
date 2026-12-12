@@ -35,6 +35,22 @@ An ink canopy lets you drift down, and a throw never costs fall damage.
 | Ink Tide | — | Animus's line of geysers, one after another in front of you. |
 | Lantern Flare | — | A flash that blinds only those looking at you. A one-second cast. |
 | Ink Mend | — | The Veiled Acolytes' threads: heals who you look at, or you. The school's only healing. |
+| [The Manus's Mask](#the-manuss-mask) | Rare | Masks the mobs round you, and they fight for you for 30 s. |
+
+### The Manus's Mask
+
+The Manus's own mask, conjured onto the faces of the mobs round you. **Three in four** take it: a masked mob drops
+to **half its health** and fights for you for **30 seconds**. Kill a masked mob and its mask passes to the killer,
+less surely each time. Bosses, elites and the Manus cannot be masked.
+
+| Rank | Reach | Masks at most | Mana |
+|---|---|---|---|
+| 1 | 7 blocks | 4 | 60 |
+| 2 | 9 blocks | 6 | 80 |
+| 3 | 11 blocks | 8 | 100 |
+
+**35 s** cooldown. **Scroll:** crafted, shapeless: Paper, Black Substance and one to three Ancient Arcanist Ingots.
+The number of ingots is the scroll's rank.
 
 ### Forget Me Not's skills (Mineral)
 

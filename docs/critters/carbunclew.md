@@ -9,7 +9,7 @@
 <tr class="re-ib-head"><th colspan="2">Critter</th></tr>
 <tr><th>Temper</th><td>Harmless, curious</td></tr>
 <tr><th>Lives in</th><td>Plains, meadows, forests, taiga, savanna</td></tr>
-<tr><th>Drops</th><td>1–3 <a href="../../items/critter_items/#critters_dusts">Critters Dust</a> (more with Looting)</td></tr>
+<tr><th>Drops</th><td>1–3 <a href="../../items/critters/#critters_dusts">Critters Dust</a> (more with Looting)</td></tr>
 <tr><th>Bond with</th><td>Critters Dust (3%) or a Critter Can (10%)</td></tr>
 <tr><th>Levels</th><td>1–10</td></tr>
 <tr class="re-ib-head"><th colspan="2">Born with (rolled)</th></tr>
@@ -28,8 +28,8 @@ and is the easiest pet to start with. Every other critter's numbers are measured
 ## Finding one
 
 Carbunclews spawn in **plains, meadows, forests, taiga and savanna**, and in the matching biomes of Biomes O' Plenty
-and BYG. The [Critter Radar](../items/critter_items/critter_radar.md) shows every critter nearby, and a
-[Critter Crate](../items/critter_items/critter_crate.md) can hand you one.
+and BYG. The [Critter Radar](../items/critters/critter_radar.md) shows every critter nearby, and a
+[Critter Crate](../items/critters/critter_crate.md) can hand you one.
 
 <div class="re-clear"></div>
 
@@ -37,12 +37,12 @@ and BYG. The [Critter Radar](../items/critter_items/critter_radar.md) shows ever
 
 | Do this | Keys |
 |---|---|
-| Bond a wild one | ++right-button++ it holding [Critters Dust](../items/critter_items/critters_dusts.md) or a [Critter Can](../items/critter_items/critter_can.md) |
+| Bond a wild one | ++right-button++ it holding [Critters Dust](../items/critters/critters_dusts.md) or a [Critter Can](../items/critters/critter_can.md) |
 | Feed and heal yours | ++right-button++ it holding a Critter Can |
-| Re-roll its stats | ++right-button++ it holding a [Critter Vitamin](../items/critter_items/critter_vitamin.md) |
+| Re-roll its stats | ++right-button++ it holding a [Critter Vitamin](../items/critters/critter_vitamin.md) |
 | Sit / follow | ++right-button++ it with an empty hand |
 | Open its panel | ++shift+right-button++ it with an empty hand (or holding a tag) |
-| Give orders from afar | the [Critter Whistle](../items/critter_items/critter_whistle.md) |
+| Give orders from afar | the [Critter Whistle](../items/critters/critter_whistle.md) |
 
 ## Bonding, step by step
 
@@ -111,7 +111,7 @@ in all. Each level adds to what it was born with:
 | **Follow** | Walks with you and fights monsters. A new pet starts here. |
 | **Roam** | Let loose: it wanders and naps where you left it, and does not follow you through portals. |
 | **Guard** | Stays close and strikes whatever strikes you, and monsters. |
-| **Attack** | Goes after the target you marked with the [Critter Whistle](../items/critter_items/critter_whistle.md). |
+| **Attack** | Goes after the target you marked with the [Critter Whistle](../items/critters/critter_whistle.md). |
 
 Every order but **Roam** brings the critter with you through a portal.
 
@@ -119,4 +119,4 @@ Every order but **Roam** brings the critter with you through a portal.
 
 What a Carbunclew becomes when it stops being cute: a great black critter riding a rusted wreck on four tyres.
 It is **hostile and cannot be bonded**: 250 health, hits for 18, and faster than you are. See the
-[Bestiary](../bestiary/index.md).
+[Critter Kingbunclew](critter_kingbunclew.md).

@@ -38,6 +38,19 @@ height, cracks of shattered glass creep across your screen.
 - **A new year.** The Storm leaves a new year behind (1900 to 1999), the one its premonitions showed. The year
   changes shop prices and the [Quest Board](../islanders/quests.md).
 
+### The new year
+
+As the Storm ends, the new year is shown as in *Reverse: 1999*. Black streaks of rain rise up a pale sky, which goes
+over to a cold blue wash over the world, with bits of it drifting upward. Low on the right, the old year is written
+in thin white figures on a fine double rule; then it counts to the new one, each changing figure smearing upward
+(downward if the Storm went forward in time). *The Storm has passed* comes up at the end of the rule, and the figures
+break away upward as the world clears. A longer jump counts for longer. The HUD is hidden while it plays.
+
+- **You are safe** while it plays: **7 seconds** in which nothing can hurt you, as the world does not pause on a
+  server.
+- To skip it, switch off *Play the year cutscene* in the [settings](../reference/settings.md#the-categories), under
+  **Year**. The year still changes; you just do not see it.
+
 ## Rewards
 
 - **Arcanist EXP** — each hit you take from the Storm gives EXP. See [The Arcanist](../arcanist/index.md).

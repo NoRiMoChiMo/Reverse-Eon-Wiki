@@ -14,8 +14,9 @@ Iron's own scrolls are. The **Arcane Anvil** raises a spell's level.
 | [Matilda](matilda.md) | Star | Amethyst Shard | 3 |
 | [Charon](charon.md) | Spirit | Spirit Wisp | 3 |
 | [A Knight](a-knight.md) | Spirit | Gold Nugget | 3 |
+| [Druvis](druvis.md) | Plant | Oak Sapling | 3 |
 | [The Guiding One](guiding-one.md) | Spirit / Intellect | Guiding Gold | 4 |
-| [Ink](ink.md) | Spirit | Black Substance | 17 |
+| [Ink](ink.md) | Spirit | Black Substance | 18 |
 | [Fate](fate.md) | none | Soul Hourglass | 1 |
 | [Ender](ender.md) | — | Ender Pearl | 1 of the mod's |
 

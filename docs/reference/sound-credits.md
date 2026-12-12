@@ -7,8 +7,11 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Sound | By | Page |
 |---|---|---|
 | Abstract Magic Whoosh 03 | DavidDumaisAudio | https://pixabay.com/sound-effects/film-special-effects-abstract-magic-whoosh-03-204485/ |
+| Afterburner | freesound_community | https://pixabay.com/sound-effects/film-special-effects-afterburner-100712/ |
 | Reverse Air Suction | ZenoWaves | https://pixabay.com/sound-effects/film-special-effects-reverse-air-suction-627575/ |
 | Angel Choir | DRAGON-STUDIO | https://pixabay.com/sound-effects/musical-angel-choir-463220/ |
+| Arrow Swish_03 | DJARTMUSIC | https://pixabay.com/sound-effects/film-special-effects-arrow-swish-03-306040/ |
+| Arrow Wood Impact | DennisH18 | https://pixabay.com/sound-effects/film-special-effects-arrow-wood-impact-146418/ |
 | Balloon Deflate Squeak 1 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-balloon-deflate-squeak-1-184059/ |
 | Energy Beam Blast (2) | Yodguard | https://pixabay.com/sound-effects/film-special-effects-energy-beam-blast-2-482505/ |
 | Beast Snarling | freesound_community | https://pixabay.com/sound-effects/horror-beast-snarling-82801/ |
@@ -18,7 +21,9 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Bell Toll | Stickypix7996 | https://pixabay.com/sound-effects/film-special-effects-bell-toll-407826/ |
 | Bird Wings | DRAGON-STUDIO | https://pixabay.com/sound-effects/nature-bird-wings-463212/ |
 | Birds Flapping Wings | freesound_community | https://pixabay.com/sound-effects/nature-birds-flapping-wings-14763/ |
+| Blade Piercing Body | Universfield | https://pixabay.com/sound-effects/film-special-effects-blade-piercing-body-352462/ |
 | Heavy Body Fall | Universfield | https://pixabay.com/sound-effects/film-special-effects-heavy-body-fall-636880/ |
+| Wooden branch breaks | nematoki | https://pixabay.com/sound-effects/household-wooden-branch-breaks-493323/ |
 | Breaking Glass 1 | AleXZavesa | https://pixabay.com/sound-effects/breaking-glass-1-468383/ |
 | Water Bubble Pop – gentle air-bubble burst long | humordome | https://pixabay.com/sound-effects/film-special-effects-water-bubble-pop-gentle-air-bubble-burst-long-451238/ |
 | Bubbles Rise | freesound_community | https://pixabay.com/sound-effects/film-special-effects-bubbles-rise-43293/ |
@@ -34,10 +39,12 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Single Church Bell 2 | Universfield | https://pixabay.com/sound-effects/film-special-effects-single-church-bell-2-352062/ |
 | Church Bell Toll | Universfield | https://pixabay.com/sound-effects/film-special-effects-church-bell-toll-156464/ |
 | Clear Bell Chime | Universfield | https://pixabay.com/sound-effects/film-special-effects-clear-bell-chime-487898/ |
+| Click 008 | SoundReality | https://pixabay.com/sound-effects/film-special-effects-click-008-610997/ |
 | Clock Ticking Sound Effect | 11325622 | https://pixabay.com/sound-effects/film-special-effects-clock-ticking-sound-effect-240503/ |
 | Jackpot coins falling | spinopel | https://pixabay.com/sound-effects/film-special-effects-jackpot-coins-falling-393253/ |
 | Colossal Bell Stinger - Dark Fantasy Rune Lock | Coghezzi | https://pixabay.com/sound-effects/film-special-effects-colossal-bell-stinger-dark-fantasy-rune-lock-591739/ |
 | Underwater Creature Movement (2) | Yodguard | https://pixabay.com/sound-effects/nature-underwater-creature-movement-2-482559/ |
+| Crow Caw with Echoing Reverb | DRAGON-STUDIO | https://pixabay.com/sound-effects/nature-crow-caw-with-echoing-reverb-472375/ |
 | Crumble #2 | freesound_community | https://pixabay.com/sound-effects/film-special-effects-crumble-2-82156/ |
 | Dark Magic Curse Light Impact #1 | Vadim_Makes_Sound | https://pixabay.com/sound-effects/film-special-effects-dark-magic-curse-light-impact-1-546566/ |
 | Dark Magic Curse Light Impact #2 | Vadim_Makes_Sound | https://pixabay.com/sound-effects/film-special-effects-dark-magic-curse-light-impact-2-546571/ |
@@ -59,6 +66,7 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Dream Chime | humordome | https://pixabay.com/sound-effects/musical-dream-chime-452820/ |
 | Dreamy Cinematic Riser | Black_Kumizhi | https://pixabay.com/sound-effects/musical-dreamy-cinematic-riser-523158/ |
 | Deep Haunting Drone | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-deep-haunting-drone-482880/ |
+| 052256_Cracking Earthquake (cracking soil, cracking stone) | freesound_community | https://pixabay.com/sound-effects/nature-052256-cracking-earthquake-cracking-soil-cracking-stone-86770/ |
 | Earth Spell Impact | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-earth-spell-impact-393924/ |
 | Echo Jumpscare | freesound_community | https://pixabay.com/sound-effects/film-special-effects-echo-jumpscare-80933/ |
 | Elemental Magic Spell Impact | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-elemental-magic-spell-impact-393917/ |
@@ -67,11 +75,18 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Epic Spell Impact | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-epic-spell-impact-478364/ |
 | Ethereal Riser | freesound_community | https://pixabay.com/sound-effects/film-special-effects-ethereal-riser-41065/ |
 | Supernatural Explosion | freesound_community | https://pixabay.com/sound-effects/film-special-effects-supernatural-explosion-104295/ |
+| Idle F-22 Jet Plane | freesound_community | https://pixabay.com/sound-effects/film-special-effects-idle-f-22-jet-plane-33685/ |
 | Tearing fabric | freesound_community | https://pixabay.com/sound-effects/film-special-effects-tearing-fabric-94608/ |
 | Fairy Dust Magical Chime | Emand_Edroff | https://pixabay.com/sound-effects/musical-fairy-dust-magical-chime-576279/ |
 | Real Fenrir Growls | 53439420 | https://pixabay.com/sound-effects/horror-real-fenrir-growls-454282/ |
+| Big Fire Blast Whoosh Sound Effect | biww | https://pixabay.com/sound-effects/film-special-effects-big-fire-blast-whoosh-sound-effect-561961/ |
+| Fire Burst Flame Sound Effect | biww | https://pixabay.com/sound-effects/film-special-effects-fire-burst-flame-sound-effect-561958/ |
+| Crackling Fire | Universfield | https://pixabay.com/sound-effects/nature-crackling-fire-229156/ |
+| Fire Ignite Whoosh Sound Effect | biww | https://pixabay.com/sound-effects/film-special-effects-fire-ignite-whoosh-sound-effect-561960/ |
 | Fire Spell Impact | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-fire-spell-impact-393921/ |
 | Fireball Whoosh 5 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-fireball-whoosh-5-179129/ |
+| Flamethrower Sound Effect | Alex_Jauk | https://pixabay.com/sound-effects/film-special-effects-flamethrower-sound-effect-421402/ |
+| Water Flood Splashing | Alex_Jauk | https://pixabay.com/sound-effects/nature-water-flood-splashing-190426/ |
 | Magical focus energy | freesound_community | https://pixabay.com/sound-effects/film-special-effects-magical-focus-energy-40083/ |
 | Freeze Spell Magic Ice Frost Effect | Coghezzi | https://pixabay.com/sound-effects/film-special-effects-freeze-spell-magic-ice-frost-effect-605633/ |
 | Frost Spell Impact | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-frost-spell-impact-499662/ |
@@ -79,8 +94,12 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Ghost Whisper | DRAGON-STUDIO | https://pixabay.com/sound-effects/horror-ghost-whisper-351569/ |
 | Ghost Whispers | freesound_community | https://pixabay.com/sound-effects/horror-ghost-whispers-6030/ |
 | Glacier Ice Breaking | DRAGON-STUDIO | https://pixabay.com/sound-effects/glacier-ice-breaking-454256/ |
+| GLASS Crack | Stu9 | https://pixabay.com/sound-effects/film-special-effects-glass-crack-363162/ |
+| Glass Cracking | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-glass-cracking-504028/ |
 | Glass Shatter | Universfield | https://pixabay.com/sound-effects/film-special-effects-glass-shatter-291049/ |
 | Glass Shatter 3 | freesound_community | https://pixabay.com/sound-effects/film-special-effects-glass-shatter-3-100155/ |
+| Glass Shattering | DRAGON-STUDIO | https://pixabay.com/sound-effects/household-glass-shattering-504035/ |
+| Glitch Sound Effect HD | Virtual_Vibes | https://pixabay.com/sound-effects/film-special-effects-glitch-sound-effect-hd-379466/ |
 | Goopy Slime 20 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-goopy-slime-20-229635/ |
 | Gulp | freesound_community | https://pixabay.com/sound-effects/film-special-effects-gulp-90720/ |
 | Deep Guttural Growl | DRAGON-STUDIO | https://pixabay.com/sound-effects/horror-deep-guttural-growl-472380/ |
@@ -97,15 +116,22 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | ice freezing | TanwerAman | https://pixabay.com/sound-effects/nature-ice-freezing-445024/ |
 | Shattering Ice | DRAGON-STUDIO | https://pixabay.com/sound-effects/shattering-ice-454251/ |
 | Iced magic (6) | Yodguard | https://pixabay.com/sound-effects/film-special-effects-iced-magic-6-378606/ |
+| Jet Engine | freesound_community | https://pixabay.com/sound-effects/film-special-effects-jet-engine-6753/ |
+| Fighter Jet Powerful Low Flyby SFX | MIGHTUSER | https://pixabay.com/sound-effects/film-special-effects-fighter-jet-powerful-low-flyby-sfx-337205/ |
+| Jet Engine Shut-Down Sound Effect. | doktorkleinmusic | https://pixabay.com/sound-effects/film-special-effects-jet-engine-shut-down-sound-effect-328920/ |
+| Jet Engine Start-Up and Acceleration Sound Effect | doktorkleinmusic | https://pixabay.com/sound-effects/film-special-effects-jet-engine-start-up-and-acceleration-sound-effect-328919/ |
+| Jet Turbine Noise | freesound_community | https://pixabay.com/sound-effects/film-special-effects-jet-turbine-noise-53845/ |
 | Jumpscare V3 | Soumages | https://pixabay.com/sound-effects/horror-jumpscare-v3-335600/ |
 | Cash Register (Kaching) - Sound Effect | Modestas123123 | https://pixabay.com/sound-effects/film-special-effects-cash-register-kaching-sound-effect-125042/ |
 | Leviathan | kauasilbershlachparodes | https://pixabay.com/sound-effects/horror-leviathan-493991/ |
+| lid close | freesound_community | https://pixabay.com/sound-effects/household-lid-close-98389/ |
 | Light Whoosh | u_fe12rqkbth | https://pixabay.com/sound-effects/film-special-effects-light-whoosh-241728/ |
 | Lightning Spell Impact | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-lightning-spell-impact-393920/ |
 | Horror Liquid Splash | Universfield | https://pixabay.com/sound-effects/horror-horror-liquid-splash-352472/ |
 | Low Dark Impact For transition | CoffeeBagAudioLab | https://pixabay.com/sound-effects/film-special-effects-low-dark-impact-for-transition-231471/ |
 | Cloverfield Low Roar | GSMsea | https://pixabay.com/sound-effects/film-special-effects-cloverfield-low-roar-431878/ |
 | Magic Burst | humordome | https://pixabay.com/sound-effects/magic-burst-452852/ |
+| Magic Circle Long Ringing SFX | freesound_community | https://pixabay.com/sound-effects/film-special-effects-magic-circle-long-ringing-sfx-45483/ |
 | Magic sparkle | Liecio | https://pixabay.com/sound-effects/film-special-effects-magic-sparkle-190030/ |
 | Magic Spell 02 | Universfield | https://pixabay.com/sound-effects/film-special-effects-magic-spell-02-250240/ |
 | Magic charge mana 2 | FxProSound | https://pixabay.com/sound-effects/film-special-effects-magic-charge-mana-2-186628/ |
@@ -119,6 +145,7 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Mystic Hauntingly Beautiful Choir Ambient | Chrysalyn | https://pixabay.com/sound-effects/musical-mystic-hauntingly-beautiful-choir-ambient-608403/ |
 | Necromancer spell 3 | Yodguard | https://pixabay.com/sound-effects/film-special-effects-necromancer-spell-3-533016/ |
 | Paper Flipping | KoiRoylers | https://pixabay.com/sound-effects/film-special-effects-paper-flipping-351981/ |
+| Mini Airplane Alarm | freesound_community | https://pixabay.com/sound-effects/technology-mini-airplane-alarm-72478/ |
 | Big plants (crops) growing quickly | freesound_community | https://pixabay.com/sound-effects/film-special-effects-big-plants-crops-growing-quickly-43721/ |
 | Placing poker chips | OxidVideos | https://pixabay.com/sound-effects/film-special-effects-placing-poker-chips-522521/ |
 | Police Siren Sound Effect | 11325622 | https://pixabay.com/sound-effects/film-special-effects-police-siren-sound-effect-240674/ |
@@ -127,6 +154,7 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Punch 03 | Universfield | https://pixabay.com/sound-effects/film-special-effects-punch-03-352040/ |
 | Deep Futuristic Resonance | FNX_Sound | https://pixabay.com/sound-effects/film-special-effects-deep-futuristic-resonance-287349/ |
 | Rifle Gunshot | freesound_community | https://pixabay.com/sound-effects/film-special-effects-rifle-gunshot-99749/ |
+| Sound Design Elements-Robot mechanism-014 | AudioPapkin | https://pixabay.com/sound-effects/film-special-effects-sound-design-elements-robot-mechanism-014-336703/ |
 | Rope creak 01 sound effect | u_9eiwhfb0nv | https://pixabay.com/sound-effects/film-special-effects-rope-creak-01-sound-effect-340131/ |
 | Rope Tighten and Stretch 1 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-rope-tighten-and-stretch-1-171531/ |
 | Rope Tighten knot 7 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-rope-tighten-knot-7-199786/ |
@@ -148,6 +176,7 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Slot Machine Coin Payout 1 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-slot-machine-coin-payout-1-188227/ |
 | spin | victorabdo | https://pixabay.com/sound-effects/film-special-effects-spin-232536/ |
 | Small Creature | Kuzu420 | https://pixabay.com/sound-effects/nature-small-creature-270041/ |
+| Open small lid | freesound_community | https://pixabay.com/sound-effects/film-special-effects-open-small-lid-80934/ |
 | Soft Bell Air - Short | GigiDeLaRoMusic | https://pixabay.com/sound-effects/soft-bell-air-short-450961/ |
 | Deepsea Sonar | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-deepsea-sonar-386156/ |
 | Submarine Sonar | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-submarine-sonar-386154/ |
@@ -160,6 +189,7 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Wet Squelch Impact | Universfield | https://pixabay.com/sound-effects/film-special-effects-wet-squelch-impact-352302/ |
 | The call of Red Stag_Animal Sound | NickyPe | https://pixabay.com/sound-effects/nature-the-call-of-red-stag-animal-sound-145885/ |
 | Cassette Recorder Stop Button – Mechanical Click Sound | arunangshubanerjee | https://pixabay.com/sound-effects/film-special-effects-cassette-recorder-stop-button-mechanical-click-sound-359987/ |
+| Stop time | Chromascension | https://pixabay.com/sound-effects/film-special-effects-stop-time-542403/ |
 | Deep Sub Boom | ZenoWaves | https://pixabay.com/sound-effects/film-special-effects-deep-sub-boom-627605/ |
 | Submerge | freesound_community | https://pixabay.com/sound-effects/film-special-effects-submerge-48229/ |
 | Fast Tail Whip Attack (1) | Yodguard | https://pixabay.com/sound-effects/film-special-effects-fast-tail-whip-attack-1-482523/ |
@@ -178,9 +208,11 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Cinematic logo - underwater riser & ding | cartoon_music | https://pixabay.com/sound-effects/film-special-effects-cinematic-logo-underwater-riser-amp-ding-562997/ |
 | underwater roar | freesound_community | https://pixabay.com/sound-effects/nature-underwater-roar-35957/ |
 | Vintage Car Horn | Universfield | https://pixabay.com/sound-effects/city-vintage-car-horn-153264/ |
+| Watch Ticking | freesound_community | https://pixabay.com/sound-effects/household-watch-ticking-69213/ |
 | Underwater Explosion | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-underwater-explosion-386175/ |
 | water drop | freesound_community | https://pixabay.com/sound-effects/nature-water-drop-85731/ |
 | Underwater Movement Whoosh 1 | floraphonic | https://pixabay.com/sound-effects/film-special-effects-underwater-movement-whoosh-1-186898/ |
+| Waterfall In The Mountains_Nature Sound | NickyPe | https://pixabay.com/sound-effects/nature-waterfall-in-the-mountains-nature-sound-161925/ |
 | Werewolf Growl | DRAGON-STUDIO | https://pixabay.com/sound-effects/horror-werewolf-growl-511303/ |
 | Wet Squelch | Universfield | https://pixabay.com/sound-effects/film-special-effects-wet-squelch-276679/ |
 | Creepy Whale Song | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-creepy-whale-song-323612/ |
@@ -192,7 +224,10 @@ The mod's sound effects are cut and layered from these recordings, used under th
 | Whoosh Cinematic | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-whoosh-cinematic-376875/ |
 | whoosh dark | freesound_community | https://pixabay.com/sound-effects/film-special-effects-whoosh-dark-45461/ |
 | Underwater whoosh (Deep) | cartoon_music | https://pixabay.com/sound-effects/film-special-effects-underwater-whoosh-deep-550392/ |
+| Whoosh Gaming Jump | SoundReality | https://pixabay.com/sound-effects/film-special-effects-whoosh-gaming-jump-243507/ |
 | Whoosh Magic | SoundReality | https://pixabay.com/sound-effects/film-special-effects-whoosh-magic-246743/ |
+| Wind Blowing SFX 01 | DRAGON-STUDIO | https://pixabay.com/sound-effects/nature-wind-blowing-sfx-01-423673/ |
 | wind magic (5) | Yodguard | https://pixabay.com/sound-effects/film-special-effects-wind-magic-5-378630/ |
 | Wolf Howl | Universfield | https://pixabay.com/sound-effects/nature-wolf-howl-140235/ |
 | Wood Break | freesound_community | https://pixabay.com/sound-effects/household-wood-break-40011/ |
+| Wood Creaking | DRAGON-STUDIO | https://pixabay.com/sound-effects/film-special-effects-wood-creaking-636725/ |
