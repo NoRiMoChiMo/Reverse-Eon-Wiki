@@ -7,7 +7,7 @@ Every Arcanist has an aura: a short burst of power you can call up often, and no
 
 <div class="re-steps" markdown>
 
-1. **Reach Arcanist level 50.**
+1. **Reach Arcanist Insight I.**
 2. **Hold your [Arcanist ID](../items/artifacts/arcanist_id.md) and talk to [Sonetto](../islanders/sonetto.md).**
    Your aura is attuned, and one of the five is rolled for you.
 3. **Want another?** Use an [Aura of Arcanum](../items/gear/aura_of_arcanum.md) to roll again. A roll never gives
@@ -19,7 +19,7 @@ Every Arcanist has an aura: a short burst of power you can call up often, and no
 
 **Tap ++r++ fast.** Ten quick taps open the aura; each tap gives a light thump, like a heartbeat, and everyone near
 sees the charge gathering on you. Stop tapping and the count falls away again, one tap every 0.3 seconds, so it
-takes more than three taps a second. If it cannot open (on cooldown, below level 50, during the Storm), the first
+takes more than three taps a second. If it cannot open (on cooldown, below Insight I, during the Storm), the first
 tap says why.
 
 ## What every aura gives

@@ -5,6 +5,9 @@ All of these can be changed in *Options → Controls → Key Binds → Reverse E
 | Key | Action |
 |---|---|
 | **R** (tap fast) | Call up your [aura](../arcanist/aura.md) |
+| **G** | Open the character page |
+| **B** | Activate your bloodline power |
+| **N** | Toggle dark sight, if available to your bloodline |
 | **C** | Open the [Suitcase Tablet](../island/tablet.md) |
 | **Left Alt** (hold) | [Su-01вe](../items/gear/broom_jet.md#controls): free look |
 | **H** | Open the [Arcane Printer](../guide/sets.md#the-arcane-printer) (while worn) |
