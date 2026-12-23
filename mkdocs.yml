@@ -66,6 +66,9 @@ nav:
       - arcanist/index.md
       - The Arcanist Aura: arcanist/aura.md
       - Stats and Afflatus: arcanist/stats.md
+      - Psychubes: arcanist/psychubes.md
+      - Insight and Resonance: arcanist/insight.md
+      - Bloodlines: arcanist/bloodlines.md
       - Vertin's Tunings: arcanist/tunings.md
   - Spells:
       - spells/index.md
