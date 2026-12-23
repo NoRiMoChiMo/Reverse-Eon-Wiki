@@ -41,4 +41,4 @@ A Storm called this way comes at once, with no warning and no deadline.
 ## Settings
 
 On the Storm tab of the settings: *Time runs backwards*, *Forecast ahead* (0 gives only the two-minute warning),
-*Premonitions*, and *Unrest draws the Storm*.
+*Premonitions*, *Require online players*, and *Unrest draws the Storm*.
