@@ -25,4 +25,8 @@ Eight round Iron's Blank Rune: a Spirit Rune.
 <div class="re-recipe"><span class="re-kind">Crafting (any shape)</span><div class="re-grid re-loose"><span class="re-cell" title="Any Soul Fire Base Blocks"><img src="../../../assets/icons/minecraft__soul_sand.png" alt="Any Soul Fire Base Blocks"></span><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Phantom_Membrane" title="Phantom Membrane"><img src="../../../assets/icons/minecraft__phantom_membrane.png" alt="Phantom Membrane"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Glow_Ink_Sac" title="Glow Ink Sac"><img src="../../../assets/icons/minecraft__glow_ink_sac.png" alt="Glow Ink Sac"></a></div><span class="re-arrow">→</span><span class="re-cell re-result" title="Spirit Wisp"><img src="../../../assets/icons/spirit_wisp.png" alt="Spirit Wisp"><span class="re-count">3</span></span></div>
 - **Dropped by** Mountain Ghost.
 
+## Used to make
+
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/insight/page_of_spirit/" title="Page of Spectral Vigil"><img src="../../../assets/icons/page_of_spirit.png" alt="Page of Spectral Vigil"></a><a class="re-cell" href="../../../items/insight/scroll_of_spirit/" title="Scroll of Spectral Vigil"><img src="../../../assets/icons/scroll_of_spirit.png" alt="Scroll of Spectral Vigil"></a><a class="re-cell" href="../../../items/insight/tome_of_spirit/" title="Tome of Spectral Vigil"><img src="../../../assets/icons/tome_of_spirit.png" alt="Tome of Spectral Vigil"></a></div>
+
 <div class="re-clear"></div>

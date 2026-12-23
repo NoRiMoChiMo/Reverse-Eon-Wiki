@@ -8,7 +8,7 @@
 
 <table>
 <tr class="re-ib-head"><th colspan="2">Item</th></tr>
-<tr><th>Section</th><td><a href="../">The Depth of Myth</a></td></tr>
+<tr><th>Section</th><td><a href="../">The Depths of Myth</a></td></tr>
 <tr><th>Get it</th><td>Crafted</td></tr>
 <tr class="re-ib-head"><th colspan="2">ID</th></tr>
 <tr><td colspan="2"><code>reverseeon:myth_mural</code></td></tr>
@@ -17,12 +17,12 @@
 
 The mural Muriel painted from the Depths' memories.  
 Hangs like a painting: needs a clear 24x10 wall.  
-Look into it, five seconds, to enter The Depth of Myth.
+Look into it, five seconds, to enter The Depths of Myth.
 
 *Breaking it gives the mural back.*  
 *Made from 8 Paintings round a French Blue.*
 
-- Hangs like a painting: needs a clear wall 24 wide and 10 tall. Stand before it so it is all you see, and look into it for five seconds, to enter The Depth of Myth.
+- Hangs like a painting: needs a clear wall 24 wide and 10 tall. Stand before it so it is all you see, and look into it for five seconds, to enter The Depths of Myth.
 - The mural needs a clear wall 24 blocks wide and 10 tall.
 
 ## How to get it

@@ -25,4 +25,8 @@ Eight round Iron's Blank Rune: a Mineral Rune.
 <div class="re-recipe"><span class="re-kind">Crafting (any shape)</span><div class="re-grid re-loose"><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Raw_Iron" title="Raw Iron"><img src="../../../assets/icons/minecraft__raw_iron.png" alt="Raw Iron"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Raw_Copper" title="Raw Copper"><img src="../../../assets/icons/minecraft__raw_copper.png" alt="Raw Copper"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Raw_Gold" title="Raw Gold"><img src="../../../assets/icons/minecraft__raw_gold.png" alt="Raw Gold"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Quartz" title="Quartz"><img src="../../../assets/icons/minecraft__quartz.png" alt="Quartz"></a></div><span class="re-arrow">→</span><span class="re-cell re-result" title="Mineral Geode"><img src="../../../assets/icons/mineral_geode.png" alt="Mineral Geode"><span class="re-count">3</span></span></div>
 - **Dropped by** Mánagarm.
 
+## Used to make
+
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/insight/page_of_mineral/" title="Page of Mineral Wealth"><img src="../../../assets/icons/page_of_mineral.png" alt="Page of Mineral Wealth"></a><a class="re-cell" href="../../../items/insight/scroll_of_mineral/" title="Scroll of Mineral Wealth"><img src="../../../assets/icons/scroll_of_mineral.png" alt="Scroll of Mineral Wealth"></a><a class="re-cell" href="../../../items/insight/tome_of_mineral/" title="Tome of Mineral Wealth"><img src="../../../assets/icons/tome_of_mineral.png" alt="Tome of Mineral Wealth"></a></div>
+
 <div class="re-clear"></div>

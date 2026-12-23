@@ -15,11 +15,11 @@
 </table>
 </div>
 
-The perch a Protection Dove is set upon.
+The perch a Shelter Dove is set upon.
 
 *Decorative on its own.*
 
-- Raises a tower with a Protection Dove on its crown.
+- Raises a tower with a Shelter Dove on its crown.
 - Takes …x… blocks (…x… at the crown) and … blocks of height.
 - Everything in that space is replaced. Hold it and look at the ground to see the tower there.
 - Set it down on ground up to … blocks away.

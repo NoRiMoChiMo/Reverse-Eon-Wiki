@@ -8,7 +8,7 @@
 
 <table>
 <tr class="re-ib-head"><th colspan="2">Item</th></tr>
-<tr><th>Section</th><td><a href="../">The Depth of Myth</a></td></tr>
+<tr><th>Section</th><td><a href="../">The Depths of Myth</a></td></tr>
 <tr><th>Get it</th><td>Crafted, Found</td></tr>
 <tr class="re-ib-head"><th colspan="2">ID</th></tr>
 <tr><td colspan="2"><code>reverseeon:rising_raindrop</code></td></tr>
@@ -16,13 +16,13 @@
 </div>
 
 'The last raindrop to rise.'  
-Use it in the Depth to rise to your mural.  
+Use it in the Depths to rise to your mural.  
 There is no door out — bring one in.
 
-*Rarely dropped and found in the Depth too.*  
+*Rarely dropped and found in the Depths too.*  
 *Made from a Glass Bottle, a Feather and Lapis Lazuli.*
 
-- The last raindrop to rise. Hold it up, three seconds, in The Depth of Myth to return to your mural.
+- The last raindrop to rise. Hold it up, three seconds, in The Depths of Myth to return to your mural.
 - There is nowhere to rise to from here.
 
 ## How to get it
