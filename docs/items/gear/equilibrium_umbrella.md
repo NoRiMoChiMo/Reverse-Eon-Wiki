@@ -15,7 +15,7 @@
 </table>
 </div>
 
-The Umbrella of Balance.  
+The Equilibrium Umbrella.  
 Held in either hand it holds The Storm off:  
 no Storm Syndrome while it shelters you, and it lights the ground round you.
 

@@ -15,6 +15,11 @@
 </table>
 </div>
 
+Send a critter from the Lodge here, and it hops around the stump, finding things.
+
+*Runs on Critters Dust or Critter Cans.*  
+*A hopper underneath empties it.*
+
 - Send a critter from the Lodge to work here: it hops around it, finding things.
 
 ## How to get it

@@ -26,6 +26,6 @@ Eight round Iron's Blank Rune: an Intellect Rune.
 
 ## Used to make
 
-<div class="re-grid re-loose"><a class="re-cell" href="../../../items/gear/in_praise_of_poetry/" title="In Praise of Poetry"><img src="../../../assets/icons/in_praise_of_poetry.png" alt="In Praise of Poetry"></a><a class="re-cell" href="../../../items/gear/oblique_pen_set/" title="Exquisite Oblique Pen Set"><img src="../../../assets/icons/oblique_pen_set.png" alt="Exquisite Oblique Pen Set"></a></div>
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/gear/in_praise_of_poetry/" title="In Praise of Poetry"><img src="../../../assets/icons/in_praise_of_poetry.png" alt="In Praise of Poetry"></a><a class="re-cell" href="../../../items/gear/oblique_pen_set/" title="Exquisite Oblique Pen Set"><img src="../../../assets/icons/oblique_pen_set.png" alt="Exquisite Oblique Pen Set"></a><a class="re-cell" href="../../../items/insight/page_of_intellect/" title="Page of Lucid Doubt"><img src="../../../assets/icons/page_of_intellect.png" alt="Page of Lucid Doubt"></a><a class="re-cell" href="../../../items/insight/scroll_of_intellect/" title="Scroll of Lucid Doubt"><img src="../../../assets/icons/scroll_of_intellect.png" alt="Scroll of Lucid Doubt"></a><a class="re-cell" href="../../../items/insight/tome_of_intellect/" title="Tome of Lucid Doubt"><img src="../../../assets/icons/tome_of_intellect.png" alt="Tome of Lucid Doubt"></a></div>
 
 <div class="re-clear"></div>

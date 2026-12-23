@@ -28,6 +28,6 @@ Every face throws back a different blue.
 
 ## Used to make
 
-<div class="re-grid re-loose"><a class="re-cell" href="../../../items/depth_of_myth/myth_mural/" title="Myth Mural"><img src="../../../assets/icons/myth_mural.png" alt="Myth Mural"></a><a class="re-cell" href="../../../items/artifacts/the_gray/" title="The Gray"><img src="../../../assets/icons/the_gray.png" alt="The Gray"></a></div>
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/depth_of_myth/myth_mural/" title="Myth Mural"><img src="../../../assets/icons/myth_mural.png" alt="Myth Mural"></a></div>
 
 <div class="re-clear"></div>

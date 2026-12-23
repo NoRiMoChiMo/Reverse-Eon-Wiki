@@ -25,4 +25,8 @@ Eight round Iron's Blank Rune: a Plant Rune.
 <div class="re-recipe"><span class="re-kind">Crafting (any shape)</span><div class="re-grid re-loose"><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Wheat_Seeds" title="Wheat Seeds"><img src="../../../assets/icons/minecraft__wheat_seeds.png" alt="Wheat Seeds"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Moss_Block" title="Moss Block"><img src="../../../assets/icons/minecraft__moss_block.png" alt="Moss Block"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Bone_Meal" title="Bone Meal"><img src="../../../assets/icons/minecraft__bone_meal.png" alt="Bone Meal"></a><span class="re-cell" title="Any Saplings"><img src="../../../assets/icons/minecraft__oak_sapling.png" alt="Any Saplings"></span></div><span class="re-arrow">→</span><span class="re-cell re-result" title="Verdant Sprout"><img src="../../../assets/icons/verdant_sprout.png" alt="Verdant Sprout"><span class="re-count">3</span></span></div>
 - **Dropped by** Mountain Ghost.
 
+## Used to make
+
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/insight/page_of_plant/" title="Page of Plantal Vimen"><img src="../../../assets/icons/page_of_plant.png" alt="Page of Plantal Vimen"></a><a class="re-cell" href="../../../items/insight/scroll_of_plant/" title="Scroll of Plantal Vimen"><img src="../../../assets/icons/scroll_of_plant.png" alt="Scroll of Plantal Vimen"></a><a class="re-cell" href="../../../items/insight/tome_of_plant/" title="Tome of Plantal Vimen"><img src="../../../assets/icons/tome_of_plant.png" alt="Tome of Plantal Vimen"></a></div>
+
 <div class="re-clear"></div>

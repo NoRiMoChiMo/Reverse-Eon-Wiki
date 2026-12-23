@@ -7,6 +7,9 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | | Item | Section |
 |---|---|---|
 | <img class="re-icon-sm" src="../assets/icons/performing_gloves.png" alt=""> | ["Performing Arts" Series Gloves](artifacts/performing_gloves.md) | [Artifacts](artifacts/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/a_free_heart.png" alt=""> | [A Free Heart](psychube/a_free_heart.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/a_satisfied_eater.png" alt=""> | [A Satisfied Eater](psychube/a_satisfied_eater.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/wish_note.png" alt=""> | [A Written Wish](gear/wish_note.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/abyss_bloom.png" alt=""> | [Abyss Bloom](depth_blocks/abyss_bloom.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/abyssal_bricks.png" alt=""> | [Abyssal Bricks](depth_blocks/abyssal_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/abyssal_rock.png" alt=""> | [Abyssal Rock](depth_blocks/abyssal_rock.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
@@ -35,14 +38,19 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/asphalt_double_yellow.png" alt=""> | [Asphalt with Double Yellow Lines](reverse_dimension/asphalt.md#asphalt_double_yellow) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/asphalt_white_line.png" alt=""> | [Asphalt with White Line](reverse_dimension/asphalt.md#asphalt_white_line) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/aura_of_arcanum.png" alt=""> | [Aura of Arcanum](gear/aura_of_arcanum.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/balance_please.png" alt=""> | [Balance, Please](psychube/balance_please.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bar_counter.png" alt=""> | [Bar Counter](reverse_dimension/bar_counter.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bar_stool.png" alt=""> | [Bar Stool](reverse_dimension/bar_stool.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bathroom_basin.png" alt=""> | [Bathroom Basin](reverse_dimension/bathroom_basin.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bathtub.png" alt=""> | [Bathtub](reverse_dimension/bathtub.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bathyal_slate.png" alt=""> | [Bathyal Slate](depth_blocks/bathyal_slate.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/beard_potion.png" alt=""> | [Beard-Growing Potion](gear/beard_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/beast_fang.png" alt=""> | [Beast Fang](materials/beast_fang.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/beer_pump.png" alt=""> | [Beer Pump](reverse_dimension/beer_pump.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/belisha_beacon.png" alt=""> | [Belisha Beacon](reverse_dimension/belisha_beacon.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/belladonna_seeds.png" alt=""> | [Belladonna Seeds](gear/belladonna_seeds.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/bifurcated_skeleton.png" alt=""> | [Bifurcated Skeleton](insight/bifurcated_skeleton.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/biting_box.png" alt=""> | [Biting Box](insight/biting_box.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bittersweet_waltz.png" alt=""> | [Bittersweet Waltz](euphoria/bittersweet_waltz.md) | [Euphoria](euphoria/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_black.png" alt=""> | [Black Front Door](reverse_dimension/doors.md#door_black) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/satin_shoes.png" alt=""> | [Black Satin Shoes](artifacts/satin_shoes.md) | [Artifacts](artifacts/index.md) |
@@ -50,14 +58,25 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/black_substance_block.png" alt=""> | [Black Substance Block](materials/black_substance_block.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/blackjack_table.png" alt=""> | [Blackjack Table](reverse_dimension/blackjack_table.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/blank_core.png" alt=""> | [Blank Core](manus_vindictae/blank_core.md) | [Manus Vindictae](manus_vindictae/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/blasphemer_of_night.png" alt=""> | [Blasphemer of Night](psychube/blasphemer_of_night.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/ancient_arcanist_block.png" alt=""> | [Block of Ancient Arcanist](depth_blocks/ancient_arcanist_block.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/arcanist_block.png" alt=""> | [Block of Arcanist](materials/arcanist_block.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/raw_arcanist_block.png" alt=""> | [Block of Raw Arcanist](materials/raw_arcanist_block.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/curtain_glass_blue.png" alt=""> | [Blue Curtain Wall Glass](reverse_dimension/curtain_glass.md#curtain_glass_blue) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/blue_lobster.png" alt=""> | [Blue Lobster](gear/blue_lobster.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/blue_lobster_bile.png" alt=""> | [Blue Lobster Bile](gear/blue_lobster_bile.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tinted_glass_blue.png" alt=""> | [Blue Tinted Glass](reverse_dimension/tinted_glass.md#tinted_glass_blue) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/bogeyman.png" alt=""> | [Bogeyman](insight/bogeyman.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bollard.png" alt=""> | [Bollard](reverse_dimension/bollard.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bone_coral.png" alt=""> | [Bone Coral](depth_blocks/bone_coral.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bone_sand.png" alt=""> | [Bone Sand](depth_blocks/bone_sand.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/bone_melting_wine.png" alt=""> | [Bone-melting Sacramental Wine](gear/bone_melting_wine.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/blood_bottle.png" alt=""> | [Bottle of Blood](insight/blood_bottle.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/bottled_thunder.png" alt=""> | [Bottled Thunder](gear/bottled_thunder.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/brave_new_world.png" alt=""> | [Brave New World](psychube/brave_new_world.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/bravery_hopping_potion.png" alt=""> | [Bravery Charging Hopping Potion](gear/bravery_hopping_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/brewing_cauldron.png" alt=""> | [Brewing Cauldron](gear/brewing_cauldron.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/brief_cacophony.png" alt=""> | [Brief Cacophony](insight/brief_cacophony.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/curtain_glass_bronze.png" alt=""> | [Bronze Curtain Wall Glass](reverse_dimension/curtain_glass.md#curtain_glass_bronze) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tinted_glass_bronze.png" alt=""> | [Bronze Tinted Glass](reverse_dimension/tinted_glass.md#tinted_glass_bronze) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/bubble_scarf.png" alt=""> | [Bubble Scarf](critters/bubble_scarf.md) | [Critters](critters/index.md) |
@@ -70,15 +89,22 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/casino_carpet.png" alt=""> | [Casino Carpet](reverse_dimension/casino_carpet.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/ceremony_stick.png" alt=""> | [Ceremony Stick](gear/ceremony_stick.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/chest_of_drawers.png" alt=""> | [Chest of Drawers](reverse_dimension/chest_of_drawers.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/chew_chew_hallucinogen.png" alt=""> | [Chew-Chew Hallucinogen XII](gear/chew_chew_hallucinogen.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/chimney_pot.png" alt=""> | [Chimney Pot](reverse_dimension/chimney_pot.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/chiseled_abyssal_bricks.png" alt=""> | [Chiseled Abyssal Bricks](depth_blocks/chiseled_abyssal_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/cicada_wings.png" alt=""> | [Cicada Wings](insight/cicada_wings.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/citizen_spawn_egg.png" alt=""> | [Citizen Spawn Egg](reverse_dimension/citizen_spawn_egg.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/clawed_pendulum.png" alt=""> | [Clawed Pendulum](insight/clawed_pendulum.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/clear_drop.png" alt=""> | [Clear Drop](materials/clear_drop.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/clockwork_espresso.png" alt=""> | [Clockwork Espresso](gear/clockwork_espresso.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/clockwork_heart.png" alt=""> | [Clockwork Heart](critters/clockwork_heart.md) | [Critters](critters/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/coffee_table.png" alt=""> | [Coffee Table](reverse_dimension/coffee_table.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/coin_pouch.png" alt=""> | [Coin Pouch](depth_blocks/coin_pouch.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/crt_computer.png" alt=""> | [Computer](reverse_dimension/crt_computer.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/computer_suitcase.png" alt=""> | [Computer Suitcase](suitcase_island/computer_suitcase.md) | [Suitcase Island](suitcase_island/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/concentration_potion.png" alt=""> | [Concentration Potion](gear/concentration_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/cooker.png" alt=""> | [Cooker](reverse_dimension/cooker.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/cough_stop_potion.png" alt=""> | [Cough Cough Stop Stop Potion](gear/cough_stop_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/cracked_myth_bricks.png" alt=""> | [Cracked Myth Bricks](depth_blocks/cracked_myth_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/cracked_vigil_bricks.png" alt=""> | [Cracked Vigil Stone Bricks](depth_blocks/cracked_vigil_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/cream_stucco.png" alt=""> | [Cream Stucco](reverse_dimension/cream_stucco.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
@@ -104,39 +130,58 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/dining_chair.png" alt=""> | [Dining Chair](reverse_dimension/dining_chair.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/dove_tower.png" alt=""> | [Dove Tower](foundation/dove_tower.md) | [The Foundation](foundation/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/drainpipe.png" alt=""> | [Drainpipe](reverse_dimension/drainpipe.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/dressing_up_the_truth.png" alt=""> | [Dressing Up the Truth](psychube/dressing_up_the_truth.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/druvis_spawn_egg.png" alt=""> | [Druvis Spawn Egg](suitcase_island/druvis_spawn_egg.md) | [Suitcase Island](suitcase_island/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/dumbitter_potion.png" alt=""> | [Dumbitter Potion](gear/dumbitter_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/durandal.png" alt=""> | [Durandal](gear/durandal.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/echoes_below.png" alt=""> | [Echoes Below](euphoria/echoes_below.md) | [Euphoria](euphoria/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/ember_bell.png" alt=""> | [Ember Bell](critters/ember_bell.md) | [Critters](critters/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/emerald_slate.png" alt=""> | [Emerald Slate](insight/emerald_slate.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/emergency_lamp.png" alt=""> | [Emergency Lamp](depth_blocks/emergency_lamp.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/equilibrium_umbrella.png" alt=""> | [Equilibrium Umbrella](gear/equilibrium_umbrella.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/era_gate.png" alt=""> | [Era Gate](reverse_dimension/era_gate.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/esoteric_bones.png" alt=""> | [Esoteric Bones](insight/esoteric_bones.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/exit_door.png" alt=""> | [Exit Door](suitcase_island/exit_door.md) | [Suitcase Island](suitcase_island/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/explosive_potion.png" alt=""> | [Explosive Potion](gear/explosive_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/oblique_pen_set.png" alt=""> | [Exquisite Oblique Pen Set](gear/oblique_pen_set.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/failed_brew.png" alt=""> | [Failed Brew](gear/failed_brew.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/farewell_to_the_old_night.png" alt=""> | [Farewell to the Old Night](psychube/farewell_to_the_old_night.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/filing_cabinet.png" alt=""> | [Filing Cabinet](reverse_dimension/filing_cabinet.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/fireplace.png" alt=""> | [Fireplace](reverse_dimension/fireplace.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/floral_wallpaper.png" alt=""> | [Floral Wallpaper](reverse_dimension/floral_wallpaper.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/fluorescent_light.png" alt=""> | [Fluorescent Light](reverse_dimension/fluorescent_light.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/fluttering_toward_the_dusk_eternal.png" alt=""> | [Fluttering Toward The Dusk Eternal](euphoria/fluttering_toward_the_dusk_eternal.md) | [Euphoria](euphoria/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/foggy_psychube.png" alt=""> | [Foggy Psychube](psychube/foggy_psychube.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/forget_glasses.png" alt=""> | [Forget Glasses](artifacts/forget_glasses.md) | [Artifacts](artifacts/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/forget_me_not_spawn_egg.png" alt=""> | [Forget Me Not Spawn Egg](manus_vindictae/forget_me_not_spawn_egg.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/arcanist_chestplate.png" alt=""> | [Foundation Standard Coat](gear/arcanist_chestplate.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/arcanist_helmet.png" alt=""> | [Foundation Standard Eyepiece](gear/arcanist_helmet.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/arcanist_boots.png" alt=""> | [Foundation Standard Shoes](gear/arcanist_boots.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/arcanist_leggings.png" alt=""> | [Foundation Standard Trousers](gear/arcanist_leggings.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/fox_tail.png" alt=""> | [Fox Tail](gear/fox_tail.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/fox_tail_seeds.png" alt=""> | [Fox Tail Seeds](gear/fox_tail_seeds.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/framed_picture.png" alt=""> | [Framed Picture](reverse_dimension/framed_picture.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/french_blue.png" alt=""> | [French Blue](materials/french_blue.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/fridge.png" alt=""> | [Fridge](reverse_dimension/fridge.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/frostbound_parcel.png" alt=""> | [Frostbound Parcel](materials/frostbound_parcel.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/fruit_machine.png" alt=""> | [Fruit Machine](reverse_dimension/fruit_machine.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/fruit_of_good_and_evil.png" alt=""> | [Fruit of Good and Evil](insight/fruit_of_good_and_evil.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/full_belly_potion.png" alt=""> | [Full Belly Potion](gear/full_belly_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/gecko_gargle.png" alt=""> | [Gecko Gargle](gear/gecko_gargle.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/ghost_fern.png" alt=""> | [Ghost Fern](depth_blocks/ghost_fern.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/gilded_annuity.png" alt=""> | [Gilded Annuity](suitcase_island/gilded_annuity.md) | [Suitcase Island](suitcase_island/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/gilded_myth_bricks.png" alt=""> | [Gilded Myth Bricks](depth_blocks/gilded_myth_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/glasfeder.png" alt=""> | [Glasfeder](gear/glasfeder.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/glimmer_kelp.png" alt=""> | [Glimmer Kelp](depth_blocks/glimmer_kelp.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/glowing_mothwing.png" alt=""> | [Glowing Mothwing](gear/glowing_mothwing.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/glowmoss.png" alt=""> | [Glowmoss](depth_blocks/glowmoss.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/goldbell_spirit_bottle.png" alt=""> | [Goldbell Spirit Bottle](insight/goldbell_spirit_bottle.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/golden_anemone.png" alt=""> | [Golden Anemone](depth_blocks/golden_anemone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/golden_beetle.png" alt=""> | [Golden Beetle](gear/golden_beetle.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/golden_compass.png" alt=""> | [Golden Compass](insight/golden_compass.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/golden_fleece.png" alt=""> | [Golden Fleece](insight/golden_fleece.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/golden_grass_incense.png" alt=""> | [Golden Grass Incense](gear/golden_grass_incense.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/goose_neck.png" alt=""> | [Goose Neck](insight/goose_neck.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/great_rose_window.png" alt=""> | [Great Rose Window](depth_blocks/great_rose_window.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/curtain_glass_green.png" alt=""> | [Green Curtain Wall Glass](reverse_dimension/curtain_glass.md#curtain_glass_green) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/green_faience.png" alt=""> | [Green Faience](reverse_dimension/green_faience.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
@@ -150,9 +195,15 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/hadal_basalt.png" alt=""> | [Hadal Basalt](depth_blocks/hadal_basalt.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tassel_shawl.png" alt=""> | [Handwoven Tassel Shawl](artifacts/tassel_shawl.md) | [Artifacts](artifacts/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/harmony_anklet.png" alt=""> | [Harmony Anklet](artifacts/harmony_anklet.md) | [Artifacts](artifacts/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/her_second_life.png" alt=""> | [Her Second Life](psychube/her_second_life.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/his_bounden_duty.png" alt=""> | [His Bounden Duty](psychube/his_bounden_duty.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/hofmann_knot.png" alt=""> | [Hofmann Knot](gear/hofmann_knot.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/holy_silver.png" alt=""> | [Holy Silver](insight/holy_silver.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/homesick_cordial.png" alt=""> | [Homesick Cordial](gear/homesick_cordial.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/hopscotch.png" alt=""> | [Hopscotch](psychube/hopscotch.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/hundred_eyes.png" alt=""> | [Hundred Eyes](euphoria/hundred_eyes.md) | [Euphoria](euphoria/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/in_praise_of_poetry.png" alt=""> | [In Praise of Poetry](gear/in_praise_of_poetry.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/incorrupt_monkeypaw.png" alt=""> | [Incorrupt Monkeypaw](insight/incorrupt_monkeypaw.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/indigo_silt.png" alt=""> | [Indigo Silt](depth_blocks/indigo_silt.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/indigo_stone.png" alt=""> | [Indigo Stone](depth_blocks/indigo_stone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/ink_kelp.png" alt=""> | [Ink Kelp](depth_blocks/ink_kelp.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
@@ -172,10 +223,15 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/inkstone.png" alt=""> | [Inkstone](depth_blocks/inkstone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/inkstone_brick_stairs.png" alt=""> | [Inkstone Brick Stairs](depth_blocks/inkstone_bricks.md#inkstone_brick_stairs) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/inkstone_bricks.png" alt=""> | [Inkstone Bricks](depth_blocks/inkstone_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/insight_page.png" alt=""> | [Insight Page](insight/insight_page.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/insight_quill.png" alt=""> | [Insight Quill](materials/insight_quill.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/insight_scroll.png" alt=""> | [Insight Scroll](insight/insight_scroll.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/insight_tome.png" alt=""> | [Insight Tome](insight/insight_tome.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_interior.png" alt=""> | [Interior Door](reverse_dimension/doors.md#door_interior) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/invisibility_brew.png" alt=""> | [Invisibility Potion](gear/invisibility_brew.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/iron_tag.png" alt=""> | [Iron Tag](critters/iron_tag.md) | [Critters](critters/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/jet_fuel.png" alt=""> | [Jet Fuel](gear/jet_fuel.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/jeweled_egg.png" alt=""> | [Jeweled Egg](insight/jeweled_egg.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/justice_journey.png" alt=""> | [Justice Journey](euphoria/justice_journey.md) | [Euphoria](euphoria/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/keeper_statue.png" alt=""> | [Keeper Statue](depth_blocks/keeper_statue.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/kern_madam.png" alt=""> | [Kern Madam](materials/kern_madam.md) | [Materials](materials/index.md) |
@@ -184,6 +240,7 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/kitchen_counter.png" alt=""> | [Kitchen Counter](reverse_dimension/kitchen_counter.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/kitchen_lino.png" alt=""> | [Kitchen Lino](reverse_dimension/kitchen_lino.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/kitchen_sink.png" alt=""> | [Kitchen Sink](reverse_dimension/kitchen_sink.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/koresck_tear.png" alt=""> | [Koresck Tear](gear/koresck_tear.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lab_tiles.png" alt=""> | [Lab Tiles](depth_blocks/lab_tiles.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lantern_bearer_spawn_egg.png" alt=""> | [Lantern Bearer Spawn Egg](manus_vindictae/lantern_bearer_spawn_egg.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lantern_polyp.png" alt=""> | [Lantern Polyp](depth_blocks/lantern_polyp.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
@@ -191,21 +248,28 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/larva_gauntlet.png" alt=""> | [Larva's Gauntlet](manus_vindictae/larva_gauntlet.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/larva_mask.png" alt=""> | [Larva's Mask](manus_vindictae/larva_mask.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/leaded_sea_glass.png" alt=""> | [Leaded Sea Glass](depth_blocks/leaded_sea_glass.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/lets_set_sail.png" alt=""> | [Let's Set Sail](psychube/lets_set_sail.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lilya_spawn_egg.png" alt=""> | [Lilya Spawn Egg](suitcase_island/lilya_spawn_egg.md) | [Suitcase Island](suitcase_island/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/liquefied_terror.png" alt=""> | [Liquefied Terror](materials/liquefied_terror.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/liquefied_terror.png" alt=""> | [Liquefied Terror](insight/liquefied_terror.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/litter_bin.png" alt=""> | [Litter Bin](reverse_dimension/litter_bin.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/located_suitcase.png" alt=""> | [Located Suitcase](suitcase_island/located_suitcase.md) | [Suitcase Island](suitcase_island/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/lockes_restorative.png" alt=""> | [Lockes' Restorative Potion](gear/lockes_restorative.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/london_railings.png" alt=""> | [London Railings](reverse_dimension/london_railings.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/london_stock_brick.png" alt=""> | [London Stock Brick](reverse_dimension/london_stock_brick.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/london_stock_brick_slab.png" alt=""> | [London Stock Brick Slab](reverse_dimension/london_stock_brick.md#london_stock_brick_slab) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/london_stock_brick_stairs.png" alt=""> | [London Stock Brick Stairs](reverse_dimension/london_stock_brick.md#london_stock_brick_stairs) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/luck_a_day_potion.png" alt=""> | [Luck-A-Day Potion](gear/luck_a_day_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lucky_clover.png" alt=""> | [Lucky Clover](critters/lucky_clover.md) | [Critters](critters/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/lullaby_draught.png" alt=""> | [Lullaby Draught](gear/lullaby_draught.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lumen_bulb.png" alt=""> | [Lumen Bulb](depth_blocks/lumen_bulb.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lumen_fern.png" alt=""> | [Lumen Fern](depth_blocks/lumen_fern.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lumen_moss.png" alt=""> | [Lumen Moss](depth_blocks/lumen_moss.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lumen_stalk.png" alt=""> | [Lumen Stalk](depth_blocks/lumen_stalk.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/lumen_stone.png" alt=""> | [Lumen Stone](depth_blocks/lumen_stone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/magnesia_crystal.png" alt=""> | [Magnesia Crystal](materials/magnesia_crystal.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/luminite_ore.png" alt=""> | [Luminite Ore](insight/luminite_ore.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/magnesia_crystal.png" alt=""> | [Magnesia Crystal](insight/magnesia_crystal.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/magpie_mead.png" alt=""> | [Magpie Mead](gear/magpie_mead.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/mandrake_root.png" alt=""> | [Mandrake Root](gear/mandrake_root.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/manhole_cover.png" alt=""> | [Manhole Cover](reverse_dimension/manhole_cover.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/manus_lantern.png" alt=""> | [Manus Lantern](manus_vindictae/manus_lantern.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/marrow_bloom.png" alt=""> | [Marrow Bloom](depth_blocks/marrow_bloom.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
@@ -218,12 +282,18 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/maw_vent.png" alt=""> | [Maw Vent](depth_blocks/maw_vent.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mentor_monocle.png" alt=""> | [Mentor's Monocle](artifacts/mentor_monocle.md) | [Artifacts](artifacts/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/merit_medal.png" alt=""> | [Merit Medal of Session Eight](artifacts/merit_medal.md) | [Artifacts](artifacts/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/midas_mead.png" alt=""> | [Midas Mead](gear/midas_mead.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/milled_magnesia.png" alt=""> | [Milled Magnesia](insight/milled_magnesia.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mineral_geode.png" alt=""> | [Mineral Geode](materials/mineral_geode.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/mistilteinn.png" alt=""> | [Mistilteinn](insight/mistilteinn.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/miu_mute_potion.png" alt=""> | [Miu Miu Mute You Potion](gear/miu_mute_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/moment_of_dissonance.png" alt=""> | [Moment of Dissonance](insight/moment_of_dissonance.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/moon_anemone.png" alt=""> | [Moon Anemone](depth_blocks/moon_anemone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mossy_myth_bricks.png" alt=""> | [Mossy Myth Bricks](depth_blocks/mossy_myth_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mossy_vigil_bricks.png" alt=""> | [Mossy Vigil Stone Bricks](depth_blocks/mossy_vigil_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/newbabel_spawn_egg.png" alt=""> | [Ms. NewBabel Spawn Egg](suitcase_island/newbabel_spawn_egg.md) | [Suitcase Island](suitcase_island/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/mural_fragment.png" alt=""> | [Mural Fragment](depth_of_myth/mural_fragment.md) | [The Depth of Myth](depth_of_myth/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/mural_fragment.png" alt=""> | [Mural Fragment](depth_of_myth/mural_fragment.md) | [The Depths of Myth](depth_of_myth/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/murmur_of_insanity.png" alt=""> | [Murmur of Insanity](insight/murmur_of_insanity.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mushroom_lion_spawn_egg.png" alt=""> | [Mushroom-Lion Spawn Egg](critters/mushroom_lion_spawn_egg.md) | [Critters](critters/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mycelium_heart.png" alt=""> | [Mycelium Heart](critters/mycelium_heart.md) | [Critters](critters/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/mycelium_king_spawn_egg.png" alt=""> | [Mycelium King Spawn Egg](critters/mycelium_king_spawn_egg.md) | [Critters](critters/index.md) |
@@ -232,7 +302,7 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/myth_brick_wall.png" alt=""> | [Myth Brick Wall](depth_blocks/myth_bricks.md#myth_brick_wall) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/myth_bricks.png" alt=""> | [Myth Bricks](depth_blocks/myth_bricks.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/myth_lantern.png" alt=""> | [Myth Lantern](depth_blocks/myth_lantern.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/myth_mural.png" alt=""> | [Myth Mural](depth_of_myth/myth_mural.md) | [The Depth of Myth](depth_of_myth/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/myth_mural.png" alt=""> | [Myth Mural](depth_of_myth/myth_mural.md) | [The Depths of Myth](depth_of_myth/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/myth_pillar.png" alt=""> | [Myth Pillar](depth_blocks/myth_pillar.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/myth_sand.png" alt=""> | [Myth Sand](depth_blocks/myth_sand.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_navy.png" alt=""> | [Navy Front Door](reverse_dimension/doors.md#door_navy) | [Reverse Dimension (London)](reverse_dimension/index.md) |
@@ -243,6 +313,7 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/night_vault_slab.png" alt=""> | [Night Vault Slab](depth_blocks/night_vault.md#night_vault_slab) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/night_vault_stairs.png" alt=""> | [Night Vault Stairs](depth_blocks/night_vault.md#night_vault_stairs) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/plain_glasses.png" alt=""> | [Non-Prescription Glasses](artifacts/plain_glasses.md) | [Artifacts](artifacts/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/nutrient_potion.png" alt=""> | [Nutrient Potion](gear/nutrient_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/office_carpet.png" alt=""> | [Office Carpet](reverse_dimension/office_carpet.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/office_chair.png" alt=""> | [Office Chair](reverse_dimension/office_chair.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/office_desk.png" alt=""> | [Office Desk](reverse_dimension/office_desk.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
@@ -254,6 +325,12 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/ossuary_stone.png" alt=""> | [Ossuary Stone](depth_blocks/ossuary_stone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/overgrown_key.png" alt=""> | [Overgrown Key](euphoria/overgrown_key.md) | [Euphoria](euphoria/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pack_leader_charm.png" alt=""> | [Pack Leader Charm](artifacts/pack_leader_charm.md) | [Artifacts](artifacts/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/page_of_beast.png" alt=""> | [Page of Beastly Thirst](insight/page_of_beast.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/page_of_intellect.png" alt=""> | [Page of Lucid Doubt](insight/page_of_intellect.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/page_of_mineral.png" alt=""> | [Page of Mineral Wealth](insight/page_of_mineral.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/page_of_plant.png" alt=""> | [Page of Plantal Vimen](insight/page_of_plant.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/page_of_spirit.png" alt=""> | [Page of Spectral Vigil](insight/page_of_spirit.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/page_of_star.png" alt=""> | [Page of Starlit Ascent](insight/page_of_star.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pale_ash.png" alt=""> | [Pale Ash](depth_blocks/pale_ash.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pale_stone.png" alt=""> | [Pale Stone](depth_blocks/pale_stone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/parade_gloves.png" alt=""> | [Parade Satin Gloves](artifacts/parade_gloves.md) | [Artifacts](artifacts/index.md) |
@@ -262,62 +339,99 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/parquet_floor.png" alt=""> | [Parquet Floor](reverse_dimension/parquet_floor.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pebbledash.png" alt=""> | [Pebbledash](reverse_dimension/pebbledash.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pendant_lamp.png" alt=""> | [Pendant Lamp](reverse_dimension/pendant_lamp.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/perpetual_cog.png" alt=""> | [Perpetual Cog](insight/perpetual_cog.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/phoenix_feather.png" alt=""> | [Phoenix Feather](gear/phoenix_feather.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/photocopier.png" alt=""> | [Photocopier](reverse_dimension/photocopier.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pillar_box.png" alt=""> | [Pillar Box](reverse_dimension/pillar_box.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/prickle_drop.png" alt=""> | [Pine-Green Prickle Drop](gear/prickle_drop.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_plank.png" alt=""> | [Plank Door](reverse_dimension/doors.md#door_plank) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/plaster.png" alt=""> | [Plaster](reverse_dimension/plaster.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/plate_glass.png" alt=""> | [Plate Glass](reverse_dimension/plate_glass.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/platinum_ouija.png" alt=""> | [Platinum Ouija](insight/platinum_ouija.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/police_spawn_egg.png" alt=""> | [Police Officer Spawn Egg](reverse_dimension/police_spawn_egg.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/portland_stone.png" alt=""> | [Portland Stone](reverse_dimension/portland_stone.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/portland_stone_slab.png" alt=""> | [Portland Stone Slab](reverse_dimension/portland_stone.md#portland_stone_slab) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/portland_stone_stairs.png" alt=""> | [Portland Stone Stairs](reverse_dimension/portland_stone.md#portland_stone_stairs) | [Reverse Dimension (London)](reverse_dimension/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/protection_dove.png" alt=""> | [Protection Dove](foundation/protection_dove.md) | [The Foundation](foundation/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/prophetic_bird.png" alt=""> | [Prophetic Bird](insight/prophetic_bird.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pub_carpet.png" alt=""> | [Pub Carpet](reverse_dimension/pub_carpet.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/pub_table.png" alt=""> | [Pub Table](reverse_dimension/pub_table.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/quest_board.png" alt=""> | [Quest Board](suitcase_island/quest_board.md) | [Suitcase Island](suitcase_island/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/quick_growth_potion.png" alt=""> | [Quick Quick Growth Potion](gear/quick_growth_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/radiator.png" alt=""> | [Radiator](reverse_dimension/radiator.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/raw_ancient_arcanist.png" alt=""> | [Raw Ancient Arcanist](materials/raw_ancient_arcanist.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/raw_arcanist.png" alt=""> | [Raw Arcanist](materials/raw_arcanist.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_red.png" alt=""> | [Red Front Door](reverse_dimension/doors.md#door_red) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/red_lacquer_slab.png" alt=""> | [Red Lacquer Slab](insight/red_lacquer_slab.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/prickly_pear.png" alt=""> | [Red-Flower Prickly Pear](gear/prickly_pear.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/prickly_pear_juice.png" alt=""> | [Red-Flower Prickly Pear Juice](gear/prickly_pear_juice.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/regulus_spawn_egg.png" alt=""> | [Regulus Spawn Egg](suitcase_island/regulus_spawn_egg.md) | [Suitcase Island](suitcase_island/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/remaining_absurdity.png" alt=""> | [Remaining Absurdity](psychube/remaining_absurdity.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/resonance_elixir.png" alt=""> | [Resonance Elixir](gear/resonance_elixir.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/retro_wallpaper.png" alt=""> | [Retro Wallpaper](reverse_dimension/retro_wallpaper.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/rising_raindrop.png" alt=""> | [Rising Raindrop](depth_of_myth/rising_raindrop.md) | [The Depth of Myth](depth_of_myth/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/rheingold.png" alt=""> | [Rheingold](insight/rheingold.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/rhizobox_rabbit.png" alt=""> | [Rhizobox Rabbit](insight/rhizobox_rabbit.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/rising_raindrop.png" alt=""> | [Rising Raindrop](depth_of_myth/rising_raindrop.md) | [The Depths of Myth](depth_of_myth/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/road_gully.png" alt=""> | [Road Gully](reverse_dimension/road_gully.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/roof_felt.png" alt=""> | [Roof Felt](reverse_dimension/roof_felt.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/rose_window.png" alt=""> | [Rose Window](depth_blocks/rose_window.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/rough_silver_ingot.png" alt=""> | [Rough Silver Ingot](materials/rough_silver_ingot.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/rough_silver_ingot.png" alt=""> | [Rough Silver Ingot](insight/rough_silver_ingot.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/roulette_layout.png" alt=""> | [Roulette Layout](reverse_dimension/roulette_layout.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/roulette_wheel.png" alt=""> | [Roulette Wheel](reverse_dimension/roulette_wheel.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/rusted_plating.png" alt=""> | [Rusted Plating](depth_blocks/rusted_plating.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/sage.png" alt=""> | [Sage](gear/sage.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/sage_cutting.png" alt=""> | [Sage Cutting](gear/sage_cutting.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/salted_mandrake.png" alt=""> | [Salted Mandrake](insight/salted_mandrake.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sash_window.png" alt=""> | [Sash Window](reverse_dimension/sash_window.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/satellite_dish.png" alt=""> | [Satellite Dish](reverse_dimension/satellite_dish.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/scroll_of_beast.png" alt=""> | [Scroll of Beastly Thirst](insight/scroll_of_beast.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/scroll_of_intellect.png" alt=""> | [Scroll of Lucid Doubt](insight/scroll_of_intellect.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/scroll_of_mineral.png" alt=""> | [Scroll of Mineral Wealth](insight/scroll_of_mineral.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/scroll_of_plant.png" alt=""> | [Scroll of Plantal Vimen](insight/scroll_of_plant.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/scroll_of_spirit.png" alt=""> | [Scroll of Spectral Vigil](insight/scroll_of_spirit.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/scroll_of_star.png" alt=""> | [Scroll of Starlit Ascent](insight/scroll_of_star.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/scroll_weed.png" alt=""> | [Scroll Weed](depth_blocks/scroll_weed.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sea_chandelier.png" alt=""> | [Sea Chandelier](depth_blocks/sea_chandelier.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sea_glass.png" alt=""> | [Sea Glass](depth_blocks/sea_glass.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sea_glass_pane.png" alt=""> | [Sea Glass Pane](depth_blocks/sea_glass.md#sea_glass_pane) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/second_wind_syrup.png" alt=""> | [Second Wind Syrup](gear/second_wind_syrup.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/seers_saline.png" alt=""> | [Seer's Saline](gear/seers_saline.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/serpent_scepter.png" alt=""> | [Serpent Scepter](insight/serpent_scepter.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/serrated_tag.png" alt=""> | [Serrated Tag](critters/serrated_tag.md) | [Critters](critters/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/shadows_in_the_subconscious.png" alt=""> | [Shadows in the Subconscious](psychube/shadows_in_the_subconscious.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/sharp_needle.png" alt=""> | [Sharp Needle](insight/sharp_needle.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/shattered_bones.png" alt=""> | [Shattered Bones](insight/shattered_bones.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/protection_dove.png" alt=""> | [Shelter Dove](foundation/protection_dove.md) | [The Foundation](foundation/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/shine_bright_like_regulus.png" alt=""> | [Shine Bright Like Regulus](euphoria/shine_bright_like_regulus.md) | [Euphoria](euphoria/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_shop.png" alt=""> | [Shop Door](reverse_dimension/doors.md#door_shop) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/silence_stone.png" alt=""> | [Silence Stone](depth_blocks/silence_stone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/silver_bullet.png" alt=""> | [Silver Bullet](insight/silver_bullet.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/silver_ore.png" alt=""> | [Silver Ore](insight/silver_ore.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/slumber_belladonna.png" alt=""> | [Slumber Belladonna](gear/slumber_belladonna.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/snoring_syrup.png" alt=""> | [Snoring Syrup](gear/snoring_syrup.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sofa.png" alt=""> | [Sofa](reverse_dimension/sofa.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/solidus.png" alt=""> | [Solidus](insight/solidus.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sonetto_dress.png" alt=""> | [Sonetto Dress](gear/sonetto_dress.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sonetto_shoes.png" alt=""> | [Sonetto Shoes](gear/sonetto_shoes.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sonetto_spawn_egg.png" alt=""> | [Sonetto Spawn Egg](suitcase_island/sonetto_spawn_egg.md) | [Suitcase Island](suitcase_island/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sonetto_stockings.png" alt=""> | [Sonetto Stockings](gear/sonetto_stockings.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/sonorous_knell.png" alt=""> | [Sonorous Knell](insight/sonorous_knell.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/sotheby_spawn_egg.png" alt=""> | [Sotheby Spawn Egg](suitcase_island/sotheby_spawn_egg.md) | [Suitcase Island](suitcase_island/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/specimen_jar.png" alt=""> | [Specimen Jar](depth_blocks/specimen_jar.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/spell_of_banishing.png" alt=""> | [Spell of Banishing](insight/spell_of_banishing.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/spell_of_fortune.png" alt=""> | [Spell of Fortune](insight/spell_of_fortune.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/spinning_wheel.png" alt=""> | [Spinning Wheel](suitcase_island/spinning_wheel.md) | [Suitcase Island](suitcase_island/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/spirit_wisp.png" alt=""> | [Spirit Wisp](materials/spirit_wisp.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/animus_staff.png" alt=""> | [Staff of Animus](gear/animus_staff.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/star_fragment.png" alt=""> | [Star Fragment](materials/star_fragment.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/steampunk_owl_spawn_egg.png" alt=""> | [Steampunk Owl Spawn Egg](critters/steampunk_owl_spawn_egg.md) | [Critters](critters/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_steel.png" alt=""> | [Steel Door](reverse_dimension/doors.md#door_steel) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/sticky_snot_syrup.png" alt=""> | [Sticky Snot Syrup](gear/sticky_snot_syrup.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/storm_almanac.png" alt=""> | [Storm Almanac](gear/storm_almanac.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/storm_fragment.png" alt=""> | [Storm Fragment](materials/storm_fragment.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/street_lamp.png" alt=""> | [Street Lamp](reverse_dimension/street_lamp.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/striped_wallpaper.png" alt=""> | [Striped Wallpaper](reverse_dimension/striped_wallpaper.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/broom_jet.png" alt=""> | [Su-01вe](gear/broom_jet.md) | [Weapons, Armor & Tools](gear/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/jet_missile.png" alt=""> | [Su-01вe Missile](gear/jet_missile.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/broom_jet.png" alt=""> | [Su-01ве](gear/broom_jet.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/jet_missile.png" alt=""> | [Su-01ве Missile](gear/jet_missile.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/subject_1666_file.png" alt=""> | [Subject 1666 File](depth_blocks/subject_1666_file.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/suitcase_master_card.png" alt=""> | [Suitcase Master Card](suitcase_island/suitcase_master_card.md) | [Suitcase Island](suitcase_island/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/suitcase_reset_card.png" alt=""> | [Suitcase Reset Card](suitcase_island/suitcase_reset_card.md) | [Suitcase Island](suitcase_island/index.md) |
@@ -329,22 +443,37 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/crt_television.png" alt=""> | [Television](reverse_dimension/crt_television.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/the_dragon_hand.png" alt=""> | [The Dragon Hand](manus_vindictae/the_dragon_hand.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/the_dragon_head.png" alt=""> | [The Dragon Head](manus_vindictae/the_dragon_head.md) | [Manus Vindictae](manus_vindictae/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/the_gray.png" alt=""> | [The Gray](artifacts/the_gray.md) | [Artifacts](artifacts/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/the_footloose.png" alt=""> | [The Footloose](psychube/the_footloose.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/soul_hourglass.png" alt=""> | [The Wheel of Life](gear/soul_hourglass.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/witchs_crucible.png" alt=""> | [The Witch's Crucible](gear/witchs_crucible.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/thorn_collar.png" alt=""> | [Thorn Collar](critters/thorn_collar.md) | [Critters](critters/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/thought_element.png" alt=""> | [Thought Element](psychube/thought_element.md) | [Psychubes](psychube/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/thunderous_applause.png" alt=""> | [Thunderous Applause](psychube/thunderous_applause.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tide_coral.png" alt=""> | [Tide Coral](depth_blocks/tide_coral.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tide_flask.png" alt=""> | [Tide Flask](insight/tide_flask.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tide_rose.png" alt=""> | [Tide Rose](depth_blocks/tide_rose.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tidestone.png" alt=""> | [Tidestone](depth_blocks/tidestone.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/dimension_portal.png" alt=""> | [Timekeeper Suitcase](suitcase_island/dimension_portal.md) | [Suitcase Island](suitcase_island/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/toad_liver.png" alt=""> | [Toad Liver](gear/toad_liver.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/toilet.png" alt=""> | [Toilet](reverse_dimension/toilet.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tome_of_beast.png" alt=""> | [Tome of Beastly Thirst](insight/tome_of_beast.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tome_of_intellect.png" alt=""> | [Tome of Lucid Doubt](insight/tome_of_intellect.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tome_of_mineral.png" alt=""> | [Tome of Mineral Wealth](insight/tome_of_mineral.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tome_of_plant.png" alt=""> | [Tome of Plantal Vimen](insight/tome_of_plant.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tome_of_spirit.png" alt=""> | [Tome of Spectral Vigil](insight/tome_of_spirit.md) | [Insight](insight/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tome_of_star.png" alt=""> | [Tome of Starlit Ascent](insight/tome_of_star.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tome_of_the_eon.png" alt=""> | [Tome of the Eon](tome/tome_of_the_eon.md) | [Tome of the Eon](tome/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/tomorrow_also.png" alt=""> | [Tomorrow Also](psychube/tomorrow_also.md) | [Psychubes](psychube/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tonic_tag.png" alt=""> | [Tonic Tag](critters/tonic_tag.md) | [Critters](critters/index.md) |
-| <img class="re-icon-sm" src="../assets/icons/trembling_tooth.png" alt=""> | [Trembling Tooth](materials/trembling_tooth.md) | [Materials](materials/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/transformation_potion.png" alt=""> | [Transformation Potion](gear/transformation_potion.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/trembling_tooth.png" alt=""> | [Trembling Tooth](insight/trembling_tooth.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/trench_crystal.png" alt=""> | [Trench Crystal](depth_blocks/trench_crystal.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/truffle_snout.png" alt=""> | [Truffle Snout](critters/truffle_snout.md) | [Critters](critters/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tv_aerial.png" alt=""> | [TV Aerial](reverse_dimension/tv_aerial.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/unclaimed_parcel.png" alt=""> | [Unclaimed Parcel](materials/unclaimed_parcel.md) | [Materials](materials/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/tube_roundel.png" alt=""> | [Underground Roundel](reverse_dimension/tube_roundel.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/unicorn_tears.png" alt=""> | [Unicorn Tears](gear/unicorn_tears.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/vanilla_root.png" alt=""> | [Vanilla Root](gear/vanilla_root.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/veiled_acolyte_spawn_egg.png" alt=""> | [Veiled Acolyte Spawn Egg](manus_vindictae/veiled_acolyte_spawn_egg.md) | [Manus Vindictae](manus_vindictae/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/vent_bloom.png" alt=""> | [Vent Bloom](depth_blocks/vent_bloom.md) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/verdant_sprout.png" alt=""> | [Verdant Sprout](materials/verdant_sprout.md) | [Materials](materials/index.md) |
@@ -364,8 +493,10 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/vigil_stone_slab.png" alt=""> | [Vigil Stone Slab](depth_blocks/vigil_stone.md#vigil_stone_slab) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/vigil_stone_stairs.png" alt=""> | [Vigil Stone Stairs](depth_blocks/vigil_stone.md#vigil_stone_stairs) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/vigil_stone_wall.png" alt=""> | [Vigil Stone Wall](depth_blocks/vigil_stone.md#vigil_stone_wall) | [Blocks of the Depth of Myth](depth_blocks/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/walking_terror.png" alt=""> | [Walking Terror](insight/walking_terror.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/wardrobe.png" alt=""> | [Wardrobe](reverse_dimension/wardrobe.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/washing_machine.png" alt=""> | [Washing Machine](reverse_dimension/washing_machine.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/watch_core.png" alt=""> | [Watch Core](insight/watch_core.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/water_cooler.png" alt=""> | [Water Cooler](reverse_dimension/water_cooler.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/welsh_slate.png" alt=""> | [Welsh Slate](reverse_dimension/welsh_slate.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/welsh_slate_slab.png" alt=""> | [Welsh Slate Slab](reverse_dimension/welsh_slate.md#welsh_slate_slab) | [Reverse Dimension (London)](reverse_dimension/index.md) |
@@ -373,10 +504,12 @@ Every item and block in Reverse Eon, A to Z. Use the search box (top right) to f
 | <img class="re-icon-sm" src="../assets/icons/door_white.png" alt=""> | [White Front Door](reverse_dimension/doors.md#door_white) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/white_tiles.png" alt=""> | [White Tiles](reverse_dimension/white_tiles.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/window_sill.png" alt=""> | [Window Sill](reverse_dimension/window_sill.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/winged_key.png" alt=""> | [Winged Key](insight/winged_key.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/wishing_orb.png" alt=""> | [Wishing Orb](gear/wishing_orb.md) | [Weapons, Armor & Tools](gear/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/wood_panelling.png" alt=""> | [Wood Panelling](reverse_dimension/wood_panelling.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/wooden_table.png" alt=""> | [Wooden Table](reverse_dimension/wooden_table.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/wrapped_keepsake.png" alt=""> | [Wrapped Keepsake](gear/wrapped_keepsake.md) | [Weapons, Armor & Tools](gear/index.md) |
+| <img class="re-icon-sm" src="../assets/icons/wyrmling_skeleton.png" alt=""> | [Wyrmling Skeleton](insight/wyrmling_skeleton.md) | [Insight](insight/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/door_yellow.png" alt=""> | [Yellow Front Door](reverse_dimension/doors.md#door_yellow) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/york_paving.png" alt=""> | [York Stone Paving](reverse_dimension/york_paving.md) | [Reverse Dimension (London)](reverse_dimension/index.md) |
 | <img class="re-icon-sm" src="../assets/icons/york_paving_slab.png" alt=""> | [York Stone Paving Slab](reverse_dimension/york_paving.md#york_paving_slab) | [Reverse Dimension (London)](reverse_dimension/index.md) |

@@ -3,5 +3,5 @@
 # The Foundation
 
 <div class="re-cards">
-<a class="re-card" href="dove_tower/"><img src="../../assets/icons/dove_tower.png" alt=""><span>Dove Tower</span></a><a class="re-card" href="protection_dove/"><img src="../../assets/icons/protection_dove.png" alt=""><span>Protection Dove</span></a>
+<a class="re-card" href="dove_tower/"><img src="../../assets/icons/dove_tower.png" alt=""><span>Dove Tower</span></a><a class="re-card" href="protection_dove/"><img src="../../assets/icons/protection_dove.png" alt=""><span>Shelter Dove</span></a>
 </div>

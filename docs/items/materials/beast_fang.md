@@ -25,4 +25,8 @@ Eight round Iron's Blank Rune: a Beast Rune.
 <div class="re-recipe"><span class="re-kind">Crafting (any shape)</span><div class="re-grid re-loose"><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Bone" title="Bone"><img src="../../../assets/icons/minecraft__bone.png" alt="Bone"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Bone" title="Bone"><img src="../../../assets/icons/minecraft__bone.png" alt="Bone"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Leather" title="Leather"><img src="../../../assets/icons/minecraft__leather.png" alt="Leather"></a><a class="re-cell re-vanilla" href="https://minecraft.wiki/w/Rabbit_Hide" title="Rabbit Hide"><img src="../../../assets/icons/minecraft__rabbit_hide.png" alt="Rabbit Hide"></a></div><span class="re-arrow">→</span><span class="re-cell re-result" title="Beast Fang"><img src="../../../assets/icons/beast_fang.png" alt="Beast Fang"><span class="re-count">3</span></span></div>
 - **Dropped by** Mánagarm.
 
+## Used to make
+
+<div class="re-grid re-loose"><a class="re-cell" href="../../../items/insight/page_of_beast/" title="Page of Beastly Thirst"><img src="../../../assets/icons/page_of_beast.png" alt="Page of Beastly Thirst"></a><a class="re-cell" href="../../../items/insight/scroll_of_beast/" title="Scroll of Beastly Thirst"><img src="../../../assets/icons/scroll_of_beast.png" alt="Scroll of Beastly Thirst"></a><a class="re-cell" href="../../../items/insight/tome_of_beast/" title="Tome of Beastly Thirst"><img src="../../../assets/icons/tome_of_beast.png" alt="Tome of Beastly Thirst"></a></div>
+
 <div class="re-clear"></div>

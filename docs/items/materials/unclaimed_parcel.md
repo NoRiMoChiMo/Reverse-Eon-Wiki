@@ -20,7 +20,7 @@ Opens once: 2-3 materials, and a 12% key.
 5% instead: packed with Black Substance.
 
 *Sealed, and nobody ever came for it.*  
-*Structure chests (5%), and far more often in The Depth of Myth's chests (8-20%, deeper is more).*
+*Structure chests (5%), and far more often in The Depths of Myth's chests (8-20%, deeper is more).*
 
 - Sealed, and nobody ever came for it.
 

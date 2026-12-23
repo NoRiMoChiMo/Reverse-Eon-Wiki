@@ -8,7 +8,7 @@
 
 <table>
 <tr class="re-ib-head"><th colspan="2">Item</th></tr>
-<tr><th>Section</th><td><a href="../">The Depth of Myth</a></td></tr>
+<tr><th>Section</th><td><a href="../">The Depths of Myth</a></td></tr>
 <tr><th>Get it</th><td>Found</td></tr>
 <tr class="re-ib-head"><th colspan="2">ID</th></tr>
 <tr><td colspan="2"><code>reverseeon:mural_fragment</code></td></tr>
@@ -16,13 +16,13 @@
 </div>
 
 A flake of painted memory.  
-Use it in the Depth: enough of them sink you 10m.  
+Use it in the Depths: enough of them sink you 10m.  
 Costs 2 from 10m, rising to 6 by 90m.
 
-*Found in the Depth's chests and on its manifested.*
+*Found in the Depths' chests and on its manifested.*
 
-- A flake of painted memory. Hold enough of them out, three seconds, in The Depth of Myth to sink 10m deeper, down to 500m.
-- It only stirs in The Depth of Myth.
+- A flake of painted memory. Hold enough of them out, three seconds, in The Depths of Myth to sink 10m deeper, down to 500m.
+- It only stirs in The Depths of Myth.
 - Sinking deeper takes … Mural Fragments. You have ….
 - The fragments pull no deeper than …m. From here you go down on foot.
 

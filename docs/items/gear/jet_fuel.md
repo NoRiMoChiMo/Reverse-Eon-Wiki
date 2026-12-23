@@ -15,12 +15,12 @@
 </table>
 </div>
 
-Half a Su-01вe's tank, in a can.  
+Half a Su-01ве's tank, in a can.  
 Right-click her with it, or leave it in her hold.
 
 *Lilya sells it; or craft it from coal, blaze powder and an iron ingot.*
 
-- Half a Su-01вe's tank, in a can.
+- Half a Su-01ве's tank, in a can.
 - Right-click her with it, or leave it in her hold
 
 ## How to get it
