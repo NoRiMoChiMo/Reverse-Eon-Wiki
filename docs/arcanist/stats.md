@@ -1,20 +1,28 @@
 # Stats and Afflatus
 
-## Stat points
+## Attributes
 
-Every Arcanist level gives a point. Spend them at **Sonetto's** on six stats, each up to its own cap:
+The character page (**G**) uses five attributes. Each starts at 1 and can reach 16, including a +2 bonus from your bloodline. Perks unlock at 4, 8, 12 and 16.
 
-| Stat | Each point | Points to cap | At most |
-|---|---|---|---|
-| **HP** | half a heart | 20 | +10 hearts |
-| **ATK** | +0.25 | 16 | your level gives up to 8; 12 in all |
-| **Crit Rate** | +1% | 20 | 25% |
-| **Crit DMG** | +2% | 20 | +50% |
-| **Reality DEF** | +1.5% | 20 | 30% |
-| **Mental DEF** | +1.5% | 20 | 30% |
+| Attribute | Bonus per point above 1 |
+|---|---|
+| **Strength** | HP +2, melee damage +3%, mining speed +2% |
+| **Dexterity** | Crit Rate +2%, bow damage +3%, movement speed +1% |
+| **Intelligence** | ATK +0.35, mana +3%, spell power +1% |
+| **Perception** | Crit DMG +4%, Sharpodonty +1% |
+| **Resolve** | Reality and Mental DEF +2.5%, negative effect duration -2% |
 
-Level 100 gives 99 points, and the caps add up to 116, so nobody has everything. Every point can be taken back
-and spent again.
+### Attribute perks
+
+| Attribute | 4 | 8 | 12 | 16 |
+|---|---|---|---|---|
+| Strength | Increased melee knockback | Falling attacks splash half damage | Melee stun for 1 second, once per minute | Sneak while falling 4+ blocks to halve fall damage and strike nearby enemies |
+| Dexterity | Step up full blocks; 25% less fall damage | 10% chance to dodge arrows | After a dodge, the next spell casts and recharges 20% faster | Double jump |
+| Intelligence | See the target's Afflatus | Spells recharge 10% faster | Every tenth spell costs no mana | Spell kills reduce cooldowns by 2 seconds |
+| Perception | Unopened treasure chests glow within 8 blocks | Foggy Psychubes display exact chances | First chest opened each day contains one extra item | Sneak to see monsters through walls within 16 blocks |
+| Resolve | 20% less knockback | Drunk potions last 25% longer | Below 25% health, both DEF +15% for 5 seconds, once every 2 minutes | While sneaking, take 20% less damage and resist knockback |
+
+With Iron's Spells installed and magic growth enabled, certain Strength and Resolve perks also interact with spells and mana. Individual perks can be toggled on the character page.
 
 ## Damage
 
